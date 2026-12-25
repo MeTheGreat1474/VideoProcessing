@@ -433,10 +433,21 @@ _P_SUB = {0: 1, 1: 2, 2: 2, 3: 4}
 
 
 class CavlcParser:
-    """Parse one Annex B H.264 stream and collect candidate sign sites."""
+    """Parse one Annex B H.264 stream and collect candidate sign sites.
 
-    def __init__(self, data: bytes):
+    By default this preserves the frozen carrier scope: EBSP-safe trailing
+    signs from luma blocks in non-reference B slices.  The opt-in
+    ``collect_all_trailing_signs`` mode is only for the separate read-only
+    expanded-site feasibility assessment.  It also records trailing signs in
+    chroma blocks and in other slice types; it does not change the default
+    used by embedding, recovery, or the registered experiments.
+    """
+
+    def __init__(
+        self, data: bytes, *, collect_all_trailing_signs: bool = False
+    ):
         self.data = data
+        self.collect_all_trailing_signs = collect_all_trailing_signs
         self.nals = split_annexb(data)
         self.sps_by_id: dict[int, SPS] = {}
         self.pps_by_id: dict[int, PPS] = {}
@@ -448,8 +459,10 @@ class CavlcParser:
         self._slice_index = -1
 
     @classmethod
-    def parse(cls, data: bytes) -> "CavlcParser":
-        p = cls(data)
+    def parse(
+        cls, data: bytes, *, collect_all_trailing_signs: bool = False
+    ) -> "CavlcParser":
+        p = cls(data, collect_all_trailing_signs=collect_all_trailing_signs)
         p._run()
         return p
 
@@ -677,7 +690,9 @@ class CavlcParser:
         mb_count = sps.width_mbs * sps.height_mbs
         self._slice_index = len(self.slices)
         is_candidate_picture = st == 1 and nal.nal_ref_idc == 0
-        self._active_sites = [] if is_candidate_picture else None
+        self._active_sites = (
+            [] if (is_candidate_picture or self.collect_all_trailing_signs) else None
+        )
         self._current_ref_counts = {0: l0_active, 1: l1_active}
         before_sites = len(self.sites)
         self._parse_slice_data(
@@ -974,7 +989,7 @@ class CavlcParser:
                 self._decode_block(
                     r, max_coeff=4, nC=-1, chroma=True,
                     category="chroma_dc", mb=mb, block=f"{'UV'[comp]}_DC",
-                    sites_enabled=False,
+                    sites_enabled=self.collect_all_trailing_signs,
                 )
         if cbp & 0x20:
             comps = (0, 1)
@@ -986,7 +1001,7 @@ class CavlcParser:
                 tc = self._decode_block(
                     r, max_coeff=15, nC=nc(n_l, n_t),
                     category="chroma_ac", mb=mb, block=f"{'UV'[comp]}_AC{b}",
-                    sites_enabled=False,
+                    sites_enabled=self.collect_all_trailing_signs,
                 )
                 chroma_ac[mb][comp * 4 + b] = tc
         if not (cbp & 0x20):

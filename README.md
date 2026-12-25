@@ -2,7 +2,7 @@
 
 A workspace for video-processing code, experiments, documentation, and results.
 
-> **Status:** The SCSS-264 prototype validation gates G0–G7 have been run. The tested pipeline works as a bounded, encryption-only engineering demonstration, but the overall feasibility result is **no-go** for a lightweight, undetectable covert video channel. A 2026-12-25 follow-up (I2) introduced cost-guided adaptive embedding and a compiled implementation. It **passed the pre-registered hard gates** — held-out detector AUROC 0.666667 ≤ 0.70, worst sender 266.11 fps and receiver 273.84 fps, peak RSS 41.86 MiB, and all integrity checks — but **missed the stronger ≤ 0.60 detection aim** and remains a six-clip bounded result. This partial progress does not reverse G4/G5 or the overall feasibility result. See [Prototype validation](#prototype-validation) and the [I2 report](docs/i2_adaptive_detection_report.md).
+> **Status:** The SCSS-264 prototype validation gates G0–G7 have been run. The tested pipeline works as a bounded, encryption-only engineering demonstration, but the overall feasibility result is **no-go** for a lightweight, undetectable covert video channel. A 2026-12-25 follow-up (I2) introduced cost-guided adaptive embedding and a compiled implementation. It **passed the pre-registered hard gates** — held-out detector AUROC 0.666667 ≤ 0.70, worst sender 266.11 fps and receiver 273.84 fps, peak RSS 41.86 MiB, and all integrity checks — but **missed the stronger ≤ 0.60 detection aim** and remains a six-clip bounded result. A 2026-12-26 broad-pool follow-up again passed the hard detector limit (worst AUC 0.694444) but missed the ≤ 0.60 aim; its uniform-cost arm reached 0.583333 exploratorily on the same six clips. This partial progress does not reverse G4/G5 or the overall feasibility result. See [Prototype validation](#prototype-validation), the [original I2 report](docs/i2_adaptive_detection_report.md), and the [broad-pool follow-up report](outputs/i2_broad_followup/i2_broad_followup_report.md).
 
 ## Prototype validation
 
@@ -42,6 +42,23 @@ prepared-file experiment does not establish re-encoding recovery or live-video
 performance. Details, procedure deviations (including a contaminated first
 native run that was excluded and retained), and evidence are in the
 [I2 report](docs/i2_adaptive_detection_report.md).
+
+### Broad-pool follow-up (2026-12-26)
+
+The broad-pool design B repeated the I2 question with the frozen Python cost
+selector and the same 74-configuration D1+D2 detector suite on six new clips.
+The primary arm passed exact recovery, dual decoding, visual quality and
+integrity checks, but its worst pooled AUC was 0.694444 (hard limit ≤ 0.70
+met; research aim ≤ 0.60 missed). Intentional exploratory ablations on those
+same clips observed AUC 0.583333 for uniform costing, 0.694444 for
+local-consistency costing and 0.722222 for slice-stratified selection. These
+are descriptive, not confirmation.
+
+A read-only scan also found 13,015,849 additional EBSP-safe trailing-sign
+sites (11.186 times the frozen-scope pool total). A 1,257-site sample decoded
+cleanly with FFmpeg and OpenH264, but carried no payload and was not tested
+against detectors. See the [broad-pool follow-up report](outputs/i2_broad_followup/i2_broad_followup_report.md)
+and its [pre-registered protocol](docs/i2_broad_followup_protocol.md).
 
 ## Project structure
 

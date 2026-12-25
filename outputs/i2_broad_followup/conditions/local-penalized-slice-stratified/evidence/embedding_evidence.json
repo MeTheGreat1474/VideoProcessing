@@ -1,0 +1,1962 @@
+{
+  "schema": "scss264.i2.broad_followup_embedding_evidence.v1",
+  "status": "complete",
+  "started_at_utc": "2026-12-25T15:53:08+00:00",
+  "updated_at_utc": "2026-12-25T16:07:32+00:00",
+  "condition": "local-penalized-slice-stratified",
+  "condition_definition": {
+    "cost_mode": "local-penalized",
+    "selector_mode": "hmac-slice-stratified",
+    "design": "B",
+    "primary": false,
+    "role": "exploratory-selector-ablation"
+  },
+  "design_label_is_historical_only": true,
+  "protocol": "docs/i2_broad_followup_protocol.md",
+  "protocol_sha256": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+  "holdout_manifest": "outputs/i2_broad_followup/holdout/evidence/holdout_build_manifest.json",
+  "holdout_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111",
+  "generator": "scripts/generate_i2_broad_followup.py",
+  "generator_sha256": "d2fecf289a90eca182181b3333bd05cc5c8e41b2aa086e3b40bf34afb0fc3627",
+  "module_sha256": "f07b4ead66803d2edca257088acd366111732597e95343ac3886bbbc6deeb339",
+  "primary_confirmation": false,
+  "common_six_clips_shared_across_conditions": true,
+  "same_clip_key_reused_across_conditions": true,
+  "warning": "Primary arm only is confirmation; other conditions are exploratory. No protocol or threshold substitution after seeing outcomes.",
+  "records": [
+    {
+      "clip": "fourpeople",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/fourpeople.h264",
+        "bytes": 1631522,
+        "sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/fourpeople__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 1631522,
+        "sha256": "9944ccacb0c7a831aa8380f9291c604c5356f53b1da5ce479e5ab03e788dad55"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/fourpeople/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "c748809914d433e92b55c4f60d87a78e",
+        "epoch": 13978897824899748974,
+        "key_id": "8ed99256834d136c8d86afd5eed57682",
+        "scheduling_key_sha256": "f2f89373e58f06e2f0c25359af44529c50ec6ff84bfaffac3b5e4d6881251e08",
+        "encryption_key_sha256": "a4bdd7622f2d769bca8614735b8626e688d5fe94e0c61475346c6ae4454a680b"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 15799,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "80f883d401c6481817e2982fab16ed9169875275881dd5df941e6a0aa3f1d9b6",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 38,
+      "flipped_candidate_indices_sha256": "4a2dc89a7de3530c7739e0e3ba12310093136e9ad0f393e84c0514fdf0825ebe",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 1383,
+          "delta_syndrome": 3567,
+          "chosen_positions": [
+            206
+          ],
+          "total_weight_quarters": 22,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1527,
+          "delta_syndrome": 1527,
+          "chosen_positions": [
+            107,
+            253
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 696,
+          "delta_syndrome": 696,
+          "chosen_positions": [
+            121,
+            230
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 567,
+          "delta_syndrome": 567,
+          "chosen_positions": [
+            79,
+            135
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 1972,
+          "cover_syndrome": 2279,
+          "delta_syndrome": 3923,
+          "chosen_positions": [
+            71,
+            185
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1972
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 48,
+          "cover_syndrome": 3555,
+          "delta_syndrome": 3539,
+          "chosen_positions": [
+            48,
+            167
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 48
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 3146,
+          "cover_syndrome": 1225,
+          "delta_syndrome": 2179,
+          "chosen_positions": [
+            96,
+            104
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3146
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 2400,
+          "cover_syndrome": 3309,
+          "delta_syndrome": 1421,
+          "chosen_positions": [
+            78,
+            103
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2400
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 3001,
+          "cover_syndrome": 1415,
+          "delta_syndrome": 3646,
+          "chosen_positions": [
+            202,
+            210
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3001
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 3913,
+          "cover_syndrome": 2197,
+          "delta_syndrome": 2012,
+          "chosen_positions": [
+            20,
+            123
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3913
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 2866,
+          "cover_syndrome": 93,
+          "delta_syndrome": 2927,
+          "chosen_positions": [
+            220,
+            221
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2866
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 3174,
+          "cover_syndrome": 1331,
+          "delta_syndrome": 2389,
+          "chosen_positions": [
+            129,
+            237
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3174
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 2282,
+          "cover_syndrome": 3474,
+          "delta_syndrome": 1400,
+          "chosen_positions": [
+            132,
+            139
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2282
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 970,
+          "cover_syndrome": 1811,
+          "delta_syndrome": 1241,
+          "chosen_positions": [
+            111,
+            227
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 970
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 350,
+          "cover_syndrome": 3024,
+          "delta_syndrome": 2702,
+          "chosen_positions": [
+            21,
+            55
+          ],
+          "total_weight_quarters": 37,
+          "syndrome_recovered": 350
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 3388,
+          "cover_syndrome": 3467,
+          "delta_syndrome": 183,
+          "chosen_positions": [
+            28,
+            229
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3388
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3114,
+          "cover_syndrome": 1161,
+          "delta_syndrome": 2211,
+          "chosen_positions": [
+            164,
+            249
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 3114
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 951,
+          "cover_syndrome": 1434,
+          "delta_syndrome": 1581,
+          "chosen_positions": [
+            86
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 951
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 3431,
+          "cover_syndrome": 1877,
+          "delta_syndrome": 2610,
+          "chosen_positions": [
+            98,
+            197
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3431
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 2525,
+          "cover_syndrome": 443,
+          "delta_syndrome": 2150,
+          "chosen_positions": [
+            98,
+            119
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2525
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 5163,
+        "23": 218,
+        "18": 907,
+        "24": 4184,
+        "20": 3088,
+        "26": 1881,
+        "21": 198,
+        "19": 58,
+        "25": 102
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 38,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/fourpeople__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 601,
+          "reported_bytes": 830822400,
+          "output_bytes": 830822400,
+          "expected_frames": 601,
+          "expected_bytes": 830822400,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/fourpeople__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 22.281
+    },
+    {
+      "clip": "johnny",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/johnny.h264",
+        "bytes": 1000792,
+        "sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/johnny__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 1000792,
+        "sha256": "5736a07e0ea8de146a8454732ae69641f06245b7cf2ef911adb86951d9c4cbfe"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/johnny/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "6a0ef1d69f457eeb385ba5010666262c",
+        "epoch": 10537010270559094846,
+        "key_id": "f96d2844d24127ee37ed57750f1ad7b2",
+        "scheduling_key_sha256": "19304b5dfa31ed9df4ce055a885eba409867c59b3a75710cf0253cac1f3a6bce",
+        "encryption_key_sha256": "13020d346d72430ec64cc2b82836a5c81c06e8cf4ce40b324ebf852d86814088"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 1165,
+      "sites_per_block": 58,
+      "selected_sites": 1160,
+      "selected_sha256": "7d3804ec5d96b1db0eb23fb9ee7755e01cf33fecb4c131104c6b55e32def868a",
+      "parity_columns_sha256": "81262e33a639768bcf14f15ba306ccbbe509f26ed713aa21ec1940b1fd54c90e",
+      "flipped_sites": 47,
+      "flipped_candidate_indices_sha256": "250125312676ff416567913f640cf99b2f9237e9b64bb7ee8ba0c3f2e7ff0568",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 2773,
+          "delta_syndrome": 605,
+          "chosen_positions": [
+            21,
+            40,
+            45
+          ],
+          "total_weight_quarters": 60,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1343,
+          "delta_syndrome": 1343,
+          "chosen_positions": [
+            3,
+            11,
+            48
+          ],
+          "total_weight_quarters": 61,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 3781,
+          "delta_syndrome": 3781,
+          "chosen_positions": [
+            5,
+            47
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 164,
+          "delta_syndrome": 164,
+          "chosen_positions": [
+            18,
+            39
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 2611,
+          "cover_syndrome": 116,
+          "delta_syndrome": 2631,
+          "chosen_positions": [
+            21,
+            38
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2611
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 3122,
+          "cover_syndrome": 86,
+          "delta_syndrome": 3172,
+          "chosen_positions": [
+            8,
+            13,
+            19
+          ],
+          "total_weight_quarters": 66,
+          "syndrome_recovered": 3122
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 2097,
+          "cover_syndrome": 2136,
+          "delta_syndrome": 105,
+          "chosen_positions": [
+            20,
+            50,
+            55
+          ],
+          "total_weight_quarters": 67,
+          "syndrome_recovered": 2097
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 2173,
+          "cover_syndrome": 454,
+          "delta_syndrome": 2491,
+          "chosen_positions": [
+            15,
+            46
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2173
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 2625,
+          "cover_syndrome": 1734,
+          "delta_syndrome": 3207,
+          "chosen_positions": [
+            21,
+            36
+          ],
+          "total_weight_quarters": 37,
+          "syndrome_recovered": 2625
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2455,
+          "cover_syndrome": 3618,
+          "delta_syndrome": 1973,
+          "chosen_positions": [
+            27,
+            52
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 2455
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 460,
+          "cover_syndrome": 1977,
+          "delta_syndrome": 1653,
+          "chosen_positions": [
+            3,
+            28,
+            50
+          ],
+          "total_weight_quarters": 62,
+          "syndrome_recovered": 460
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 1507,
+          "cover_syndrome": 3170,
+          "delta_syndrome": 2433,
+          "chosen_positions": [
+            24,
+            32
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1507
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 3845,
+          "cover_syndrome": 3612,
+          "delta_syndrome": 281,
+          "chosen_positions": [
+            6,
+            34
+          ],
+          "total_weight_quarters": 45,
+          "syndrome_recovered": 3845
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 1189,
+          "cover_syndrome": 2826,
+          "delta_syndrome": 4015,
+          "chosen_positions": [
+            34,
+            49
+          ],
+          "total_weight_quarters": 47,
+          "syndrome_recovered": 1189
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 36,
+          "cover_syndrome": 1218,
+          "delta_syndrome": 1254,
+          "chosen_positions": [
+            20,
+            41
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 36
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 4068,
+          "cover_syndrome": 2637,
+          "delta_syndrome": 1449,
+          "chosen_positions": [
+            21,
+            39
+          ],
+          "total_weight_quarters": 47,
+          "syndrome_recovered": 4068
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 2566,
+          "cover_syndrome": 1873,
+          "delta_syndrome": 3415,
+          "chosen_positions": [
+            17,
+            30
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2566
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 404,
+          "cover_syndrome": 1970,
+          "delta_syndrome": 1574,
+          "chosen_positions": [
+            13,
+            54,
+            55
+          ],
+          "total_weight_quarters": 66,
+          "syndrome_recovered": 404
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 93,
+          "cover_syndrome": 1802,
+          "delta_syndrome": 1879,
+          "chosen_positions": [
+            33,
+            47
+          ],
+          "total_weight_quarters": 48,
+          "syndrome_recovered": 93
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 2053,
+          "cover_syndrome": 3850,
+          "delta_syndrome": 1807,
+          "chosen_positions": [
+            17,
+            23,
+            36
+          ],
+          "total_weight_quarters": 62,
+          "syndrome_recovered": 2053
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 353,
+        "24": 257,
+        "25": 52,
+        "21": 78,
+        "23": 102,
+        "20": 173,
+        "19": 22,
+        "18": 28,
+        "26": 100
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 47,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/johnny__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 601,
+          "reported_bytes": 830822400,
+          "output_bytes": 830822400,
+          "expected_frames": 601,
+          "expected_bytes": 830822400,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/johnny__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 24.761
+    },
+    {
+      "clip": "vidyo1",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/vidyo1.h264",
+        "bytes": 1602693,
+        "sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/vidyo1__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 1602693,
+        "sha256": "2f1db8914c975ec25c854170a2039cb8b254086cd41f2658a6944aaa2d17a389"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/vidyo1/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "93db45e485e706675dad4d3201944a04",
+        "epoch": 13600943558536445795,
+        "key_id": "e8f37c6b676a0922563f433aac4266c4",
+        "scheduling_key_sha256": "7b88a6b1dd7ab514ac2167712c751e532567600ac080c695173aaf554064d6ed",
+        "encryption_key_sha256": "69f939c16fa47f1012b767128b5d2989d5bcaf14d071b057a7f3763bdda6aa7a"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 5061,
+      "sites_per_block": 253,
+      "selected_sites": 5060,
+      "selected_sha256": "d476abacbffbc284a4d076be9b06e37d57c86132087dcb1f64aca676f2e8709f",
+      "parity_columns_sha256": "e2643f6f341da9b05141cd274345ab81612d4376fe79106ee97a4619960f2330",
+      "flipped_sites": 40,
+      "flipped_candidate_indices_sha256": "ef1f4c970c6c10b85ade5e41f8c72fadf02368f6fb1caf358bfc5ad36ef53d1b",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 1394,
+          "delta_syndrome": 3578,
+          "chosen_positions": [
+            106,
+            175
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 106,
+          "delta_syndrome": 106,
+          "chosen_positions": [
+            52,
+            192
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 3452,
+          "delta_syndrome": 3452,
+          "chosen_positions": [
+            72,
+            174
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 56,
+          "delta_syndrome": 56,
+          "chosen_positions": [
+            164,
+            186
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 2189,
+          "cover_syndrome": 3839,
+          "delta_syndrome": 1650,
+          "chosen_positions": [
+            83,
+            114
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2189
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 2250,
+          "cover_syndrome": 2482,
+          "delta_syndrome": 376,
+          "chosen_positions": [
+            66,
+            95
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2250
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 1348,
+          "cover_syndrome": 4053,
+          "delta_syndrome": 2705,
+          "chosen_positions": [
+            23,
+            39
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 1348
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 633,
+          "cover_syndrome": 687,
+          "delta_syndrome": 214,
+          "chosen_positions": [
+            68,
+            245
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 633
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 2574,
+          "cover_syndrome": 3494,
+          "delta_syndrome": 1960,
+          "chosen_positions": [
+            10,
+            226
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2574
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2645,
+          "cover_syndrome": 2809,
+          "delta_syndrome": 172,
+          "chosen_positions": [
+            21,
+            38
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2645
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 3056,
+          "cover_syndrome": 3283,
+          "delta_syndrome": 1827,
+          "chosen_positions": [
+            21,
+            34
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3056
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 3951,
+          "cover_syndrome": 679,
+          "delta_syndrome": 3528,
+          "chosen_positions": [
+            39,
+            218
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 3951
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 480,
+          "cover_syndrome": 3482,
+          "delta_syndrome": 3194,
+          "chosen_positions": [
+            65,
+            169
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 480
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 705,
+          "cover_syndrome": 3170,
+          "delta_syndrome": 3747,
+          "chosen_positions": [
+            145,
+            239
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 705
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 3039,
+          "cover_syndrome": 803,
+          "delta_syndrome": 2300,
+          "chosen_positions": [
+            45,
+            119
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3039
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 1347,
+          "cover_syndrome": 3206,
+          "delta_syndrome": 2501,
+          "chosen_positions": [
+            59,
+            114
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 1347
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 1634,
+          "cover_syndrome": 50,
+          "delta_syndrome": 1616,
+          "chosen_positions": [
+            5,
+            168
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1634
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 1286,
+          "cover_syndrome": 2887,
+          "delta_syndrome": 3649,
+          "chosen_positions": [
+            38,
+            158
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 1286
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 3090,
+          "cover_syndrome": 3145,
+          "delta_syndrome": 91,
+          "chosen_positions": [
+            203,
+            245
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3090
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 3043,
+          "cover_syndrome": 1214,
+          "delta_syndrome": 3933,
+          "chosen_positions": [
+            26,
+            75
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3043
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 1640,
+        "21": 193,
+        "20": 1025,
+        "24": 1240,
+        "18": 244,
+        "26": 352,
+        "25": 94,
+        "19": 64,
+        "23": 209
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 40,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/vidyo1__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 601,
+          "reported_bytes": 830822400,
+          "output_bytes": 830822400,
+          "expected_frames": 601,
+          "expected_bytes": 830822400,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/vidyo1__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 27.252
+    },
+    {
+      "clip": "ducks",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/ducks.h264",
+        "bytes": 22881649,
+        "sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/ducks__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 22881649,
+        "sha256": "04e9f273823e9928234d92af9a31bb991068d0a1d59c06e75e4587e7e554aa7f"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/ducks/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "f9538802a9acef29e2147ad4a149f7aa",
+        "epoch": 16094041115634027318,
+        "key_id": "f1533b1fb0ba782a6b0abea715548845",
+        "scheduling_key_sha256": "7e6afed116f70dc6cc1d93aae7560218ad04ca6ccd07003d69a31dce6659da42",
+        "encryption_key_sha256": "7e8b4647552c23445aef27577590c5661119163b148ec68411542ba64dd9ee45"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 1061823,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "f2812394f54f56e988cd1de0b9e09ff7dbac432ae8bfa5c5f986451f6bc948ef",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 39,
+      "flipped_candidate_indices_sha256": "e6288055048435e0d3aefbe90f7d63f44eeb365b8a87bd66f65caa668183db31",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 787,
+          "delta_syndrome": 2971,
+          "chosen_positions": [
+            80,
+            124
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1873,
+          "delta_syndrome": 1873,
+          "chosen_positions": [
+            116,
+            134
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 549,
+          "delta_syndrome": 549,
+          "chosen_positions": [
+            49,
+            111
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 2580,
+          "delta_syndrome": 2580,
+          "chosen_positions": [
+            79,
+            245
+          ],
+          "total_weight_quarters": 36,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 1279,
+          "cover_syndrome": 3488,
+          "delta_syndrome": 2399,
+          "chosen_positions": [
+            11,
+            54
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1279
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 3107,
+          "cover_syndrome": 1385,
+          "delta_syndrome": 2378,
+          "chosen_positions": [
+            49
+          ],
+          "total_weight_quarters": 26,
+          "syndrome_recovered": 3107
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 1480,
+          "cover_syndrome": 2739,
+          "delta_syndrome": 3963,
+          "chosen_positions": [
+            75,
+            142
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1480
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 1152,
+          "cover_syndrome": 1023,
+          "delta_syndrome": 1919,
+          "chosen_positions": [
+            89,
+            229
+          ],
+          "total_weight_quarters": 36,
+          "syndrome_recovered": 1152
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 1948,
+          "cover_syndrome": 183,
+          "delta_syndrome": 1835,
+          "chosen_positions": [
+            107,
+            237
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1948
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 731,
+          "cover_syndrome": 1762,
+          "delta_syndrome": 1081,
+          "chosen_positions": [
+            70,
+            127
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 731
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 3395,
+          "cover_syndrome": 2663,
+          "delta_syndrome": 1828,
+          "chosen_positions": [
+            47,
+            143
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3395
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 439,
+          "cover_syndrome": 1315,
+          "delta_syndrome": 1172,
+          "chosen_positions": [
+            196,
+            254
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 439
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 3356,
+          "cover_syndrome": 1360,
+          "delta_syndrome": 2124,
+          "chosen_positions": [
+            15,
+            58
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3356
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 458,
+          "cover_syndrome": 1862,
+          "delta_syndrome": 1676,
+          "chosen_positions": [
+            144,
+            179
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 458
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 1681,
+          "cover_syndrome": 565,
+          "delta_syndrome": 1188,
+          "chosen_positions": [
+            20,
+            157
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1681
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 3101,
+          "cover_syndrome": 908,
+          "delta_syndrome": 3985,
+          "chosen_positions": [
+            69,
+            194
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3101
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3133,
+          "cover_syndrome": 225,
+          "delta_syndrome": 3292,
+          "chosen_positions": [
+            157,
+            209
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3133
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 1664,
+          "cover_syndrome": 3623,
+          "delta_syndrome": 2215,
+          "chosen_positions": [
+            44,
+            71
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1664
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 644,
+          "cover_syndrome": 3291,
+          "delta_syndrome": 3679,
+          "chosen_positions": [
+            59,
+            170
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 644
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 1294,
+          "cover_syndrome": 1552,
+          "delta_syndrome": 798,
+          "chosen_positions": [
+            18,
+            94
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1294
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 392672,
+        "19": 61,
+        "24": 268750,
+        "20": 261254,
+        "18": 67691,
+        "26": 70960,
+        "23": 181,
+        "25": 72,
+        "21": 182
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 39,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/ducks__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 500,
+          "reported_bytes": 691200000,
+          "output_bytes": 691200000,
+          "expected_frames": 500,
+          "expected_bytes": 691200000,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/ducks__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 313.11
+    },
+    {
+      "clip": "in_to_tree",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/in_to_tree.h264",
+        "bytes": 6555256,
+        "sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/in_to_tree__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 6555256,
+        "sha256": "0de8453a2de4322b0db4f96fc4b25b9b494f4a1f681722b137ad690c7265405b"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/in_to_tree/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "141e3f088aa0d86f60a21d5626c3747c",
+        "epoch": 3399627036574594134,
+        "key_id": "a23d4dd0596617ee773833db08d44200",
+        "scheduling_key_sha256": "3f25af2196bc2b7d62db9e64eca1a93a61dd5affd8e46c4da9a6506b2d03b0ff",
+        "encryption_key_sha256": "ab60248d793aba87d939a378b1458ff7b2c7cf07b55b86cef8d567b6b3841f7b"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 38260,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "46e6b20797474696fe6965d9b7b46d2a99857f3e5194f9b48e81b4eea4a0bff5",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 39,
+      "flipped_candidate_indices_sha256": "a8ac0211aab6ceac789e39f15dd3b8f7f76565e7a57513f7a3c5246825bcb450",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 1419,
+          "delta_syndrome": 3331,
+          "chosen_positions": [
+            11,
+            107
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1171,
+          "delta_syndrome": 1171,
+          "chosen_positions": [
+            102,
+            199
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 1590,
+          "delta_syndrome": 1590,
+          "chosen_positions": [
+            37,
+            200
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 2924,
+          "delta_syndrome": 2924,
+          "chosen_positions": [
+            57,
+            117
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 1978,
+          "cover_syndrome": 2444,
+          "delta_syndrome": 3638,
+          "chosen_positions": [
+            0,
+            52
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1978
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 1213,
+          "cover_syndrome": 54,
+          "delta_syndrome": 1163,
+          "chosen_positions": [
+            16,
+            224
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1213
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 3195,
+          "cover_syndrome": 2855,
+          "delta_syndrome": 1884,
+          "chosen_positions": [
+            172,
+            190
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3195
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 2840,
+          "cover_syndrome": 2973,
+          "delta_syndrome": 133,
+          "chosen_positions": [
+            53,
+            205
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2840
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 647,
+          "cover_syndrome": 1152,
+          "delta_syndrome": 1543,
+          "chosen_positions": [
+            35,
+            181
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 647
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2130,
+          "cover_syndrome": 3453,
+          "delta_syndrome": 1327,
+          "chosen_positions": [
+            98,
+            208
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2130
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 71,
+          "cover_syndrome": 2365,
+          "delta_syndrome": 2426,
+          "chosen_positions": [
+            0,
+            26
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 71
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 1942,
+          "cover_syndrome": 1251,
+          "delta_syndrome": 885,
+          "chosen_positions": [
+            130,
+            141
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1942
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 403,
+          "cover_syndrome": 2802,
+          "delta_syndrome": 2913,
+          "chosen_positions": [
+            74,
+            138
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 403
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 1162,
+          "cover_syndrome": 378,
+          "delta_syndrome": 1520,
+          "chosen_positions": [
+            114,
+            194
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 1162
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 1525,
+          "cover_syndrome": 3462,
+          "delta_syndrome": 2163,
+          "chosen_positions": [
+            69
+          ],
+          "total_weight_quarters": 20,
+          "syndrome_recovered": 1525
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 2642,
+          "cover_syndrome": 3524,
+          "delta_syndrome": 1942,
+          "chosen_positions": [
+            23,
+            110
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2642
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 1379,
+          "cover_syndrome": 895,
+          "delta_syndrome": 1564,
+          "chosen_positions": [
+            60,
+            93
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1379
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 3277,
+          "cover_syndrome": 1713,
+          "delta_syndrome": 2684,
+          "chosen_positions": [
+            210,
+            248
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3277
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 1077,
+          "cover_syndrome": 69,
+          "delta_syndrome": 1136,
+          "chosen_positions": [
+            161,
+            173
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1077
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 636,
+          "cover_syndrome": 1037,
+          "delta_syndrome": 1649,
+          "chosen_positions": [
+            73,
+            246
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 636
+        }
+      ],
+      "weight_quarters_histogram": {
+        "24": 9717,
+        "25": 80,
+        "26": 2360,
+        "18": 2428,
+        "22": 14001,
+        "20": 9262,
+        "21": 161,
+        "19": 73,
+        "23": 178
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 39,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/in_to_tree__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 500,
+          "reported_bytes": 691200000,
+          "output_bytes": 691200000,
+          "expected_frames": 500,
+          "expected_bytes": 691200000,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/in_to_tree__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 81.808
+    },
+    {
+      "clip": "sintel",
+      "condition": "local-penalized-slice-stratified",
+      "design": "B",
+      "role": "exploratory-selector-ablation",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_broad_followup/holdout/streams/sintel.h264",
+        "bytes": 6578177,
+        "sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36"
+      },
+      "stego": {
+        "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/sintel__p64-30b-local-penalized-slice-stratified.h264",
+        "bytes": 6578177,
+        "sha256": "b9052692d59816645cc61fbe86cc0f6075a0d62e4b0d303da7068118d8937f87"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-broad-followup/v1/sintel/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "c206d0ce83f2a755701b28e19a5b325e",
+        "epoch": 3283516942736562542,
+        "key_id": "9753eb941cd3e0a97bb15b25781f7e99",
+        "scheduling_key_sha256": "97b18d476f775f2e9cf734108c7503e9beefb4ac659fe1d431b01e22680743d1",
+        "encryption_key_sha256": "3b9ab1cb303b5f25cd4d52fa649a93f10e48cc7df4d9e5e173a38efba07279b9"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 155706,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "cc61ad0a1fba46057eaf48b8860c8a29f8dda7888958e5e98741b1c17e870e02",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 39,
+      "flipped_candidate_indices_sha256": "905ee2692099957b017b0a10c5179ef4da1ca72050402a8a49c9f5955e1019e5",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 1912,
+          "delta_syndrome": 4080,
+          "chosen_positions": [
+            108,
+            210
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1608,
+          "delta_syndrome": 1608,
+          "chosen_positions": [
+            26,
+            138
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 3874,
+          "delta_syndrome": 3874,
+          "chosen_positions": [
+            151,
+            170
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 3873,
+          "delta_syndrome": 3873,
+          "chosen_positions": [
+            214,
+            248
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 891,
+          "cover_syndrome": 3322,
+          "delta_syndrome": 3969,
+          "chosen_positions": [
+            139,
+            235
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 891
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 1623,
+          "cover_syndrome": 2313,
+          "delta_syndrome": 3934,
+          "chosen_positions": [
+            127,
+            160
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1623
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 999,
+          "cover_syndrome": 277,
+          "delta_syndrome": 754,
+          "chosen_positions": [
+            126
+          ],
+          "total_weight_quarters": 22,
+          "syndrome_recovered": 999
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 701,
+          "cover_syndrome": 3455,
+          "delta_syndrome": 4034,
+          "chosen_positions": [
+            26,
+            154
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 701
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 514,
+          "cover_syndrome": 3218,
+          "delta_syndrome": 3728,
+          "chosen_positions": [
+            5,
+            189
+          ],
+          "total_weight_quarters": 43,
+          "syndrome_recovered": 514
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 995,
+          "cover_syndrome": 3321,
+          "delta_syndrome": 3866,
+          "chosen_positions": [
+            9,
+            148
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 995
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 2084,
+          "cover_syndrome": 3043,
+          "delta_syndrome": 967,
+          "chosen_positions": [
+            51,
+            109
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2084
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 2664,
+          "cover_syndrome": 3465,
+          "delta_syndrome": 2017,
+          "chosen_positions": [
+            49,
+            122
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2664
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 2184,
+          "cover_syndrome": 325,
+          "delta_syndrome": 2509,
+          "chosen_positions": [
+            29,
+            78
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 2358,
+          "cover_syndrome": 3485,
+          "delta_syndrome": 1195,
+          "chosen_positions": [
+            133,
+            220
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2358
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 2347,
+          "cover_syndrome": 2300,
+          "delta_syndrome": 471,
+          "chosen_positions": [
+            62,
+            115
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2347
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 3319,
+          "cover_syndrome": 970,
+          "delta_syndrome": 3901,
+          "chosen_positions": [
+            243,
+            250
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 3319
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 2856,
+          "cover_syndrome": 1558,
+          "delta_syndrome": 3390,
+          "chosen_positions": [
+            47,
+            236
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2856
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 2769,
+          "cover_syndrome": 4000,
+          "delta_syndrome": 1393,
+          "chosen_positions": [
+            46,
+            131
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2769
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 672,
+          "cover_syndrome": 221,
+          "delta_syndrome": 637,
+          "chosen_positions": [
+            62,
+            196
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 672
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 128,
+          "cover_syndrome": 3966,
+          "delta_syndrome": 4094,
+          "chosen_positions": [
+            42,
+            93
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 128
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 49407,
+        "21": 237,
+        "20": 30533,
+        "24": 42548,
+        "23": 267,
+        "25": 233,
+        "26": 23285,
+        "18": 9137,
+        "19": 59
+      },
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 39,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/sintel__local-penalized-slice-stratified.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 1253,
+          "reported_bytes": 1732147200,
+          "output_bytes": 1732147200,
+          "expected_frames": 1253,
+          "expected_bytes": 1732147200,
+          "clean": true,
+          "log": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/logs/sintel__local-penalized-slice-stratified.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 87.682
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "schema": "scss264.i2.broad_followup_morphology.v1",
+  "created_at_utc": "2026-12-25T16:11:39+00:00",
+  "protocol": "docs/i2_broad_followup_protocol.md",
+  "protocol_sha256": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+  "condition": "local-penalized",
+  "condition_definition": {
+    "cost_mode": "local-penalized",
+    "selector_mode": "hmac-global",
+    "design": "B",
+    "primary": true,
+    "role": "primary-confirmation"
+  },
+  "primary_confirmation": true,
+  "role": "primary-confirmation",
+  "design": "B",
+  "cost_mode": "local-penalized",
+  "selector_mode": "hmac-global",
+  "development_only": false,
+  "confirmation_only": true,
+  "exploratory": false,
+  "embedding_evidence": "outputs/i2_broad_followup/conditions/local-penalized/evidence/embedding_evidence.json",
+  "embedding_evidence_sha256": "a00fd4787996ce237c75106471583c6e9ac9982970a6365ad7433712bc249f12",
+  "holdout_manifest": "outputs/i2_broad_followup/holdout/evidence/holdout_build_manifest.json",
+  "holdout_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111",
+  "script": "scripts/evaluate_i2_broad_followup_d2.py",
+  "script_sha256": "6281237ce5a7fdf29d76ec860fee6a86abefc72f218e863ea05d871f793d0673",
+  "upstream": "scripts/evaluate_i2_confirmation_morphology.py",
+  "upstream_sha256": "afdca545b5e3efd5ebe582ceaf67ae18970416fb84d56dc96f7a7b797516e0e8",
+  "n_sources": 6,
+  "n_rows": 12,
+  "evaluation": {
+    "scheme": "pooled ROC AUC over six source pairs for univariate features; leave-one-clip-out for morphology logistic models",
+    "univariate": "14 features, each scored as max(AUC, 1-AUC); orientation is recomputed inside each bootstrap replicate",
+    "logistic": "three L2 logistic models, C in (0.1, 1.0, 10.0), fixed scoring direction",
+    "roc_auc_tie_policy": "average ranks for ties",
+    "bootstrap": {
+      "cluster_unit": "source clip",
+      "resamples": 10000,
+      "seed": 20261224,
+      "interval": "2.5 and 97.5 percentiles",
+      "degenerate_policy": "skip and report"
+    },
+    "clusters": {
+      "fourpeople": [
+        0,
+        1
+      ],
+      "johnny": [
+        2,
+        3
+      ],
+      "vidyo1": [
+        4,
+        5
+      ],
+      "ducks": [
+        6,
+        7
+      ],
+      "in_to_tree": [
+        8,
+        9
+      ],
+      "sintel": [
+        10,
+        11
+      ]
+    }
+  },
+  "feature_names": [
+    "one_rate",
+    "local_agreement_mean",
+    "local_agreement_variance",
+    "isolated_fraction",
+    "all_agree_fraction",
+    "lag1_disagreement_rate",
+    "lag2_disagreement_rate",
+    "local_weight_mean",
+    "local_weight_variance",
+    "agreement_0_of_4_fraction",
+    "agreement_1_of_4_fraction",
+    "agreement_2_of_4_fraction",
+    "agreement_3_of_4_fraction",
+    "agreement_4_of_4_fraction"
+  ],
+  "rows": [
+    {
+      "clip": "fourpeople",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/fourpeople.h264",
+      "sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "features": [
+        0.5268054940186088,
+        0.5504347092090826,
+        0.07736756939148363,
+        0.0619197160021846,
+        0.12841343528126706,
+        0.4344769766541984,
+        0.46424815983175605,
+        6.394961706437116,
+        4.6260800653099805,
+        0.0619197160021846,
+        0.2019388312397597,
+        0.3339705079191699,
+        0.2737575095576188,
+        0.12841343528126706
+      ],
+      "eligible_sites": 15799,
+      "full_context_sites": 14648
+    },
+    {
+      "clip": "fourpeople",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/fourpeople__p64-30b-local-penalized.h264",
+      "sha256": "7f0154d380a420ae0ab4eaae90ccebe7e9300522be9cd0f94406bd9e08151bfd",
+      "features": [
+        0.5262991328565099,
+        0.552592428462902,
+        0.07764600785353534,
+        0.061714909885308575,
+        0.13066630256690334,
+        0.4322197858893332,
+        0.46214511041009465,
+        6.411924805367429,
+        4.64176171698644,
+        0.061714909885308575,
+        0.19968596395412344,
+        0.3325368651010377,
+        0.275395958492627,
+        0.13066630256690334
+      ],
+      "eligible_sites": 15799,
+      "full_context_sites": 14648
+    },
+    {
+      "clip": "johnny",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/johnny.h264",
+      "sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "features": [
+        0.607725321888412,
+        0.586386654751266,
+        0.1017370281368681,
+        0.04658901830282862,
+        0.16638935108153077,
+        0.4195876288659794,
+        0.42143727161997563,
+        6.489270386266094,
+        3.721129510582254,
+        0.04658901830282862,
+        0.2129783693843594,
+        0.3144758735440932,
+        0.259567387687188,
+        0.16638935108153077
+      ],
+      "eligible_sites": 1165,
+      "full_context_sites": 601
+    },
+    {
+      "clip": "johnny",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/johnny__p64-30b-local-penalized.h264",
+      "sha256": "8b53be89b26d23c28f5186cc8c95f6294052d68278ad30135e433da63da2d4c6",
+      "features": [
+        0.6085836909871245,
+        0.5994935954721476,
+        0.10451369450272147,
+        0.048252911813643926,
+        0.17970049916805325,
+        0.4,
+        0.41169305724725946,
+        6.581974248927039,
+        3.8072287203669255,
+        0.048252911813643926,
+        0.1913477537437604,
+        0.30615640599001664,
+        0.27454242928452577,
+        0.17970049916805325
+      ],
+      "eligible_sites": 1165,
+      "full_context_sites": 601
+    },
+    {
+      "clip": "vidyo1",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/vidyo1.h264",
+      "sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "features": [
+        0.5542382928275045,
+        0.5286685141198205,
+        0.07874506448149939,
+        0.06208651399491094,
+        0.08956743002544529,
+        0.46516995383969784,
+        0.4830357142857143,
+        6.191266548113021,
+        3.998192843593479,
+        0.06208651399491094,
+        0.23256997455470738,
+        0.34961832061068704,
+        0.26615776081424936,
+        0.08956743002544529
+      ],
+      "eligible_sites": 5061,
+      "full_context_sites": 3930
+    },
+    {
+      "clip": "vidyo1",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/vidyo1__p64-30b-local-penalized.h264",
+      "sha256": "20ff4004916acc9b76dbf19f88aea6bf9fef585af47e8982c6e82e6cc55fbd60",
+      "features": [
+        0.5564117763287888,
+        0.5351181050409078,
+        0.07993781705322271,
+        0.06030534351145038,
+        0.09821882951653944,
+        0.45866554762903905,
+        0.4765625,
+        6.238688006322861,
+        4.069485257530524,
+        0.06030534351145038,
+        0.2292620865139949,
+        0.3430025445292621,
+        0.2692111959287532,
+        0.09821882951653944
+      ],
+      "eligible_sites": 5061,
+      "full_context_sites": 3930
+    },
+    {
+      "clip": "ducks",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/ducks.h264",
+      "sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "features": [
+        0.5312655687435665,
+        0.5033167800408669,
+        0.06391439739657746,
+        0.06380940979288878,
+        0.06689095624090925,
+        0.4971217295056873,
+        0.4962598708974708,
+        6.026463921011318,
+        4.0866023469256,
+        0.06380940979288878,
+        0.24617210469905196,
+        0.36991943108751535,
+        0.25320809817963463,
+        0.06689095624090925
+      ],
+      "eligible_sites": 1061823,
+      "full_context_sites": 1060831
+    },
+    {
+      "clip": "ducks",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/ducks__p64-30b-local-penalized.h264",
+      "sha256": "e4252e961ed168634d5f36ab72417ace31c14073bc73ea1465757dd1e001cedf",
+      "features": [
+        0.5312523838718882,
+        0.5033497422200625,
+        0.06391853337001265,
+        0.06380469650679514,
+        0.06691452267137744,
+        0.49709346960883594,
+        0.4962221822303588,
+        6.026727618444882,
+        4.086867086311498,
+        0.06380469650679514,
+        0.2461315704386467,
+        0.36990623388645316,
+        0.25324297649672756,
+        0.06691452267137744
+      ],
+      "eligible_sites": 1061823,
+      "full_context_sites": 1060831
+    },
+    {
+      "clip": "in_to_tree",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/in_to_tree.h264",
+      "sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "features": [
+        0.5406168322007319,
+        0.5023611002204275,
+        0.06483973393484987,
+        0.0651479782124554,
+        0.06332340551128283,
+        0.4955144563415853,
+        0.500039721420438,
+        6.017668583376895,
+        4.031052170351208,
+        0.0651479782124554,
+        0.24516354074431834,
+        0.3694491400359548,
+        0.2569159354959886,
+        0.06332340551128283
+      ],
+      "eligible_sites": 38260,
+      "full_context_sites": 37269
+    },
+    {
+      "clip": "in_to_tree",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/in_to_tree__p64-30b-local-penalized.h264",
+      "sha256": "9a2fbb40768062033cea54be2a2ea8146e5b15266102d2d242da842a29c06cce",
+      "features": [
+        0.5409566126502875,
+        0.5033565087081907,
+        0.06503824289727184,
+        0.0650674823579919,
+        0.06407470015294213,
+        0.4943568966878009,
+        0.4991923311177608,
+        6.025614218504966,
+        4.043776739829199,
+        0.0650674823579919,
+        0.24430491829670772,
+        0.36810754246156324,
+        0.25844535673079505,
+        0.06407470015294213
+      ],
+      "eligible_sites": 38260,
+      "full_context_sites": 37269
+    },
+    {
+      "clip": "sintel",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/sintel.h264",
+      "sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "features": [
+        0.5277124837835407,
+        0.5655939772681049,
+        0.07826285552888769,
+        0.05928881967425865,
+        0.15109337486211147,
+        0.4175134258007186,
+        0.4516872502372544,
+        6.521328657855189,
+        4.9573533937501635,
+        0.05928881967425865,
+        0.19704756342871974,
+        0.31861008370644345,
+        0.27396015832846665,
+        0.15109337486211147
+      ],
+      "eligible_sites": 155706,
+      "full_context_sites": 154110
+    },
+    {
+      "clip": "sintel",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-penalized/stego/sintel__p64-30b-local-penalized.h264",
+      "sha256": "9e82b1edaf8abed850f30fcc284ea9340359158b09be1a57b65fba5d22fb8496",
+      "features": [
+        0.5276739496230075,
+        0.5658059246794562,
+        0.07827755570830906,
+        0.059282330802673415,
+        0.15126857439491273,
+        0.41729449188012724,
+        0.4514806613426987,
+        6.523024160918655,
+        4.95830577102428,
+        0.059282330802673415,
+        0.1968074751800662,
+        0.31842839530205697,
+        0.2742132243202907,
+        0.15126857439491273
+      ],
+      "eligible_sites": 155706,
+      "full_context_sites": 154110
+    }
+  ],
+  "univariate": [
+    {
+      "name": "agreement_3_of_4_fraction",
+      "auc": 0.6944444444444444,
+      "direction": "as_is",
+      "direction_auc": 0.6944444444444444,
+      "ci95_low": 0.6388888888888888,
+      "ci95_high": 0.9444444444444444,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "agreement_1_of_4_fraction",
+      "auc": 0.3611111111111111,
+      "direction": "inverted",
+      "direction_auc": 0.6388888888888888,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.8611111111111112,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "local_agreement_mean",
+      "auc": 0.6111111111111112,
+      "direction": "as_is",
+      "direction_auc": 0.6111111111111112,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "lag1_disagreement_rate",
+      "auc": 0.3888888888888889,
+      "direction": "inverted",
+      "direction_auc": 0.6111111111111112,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "local_weight_mean",
+      "auc": 0.6111111111111112,
+      "direction": "as_is",
+      "direction_auc": 0.6111111111111112,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "local_weight_variance",
+      "auc": 0.6111111111111112,
+      "direction": "as_is",
+      "direction_auc": 0.6111111111111112,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "local_agreement_variance",
+      "auc": 0.5833333333333334,
+      "direction": "as_is",
+      "direction_auc": 0.5833333333333334,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "all_agree_fraction",
+      "auc": 0.5833333333333334,
+      "direction": "as_is",
+      "direction_auc": 0.5833333333333334,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "agreement_4_of_4_fraction",
+      "auc": 0.5833333333333334,
+      "direction": "as_is",
+      "direction_auc": 0.5833333333333334,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "isolated_fraction",
+      "auc": 0.4166666666666667,
+      "direction": "inverted",
+      "direction_auc": 0.5833333333333333,
+      "ci95_low": 0.5277777777777778,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "lag2_disagreement_rate",
+      "auc": 0.4166666666666667,
+      "direction": "inverted",
+      "direction_auc": 0.5833333333333333,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "agreement_0_of_4_fraction",
+      "auc": 0.4166666666666667,
+      "direction": "inverted",
+      "direction_auc": 0.5833333333333333,
+      "ci95_low": 0.5277777777777778,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "agreement_2_of_4_fraction",
+      "auc": 0.4166666666666667,
+      "direction": "inverted",
+      "direction_auc": 0.5833333333333333,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "name": "one_rate",
+      "auc": 0.5,
+      "direction": "as_is",
+      "direction_auc": 0.5,
+      "ci95_low": 0.5,
+      "ci95_high": 0.7222222222222222,
+      "bootstrap_degenerate_resamples": 0
+    }
+  ],
+  "models": [
+    {
+      "model": "morphology_logistic_C=0.1",
+      "C": 0.1,
+      "pooled_oof_roc_auc": 0.5555555555555556,
+      "ci95_low": 0.4166666666666667,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "model": "morphology_logistic_C=1.0",
+      "C": 1.0,
+      "pooled_oof_roc_auc": 0.5555555555555556,
+      "ci95_low": 0.4166666666666667,
+      "ci95_high": 0.75,
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "model": "morphology_logistic_C=10.0",
+      "C": 10.0,
+      "pooled_oof_roc_auc": 0.6111111111111112,
+      "ci95_low": 0.6111111111111112,
+      "ci95_high": 0.7777777777777778,
+      "bootstrap_degenerate_resamples": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[vidyo1.stego] $ ffmpeg -hide_banner -nostats -v error -xerror -err_detect explode -i outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/stego/vidyo1__p64-30b-local-penalized-slice-stratified.h264 -map 0:v:0 -an -pix_fmt yuv420p -fps_mode passthrough -f rawvideo -y outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/visual/work/vidyo1.stego.yuv
+[exit code: 0]
+[stdout]
+
+[stderr]

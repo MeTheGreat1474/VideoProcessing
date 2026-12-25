@@ -1,0 +1,126 @@
+{
+  "schema": "scss264.i2.broad_followup_legacy_dataset_manifest.v1",
+  "created_at_utc": "2026-12-25T16:10:43+00:00",
+  "protocol": "docs/i2_broad_followup_protocol.md",
+  "protocol_sha256": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+  "condition": "local-consistency",
+  "condition_definition": {
+    "cost_mode": "local-consistency",
+    "selector_mode": "hmac-global",
+    "design": "A",
+    "primary": false,
+    "role": "exploratory-cost-ablation"
+  },
+  "primary_confirmation": false,
+  "role": "exploratory-cost-ablation",
+  "cost_mode": "local-consistency",
+  "selector_mode": "hmac-global",
+  "design": "A",
+  "development_only": false,
+  "confirmation_only": false,
+  "exploratory": true,
+  "embedding_evidence": "outputs/i2_broad_followup/conditions/local-consistency/evidence/embedding_evidence.json",
+  "embedding_evidence_sha256": "ca9118b07ef1f2929343d3ec2cfbd7963b8bf23f91055d8660ec914a1b4e721e",
+  "holdout_manifest": "outputs/i2_broad_followup/holdout/evidence/holdout_build_manifest.json",
+  "holdout_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111",
+  "n_sources": 6,
+  "n_rows": 12,
+  "files": [
+    {
+      "clip": "fourpeople",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/fourpeople.h264",
+      "bytes": 1631522,
+      "sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf"
+    },
+    {
+      "clip": "fourpeople",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/fourpeople__p64-30b-local-consistency.h264",
+      "bytes": 1631522,
+      "sha256": "21a6ea0aa66a6fc337862a164164f3f9fdd5270f1caca8a8f9cd972a376a6f62"
+    },
+    {
+      "clip": "johnny",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/johnny.h264",
+      "bytes": 1000792,
+      "sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927"
+    },
+    {
+      "clip": "johnny",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/johnny__p64-30b-local-consistency.h264",
+      "bytes": 1000792,
+      "sha256": "c51a24ee5bdba90a5b7ddb36f77c849278f5d7a806cb3be9f24f7bb8eeb8a558"
+    },
+    {
+      "clip": "vidyo1",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/vidyo1.h264",
+      "bytes": 1602693,
+      "sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f"
+    },
+    {
+      "clip": "vidyo1",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/vidyo1__p64-30b-local-consistency.h264",
+      "bytes": 1602693,
+      "sha256": "5f454c44291d0a84605fb5ff9dd80f5e4b24638e734cfda62b4e237e25f3e8f9"
+    },
+    {
+      "clip": "ducks",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/ducks.h264",
+      "bytes": 22881649,
+      "sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d"
+    },
+    {
+      "clip": "ducks",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/ducks__p64-30b-local-consistency.h264",
+      "bytes": 22881649,
+      "sha256": "9386ec5d995286e2c6bba376b1dd193b3925f1d5961d77fee66018dd9d5acd25"
+    },
+    {
+      "clip": "in_to_tree",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/in_to_tree.h264",
+      "bytes": 6555256,
+      "sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634"
+    },
+    {
+      "clip": "in_to_tree",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/in_to_tree__p64-30b-local-consistency.h264",
+      "bytes": 6555256,
+      "sha256": "7b1a5f70f57fc899e9b916bb9dc6165eb9fc3df4194802c148d2c7bbdb1f88f8"
+    },
+    {
+      "clip": "sintel",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_broad_followup/holdout/streams/sintel.h264",
+      "bytes": 6578177,
+      "sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36"
+    },
+    {
+      "clip": "sintel",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_broad_followup/conditions/local-consistency/stego/sintel__p64-30b-local-consistency.h264",
+      "bytes": 6578177,
+      "sha256": "404cb42ca4a5e07bfc63bccc701bca26b7995406f0ac32d04d3065a0291db628"
+    }
+  ]
+}

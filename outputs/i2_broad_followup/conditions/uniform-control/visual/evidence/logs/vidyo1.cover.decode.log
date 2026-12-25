@@ -1,0 +1,5 @@
+[vidyo1.cover] $ ffmpeg -hide_banner -nostats -v error -xerror -err_detect explode -i outputs/i2_broad_followup/holdout/streams/vidyo1.h264 -map 0:v:0 -an -pix_fmt yuv420p -fps_mode passthrough -f rawvideo -y outputs/i2_broad_followup/conditions/uniform-control/visual/work/vidyo1.cover.yuv
+[exit code: 0]
+[stdout]
+
+[stderr]

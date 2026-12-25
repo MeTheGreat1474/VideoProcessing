@@ -1,0 +1,5 @@
+[ducks.cover-vs-stego] $ ffmpeg -hide_banner -nostats -v error -f rawvideo -pix_fmt yuv420p -video_size 1280x720 -framerate 30 -i outputs/i2_broad_followup/conditions/uniform-control/visual/work/ducks.cover.yuv -f rawvideo -pix_fmt yuv420p -video_size 1280x720 -framerate 30 -i outputs/i2_broad_followup/conditions/uniform-control/visual/work/ducks.stego.yuv -lavfi [0:v][1:v]ssim=stats_file=outputs/i2_broad_followup/conditions/uniform-control/visual/evidence/logs/ducks.cover-vs-stego.ssim.stats:shortest=1 -f null -
+[exit code: 0]
+[stdout]
+
+[stderr]

@@ -1,0 +1,983 @@
+{
+  "schema": "scss264.i2.broad_followup_combined_detector_summary.v1",
+  "created_at_utc": "2026-12-25T16:33:08+00:00",
+  "protocol": "docs/i2_broad_followup_protocol.md",
+  "protocol_sha256": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+  "condition": "local-penalized-slice-stratified",
+  "condition_definition": {
+    "cost_mode": "local-penalized",
+    "selector_mode": "hmac-slice-stratified",
+    "design": "B",
+    "primary": false,
+    "role": "exploratory-selector-ablation"
+  },
+  "primary_confirmation": false,
+  "confirmation_only": false,
+  "exploratory": true,
+  "role": "exploratory-selector-ablation",
+  "design": "B",
+  "cost_mode": "local-penalized",
+  "selector_mode": "hmac-slice-stratified",
+  "embedding_evidence": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/embedding_evidence.json",
+  "embedding_evidence_sha256": "85b30d112a0c21deccf7707506b0277979d5463dd01c57807a92d2072a0d0305",
+  "holdout_manifest": "outputs/i2_broad_followup/holdout/evidence/holdout_build_manifest.json",
+  "holdout_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111",
+  "aggregator": "scripts/evaluate_i2_broad_followup_combined.py",
+  "aggregator_sha256": "0d8409126a5a2a28af7c24ae8075149b3aa57ea7feaf5f8d0d64d9ed2b73491f",
+  "inputs": {
+    "d1_legacy_results": {
+      "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/detector_legacy/evidence/i2_legacy_detector_results.json",
+      "sha256": "4bcd2f898f34c869a88a7e82a2798364ae53e95afc4a8dbac9862ec594160920"
+    },
+    "d2_morphology_results": {
+      "path": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/detector_morphology/evidence/morphology_results.json",
+      "sha256": "e552776497d2e2e9bb0d7d72192afe1bad82baa77c2912b1af9ac6de25f64465"
+    }
+  },
+  "rule": {
+    "name": "worst-of-74 pooled ROC AUC (D1 + D2)",
+    "comparison": "worst_auc <= threshold",
+    "worst_auc": "maximum pooled ROC AUC over all 74 declared configurations (strongest detector; worse for the defence)",
+    "hard_detector_target_max_auc": 0.7,
+    "stronger_research_aim_max_auc": 0.6,
+    "negative_controls_included": true
+  },
+  "configuration_counts": {
+    "d1": 57,
+    "d1_site_occupancy_negative_controls": 3,
+    "d2_univariate": 14,
+    "d2_logistic": 3,
+    "total": 74,
+    "negative_controls": 3,
+    "signal": 71
+  },
+  "worst": {
+    "auc": 0.7222222222222222,
+    "configs": [
+      "D2::logistic::morphology_logistic_C=10.0"
+    ],
+    "is_negative_control": false,
+    "includes_negative_control": false,
+    "details": [
+      {
+        "id": "D2::logistic::morphology_logistic_C=10.0",
+        "suite": "D2_logistic",
+        "name": "morphology_logistic_C=10.0",
+        "is_negative_control": false,
+        "auc": 0.7222222222222222,
+        "ci95": [
+          0.6388888888888888,
+          0.9444444444444444
+        ],
+        "bootstrap_degenerate_resamples": 0
+      }
+    ]
+  },
+  "worst_signal_excluding_negative_controls": {
+    "auc": 0.7222222222222222,
+    "configs": [
+      "D2::logistic::morphology_logistic_C=10.0"
+    ],
+    "note": "Diagnostic only: maximum pooled ROC AUC among the 71 non-negative-control configurations. The pre-registered worst-of-74 rule includes every configuration, including the three site-occupancy negative controls."
+  },
+  "decision": {
+    "hard_detector_target_met": false,
+    "stronger_research_aim_met": false,
+    "primary_confirmation": false,
+    "role": "exploratory-selector-ablation",
+    "verdict_scope": "exploratory",
+    "confirmation_verdict": null,
+    "verdict": "EXPLORATORY_TARGET_NOT_MET",
+    "interpretation": "Exploratory arm (exploratory-selector-ablation); NOT a primary confirmation. Worst-of-74 pooled ROC AUC = 0.722222; hard target <= 0.700 not met; stronger research aim <= 0.600 not met."
+  },
+  "configurations": [
+    {
+      "id": "D1::single_threshold::global_class_sign[luma_dc]",
+      "suite": "D1",
+      "name": "single_threshold::global_class_sign[luma_dc]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::global_class_sign[luma_ac]",
+      "suite": "D1",
+      "name": "single_threshold::global_class_sign[luma_ac]",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::global_class_sign[chroma_dc]",
+      "suite": "D1",
+      "name": "single_threshold::global_class_sign[chroma_dc]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::global_class_sign[chroma_ac]",
+      "suite": "D1",
+      "name": "single_threshold::global_class_sign[chroma_ac]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::prefix_class_sign[luma_dc]",
+      "suite": "D1",
+      "name": "single_threshold::prefix_class_sign[luma_dc]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::prefix_class_sign[luma_ac]",
+      "suite": "D1",
+      "name": "single_threshold::prefix_class_sign[luma_ac]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::prefix_class_sign[chroma_dc]",
+      "suite": "D1",
+      "name": "single_threshold::prefix_class_sign[chroma_dc]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::prefix_class_sign[chroma_ac]",
+      "suite": "D1",
+      "name": "single_threshold::prefix_class_sign[chroma_ac]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::sign_windows[w1_0_240]",
+      "suite": "D1",
+      "name": "single_threshold::sign_windows[w1_0_240]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::sign_windows[w2_240_480]",
+      "suite": "D1",
+      "name": "single_threshold::sign_windows[w2_240_480]",
+      "is_negative_control": false,
+      "auc": 0.5416666666666666,
+      "ci95": [
+        0.4027777777777778,
+        0.7361111111111112
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::sign_windows[w3_480_720]",
+      "suite": "D1",
+      "name": "single_threshold::sign_windows[w3_480_720]",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.3194444444444444,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::sign_windows[w4_720_960]",
+      "suite": "D1",
+      "name": "single_threshold::sign_windows[w4_720_960]",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.3194444444444444,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::sign_windows[w5_960_1200]",
+      "suite": "D1",
+      "name": "single_threshold::sign_windows[w5_960_1200]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_global[00]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_global[00]",
+      "is_negative_control": false,
+      "auc": 0.5277777777777778,
+      "ci95": [
+        0.3333333333333333,
+        0.7222222222222222
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_global[01]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_global[01]",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2222222222222222,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_global[10]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_global[10]",
+      "is_negative_control": false,
+      "auc": 0.5833333333333334,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_global[11]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_global[11]",
+      "is_negative_control": false,
+      "auc": 0.4166666666666667,
+      "ci95": [
+        0.25,
+        0.3888888888888889
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_prefix[00]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_prefix[00]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_prefix[01]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_prefix[01]",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.3194444444444444,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_prefix[10]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_prefix[10]",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::single_threshold::block_pairs_prefix[11]",
+      "suite": "D1",
+      "name": "single_threshold::block_pairs_prefix[11]",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.2777777777777778,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::global_class_sign::C=0.1",
+      "suite": "D1",
+      "name": "logistic::global_class_sign::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::global_class_sign::C=1",
+      "suite": "D1",
+      "name": "logistic::global_class_sign::C=1",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::global_class_sign::C=10",
+      "suite": "D1",
+      "name": "logistic::global_class_sign::C=10",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::prefix_class_sign::C=0.1",
+      "suite": "D1",
+      "name": "logistic::prefix_class_sign::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::prefix_class_sign::C=1",
+      "suite": "D1",
+      "name": "logistic::prefix_class_sign::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::prefix_class_sign::C=10",
+      "suite": "D1",
+      "name": "logistic::prefix_class_sign::C=10",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::sign_windows::C=0.1",
+      "suite": "D1",
+      "name": "logistic::sign_windows::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5138888888888888,
+      "ci95": [
+        0.3333333333333333,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::sign_windows::C=1",
+      "suite": "D1",
+      "name": "logistic::sign_windows::C=1",
+      "is_negative_control": false,
+      "auc": 0.4583333333333333,
+      "ci95": [
+        0.2774305555555559,
+        0.5972222222222222
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::sign_windows::C=10",
+      "suite": "D1",
+      "name": "logistic::sign_windows::C=10",
+      "is_negative_control": false,
+      "auc": 0.4583333333333333,
+      "ci95": [
+        0.2777777777777778,
+        0.5972222222222222
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_global::C=0.1",
+      "suite": "D1",
+      "name": "logistic::block_pairs_global::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_global::C=1",
+      "suite": "D1",
+      "name": "logistic::block_pairs_global::C=1",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.25,
+        0.5833333333333334
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_global::C=10",
+      "suite": "D1",
+      "name": "logistic::block_pairs_global::C=10",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.25,
+        0.5833333333333334
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_prefix::C=0.1",
+      "suite": "D1",
+      "name": "logistic::block_pairs_prefix::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.2777777777777778,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_prefix::C=1",
+      "suite": "D1",
+      "name": "logistic::block_pairs_prefix::C=1",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.2777777777777778,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::block_pairs_prefix::C=10",
+      "suite": "D1",
+      "name": "logistic::block_pairs_prefix::C=10",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.2777777777777778,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::all_signal::C=0.1",
+      "suite": "D1",
+      "name": "logistic::all_signal::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::all_signal::C=1",
+      "suite": "D1",
+      "name": "logistic::all_signal::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::all_signal::C=10",
+      "suite": "D1",
+      "name": "logistic::all_signal::C=10",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_global_class_sign::C=0.1",
+      "suite": "D1",
+      "name": "logistic::without_global_class_sign::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_global_class_sign::C=1",
+      "suite": "D1",
+      "name": "logistic::without_global_class_sign::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_global_class_sign::C=10",
+      "suite": "D1",
+      "name": "logistic::without_global_class_sign::C=10",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_prefix_class_sign::C=0.1",
+      "suite": "D1",
+      "name": "logistic::without_prefix_class_sign::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_prefix_class_sign::C=1",
+      "suite": "D1",
+      "name": "logistic::without_prefix_class_sign::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_prefix_class_sign::C=10",
+      "suite": "D1",
+      "name": "logistic::without_prefix_class_sign::C=10",
+      "is_negative_control": false,
+      "auc": 0.4444444444444444,
+      "ci95": [
+        0.25,
+        0.5833333333333334
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_sign_windows::C=0.1",
+      "suite": "D1",
+      "name": "logistic::without_sign_windows::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_sign_windows::C=1",
+      "suite": "D1",
+      "name": "logistic::without_sign_windows::C=1",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_sign_windows::C=10",
+      "suite": "D1",
+      "name": "logistic::without_sign_windows::C=10",
+      "is_negative_control": false,
+      "auc": 0.4722222222222222,
+      "ci95": [
+        0.2777777777777778,
+        0.6666666666666666
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_global::C=0.1",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_global::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_global::C=1",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_global::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_global::C=10",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_global::C=10",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_prefix::C=0.1",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_prefix::C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_prefix::C=1",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_prefix::C=1",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.3055555555555556,
+        0.6944444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::without_block_pairs_prefix::C=10",
+      "suite": "D1",
+      "name": "logistic::without_block_pairs_prefix::C=10",
+      "is_negative_control": false,
+      "auc": 0.5277777777777778,
+      "ci95": [
+        0.3333333333333333,
+        0.7222222222222222
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::site_occupancy::C=0.1",
+      "suite": "D1",
+      "name": "logistic::site_occupancy::C=0.1",
+      "is_negative_control": true,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::site_occupancy::C=1",
+      "suite": "D1",
+      "name": "logistic::site_occupancy::C=1",
+      "is_negative_control": true,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D1::logistic::site_occupancy::C=10",
+      "suite": "D1",
+      "name": "logistic::site_occupancy::C=10",
+      "is_negative_control": true,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::agreement_3_of_4_fraction",
+      "suite": "D2_univariate",
+      "name": "agreement_3_of_4_fraction",
+      "is_negative_control": false,
+      "auc": 0.6944444444444444,
+      "ci95": [
+        0.6388888888888888,
+        0.9444444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::agreement_1_of_4_fraction",
+      "suite": "D2_univariate",
+      "name": "agreement_1_of_4_fraction",
+      "is_negative_control": false,
+      "auc": 0.6388888888888888,
+      "ci95": [
+        0.6111111111111112,
+        0.8611111111111112
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::local_agreement_mean",
+      "suite": "D2_univariate",
+      "name": "local_agreement_mean",
+      "is_negative_control": false,
+      "auc": 0.6111111111111112,
+      "ci95": [
+        0.6111111111111112,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::lag1_disagreement_rate",
+      "suite": "D2_univariate",
+      "name": "lag1_disagreement_rate",
+      "is_negative_control": false,
+      "auc": 0.6111111111111112,
+      "ci95": [
+        0.6111111111111112,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::local_weight_mean",
+      "suite": "D2_univariate",
+      "name": "local_weight_mean",
+      "is_negative_control": false,
+      "auc": 0.6111111111111112,
+      "ci95": [
+        0.6111111111111112,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::local_weight_variance",
+      "suite": "D2_univariate",
+      "name": "local_weight_variance",
+      "is_negative_control": false,
+      "auc": 0.6111111111111112,
+      "ci95": [
+        0.6111111111111112,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::local_agreement_variance",
+      "suite": "D2_univariate",
+      "name": "local_agreement_variance",
+      "is_negative_control": false,
+      "auc": 0.5833333333333334,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::all_agree_fraction",
+      "suite": "D2_univariate",
+      "name": "all_agree_fraction",
+      "is_negative_control": false,
+      "auc": 0.5833333333333334,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::agreement_4_of_4_fraction",
+      "suite": "D2_univariate",
+      "name": "agreement_4_of_4_fraction",
+      "is_negative_control": false,
+      "auc": 0.5833333333333334,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::isolated_fraction",
+      "suite": "D2_univariate",
+      "name": "isolated_fraction",
+      "is_negative_control": false,
+      "auc": 0.5833333333333333,
+      "ci95": [
+        0.5277777777777778,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::lag2_disagreement_rate",
+      "suite": "D2_univariate",
+      "name": "lag2_disagreement_rate",
+      "is_negative_control": false,
+      "auc": 0.5833333333333333,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::agreement_0_of_4_fraction",
+      "suite": "D2_univariate",
+      "name": "agreement_0_of_4_fraction",
+      "is_negative_control": false,
+      "auc": 0.5833333333333333,
+      "ci95": [
+        0.5277777777777778,
+        0.7777777777777778
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::agreement_2_of_4_fraction",
+      "suite": "D2_univariate",
+      "name": "agreement_2_of_4_fraction",
+      "is_negative_control": false,
+      "auc": 0.5833333333333333,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::univariate::one_rate",
+      "suite": "D2_univariate",
+      "name": "one_rate",
+      "is_negative_control": false,
+      "auc": 0.5,
+      "ci95": [
+        0.5,
+        0.7222222222222222
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::logistic::morphology_logistic_C=0.1",
+      "suite": "D2_logistic",
+      "name": "morphology_logistic_C=0.1",
+      "is_negative_control": false,
+      "auc": 0.5555555555555556,
+      "ci95": [
+        0.4166666666666667,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::logistic::morphology_logistic_C=1.0",
+      "suite": "D2_logistic",
+      "name": "morphology_logistic_C=1.0",
+      "is_negative_control": false,
+      "auc": 0.5833333333333334,
+      "ci95": [
+        0.6111111111111112,
+        0.75
+      ],
+      "bootstrap_degenerate_resamples": 0
+    },
+    {
+      "id": "D2::logistic::morphology_logistic_C=10.0",
+      "suite": "D2_logistic",
+      "name": "morphology_logistic_C=10.0",
+      "is_negative_control": false,
+      "auc": 0.7222222222222222,
+      "ci95": [
+        0.6388888888888888,
+        0.9444444444444444
+      ],
+      "bootstrap_degenerate_resamples": 0
+    }
+  ]
+}

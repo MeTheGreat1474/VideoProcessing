@@ -1,0 +1,58 @@
+{
+  "schema": "scss264.i2.broad_followup_implementation_freeze.v1",
+  "frozen_at_utc": "2026-12-25T15:35:46+00:00",
+  "git_head": "eef6105637223ef1a9295ac07c7ed7f08352247e",
+  "git_branch": "research/broad-i2",
+  "note": "Written after cover encoding and before generating any new keys, embeddings or detector outcomes. Detector implementations are copied/adapted from the frozen prior G5 suite; original historical files are unchanged.",
+  "files": {
+    "docs/i2_broad_followup_protocol.md": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+    "scripts/build_i2_broad_followup_streams.py": "dce9bf226785c4966181a29b3c93c2e4ae95ec7bc6dfa758ec4426514c098bf4",
+    "scripts/generate_i2_broad_followup.py": "d2fecf289a90eca182181b3333bd05cc5c8e41b2aa086e3b40bf34afb0fc3627",
+    "src/videoprocessing/syndrome.py": "f07b4ead66803d2edca257088acd366111732597e95343ac3886bbbc6deeb339",
+    "src/videoprocessing/cavlc.py": "02d76d76f7cc65819f4e1709e3e6cf692f48917d5f960a7467eb9ba6e0ea0c72",
+    "src/videoprocessing/carrier.py": "9a549281b50551cd68a389ec19b8ef28352f39b9bc5e5d9695c721ecd0159623",
+    "tests/unit/test_syndrome.py": "f0ff48918c9dbfc5c40f9c9ee62d2d3482452e50023d2b55be69fe1a693b7486",
+    "scripts/evaluate_i2_broad_followup_d1.py": "889b8eb8d9f3f86b0aceb7d7eb72d65f9f8019d920cccfbc15e0fd2280df87f6",
+    "scripts/evaluate_i2_broad_followup_d2.py": "6281237ce5a7fdf29d76ec860fee6a86abefc72f218e863ea05d871f793d0673",
+    "scripts/evaluate_i2_broad_followup_combined.py": "0d8409126a5a2a28af7c24ae8075149b3aa57ea7feaf5f8d0d64d9ed2b73491f",
+    "scripts/measure_i2_broad_followup_visual.py": "e17e4d480918c12d8ca00f3665541075a86baae9f8c387eaf5357d3b254267f9",
+    "scripts/check_i2_broad_followup_integrity.py": "edea08dbf88a479cf8bcf2422438b9deedce97c0db82000f0e9aef3744313563",
+    "scripts/resume_i2_broad_followup_slice_paired.py": "269b4d20c25c7981e14fcfe18c31792379181901f9faea58fe3177e7dae0ebc1"
+  },
+  "amendments": [
+    {
+      "amended_at_utc": "2026-12-25T15:44:13+00:00",
+      "reason": "The first manifest was recorded while two read-only-checking subagents were still finalizing new evaluator/support scripts. Those new files changed during final smoke validation; the manifest is reconciled to their final hashes before any real detector, visual, integrity or combined outcome is run. The preregistered protocol, generator, src, tests and old detectors did not change.",
+      "changed_files": {
+        "scripts/evaluate_i2_broad_followup_d1.py": {
+          "from": "9adb0984701f0bf3849809a19fa48029b53c99fc7093cb8a998f711b722846e8",
+          "to": "889b8eb8d9f3f86b0aceb7d7eb72d65f9f8019d920cccfbc15e0fd2280df87f6"
+        },
+        "scripts/evaluate_i2_broad_followup_combined.py": {
+          "from": "7df9e6e41e23716f1bb8077c21a86194cd6f288d163193c59d06b6357acc40f3",
+          "to": "0d8409126a5a2a28af7c24ae8075149b3aa57ea7feaf5f8d0d64d9ed2b73491f"
+        },
+        "scripts/check_i2_broad_followup_integrity.py": {
+          "from": "a4071fa2b21360d4fcf2d2e50cb542f701afaa9831156c9dff44d153c207d7af",
+          "to": "edea08dbf88a479cf8bcf2422438b9deedce97c0db82000f0e9aef3744313563"
+        }
+      }
+    },
+    {
+      "amended_at_utc": "2026-12-25T15:49:33+00:00",
+      "reason": "Bug fixed in the exploratory slice-stratified selector before any slice-stratified stego was produced. First embeds had exposed that 52 short FourPeople slices could not meet the nominal quota; the patched allocator caps each slice at its candidate count and redistributes remaining quotas round-robin in HMAC order. The unchanged hmac-global path was used for the three already-running arms (their evidence records the earlier module hash). Primary comparisons are unaffected. The global generator/protocol, holdout streams, keys, packets and cost/parity equations were not edited. Slice arm will use the paired keys already recorded in the primary evidence.",
+      "changed_files": {
+        "src/videoprocessing/syndrome.py": {
+          "from": "4f66d1ec72b1fc1e1e2b05356ede8799f1d8c35d00579a4ab62b0057a5bbf469",
+          "to": "f07b4ead66803d2edca257088acd366111732597e95343ac3886bbbc6deeb339"
+        },
+        "tests/unit/test_syndrome.py": {
+          "from": "16f20ecb31d62bd1d64398b8733e02fb49b119a7f49eda60e7ed8a086b75a3db",
+          "to": "f0ff48918c9dbfc5c40f9c9ee62d2d3482452e50023d2b55be69fe1a693b7486"
+        }
+      },
+      "paired_resume_driver": "scripts/resume_i2_broad_followup_slice_paired.py",
+      "paired_resume_driver_sha256": "269b4d20c25c7981e14fcfe18c31792379181901f9faea58fe3177e7dae0ebc1"
+    }
+  ]
+}

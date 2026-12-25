@@ -1,0 +1,10 @@
+combined detector summary (local-penalized, primary=True, worst_auc=0.694444, verdict=PASS): outputs/i2_broad_followup/conditions/local-penalized/evidence/combined_detector_summary.json
+combined detector summary (uniform-control, primary=False, worst_auc=0.583333, verdict=EXPLORATORY_TARGET_MET): outputs/i2_broad_followup/conditions/uniform-control/evidence/combined_detector_summary.json
+combined detector summary (local-consistency, primary=False, worst_auc=0.694444, verdict=EXPLORATORY_TARGET_MET): outputs/i2_broad_followup/conditions/local-consistency/evidence/combined_detector_summary.json
+combined detector summary (local-penalized-slice-stratified, primary=False, worst_auc=0.722222, verdict=EXPLORATORY_TARGET_NOT_MET): outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/combined_detector_summary.json
+{
+  "all_conditions_complete": true,
+  "primary_confirmation_verdict": "PASS",
+  "primary_worst_auc": 0.6944444444444444,
+  "top_level_evidence": "outputs/i2_broad_followup/evidence/combined_detector_summary.json"
+}

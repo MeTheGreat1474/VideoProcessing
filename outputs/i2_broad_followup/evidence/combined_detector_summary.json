@@ -1,0 +1,162 @@
+{
+  "schema": "scss264.i2.broad_followup_combined_detector_overview.v1",
+  "created_at_utc": "2026-12-25T16:33:08+00:00",
+  "protocol": "docs/i2_broad_followup_protocol.md",
+  "protocol_sha256": "fd13252b4fe8c3ebf8881617b1850a419339c9590e18582e2fff22d97277e84d",
+  "aggregator": "scripts/evaluate_i2_broad_followup_combined.py",
+  "aggregator_sha256": "0d8409126a5a2a28af7c24ae8075149b3aa57ea7feaf5f8d0d64d9ed2b73491f",
+  "all_conditions_complete": true,
+  "expected_conditions": [
+    "local-penalized",
+    "uniform-control",
+    "local-consistency",
+    "local-penalized-slice-stratified"
+  ],
+  "primary_condition": "local-penalized",
+  "primary_verdict_scope": "primary-confirmation",
+  "primary_confirmation_verdict": "PASS",
+  "primary_result": {
+    "condition": "local-penalized",
+    "role": "primary-confirmation",
+    "primary_confirmation": true,
+    "worst_auc": 0.6944444444444444,
+    "worst_configs": [
+      "D2::univariate::agreement_3_of_4_fraction"
+    ],
+    "hard_detector_target_met": true,
+    "stronger_research_aim_met": false,
+    "verdict_scope": "primary-confirmation",
+    "confirmation_verdict": "PASS",
+    "verdict": "PASS",
+    "interpretation": "Primary confirmation of the pre-registered frozen detector suite: hard detector target met (worst-of-74 pooled ROC AUC = 0.694444; hard target <= 0.700; stronger research aim <= 0.600 not met).",
+    "combined_evidence": "outputs/i2_broad_followup/conditions/local-penalized/evidence/combined_detector_summary.json",
+    "combined_evidence_sha256": "0e62bd4f00f5479fed497b41e70ae6fdff19f0c9c5a4e5f0f322ac851c33cd32"
+  },
+  "conditions": {
+    "local-penalized": {
+      "condition": "local-penalized",
+      "role": "primary-confirmation",
+      "design": "B",
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-global",
+      "primary_confirmation": true,
+      "confirmation_only": true,
+      "exploratory": false,
+      "worst_auc": 0.6944444444444444,
+      "worst_configs": [
+        "D2::univariate::agreement_3_of_4_fraction"
+      ],
+      "configuration_counts": {
+        "d1": 57,
+        "d1_site_occupancy_negative_controls": 3,
+        "d2_univariate": 14,
+        "d2_logistic": 3,
+        "total": 74,
+        "negative_controls": 3,
+        "signal": 71
+      },
+      "hard_detector_target_met": true,
+      "stronger_research_aim_met": false,
+      "verdict_scope": "primary-confirmation",
+      "confirmation_verdict": "PASS",
+      "verdict": "PASS",
+      "interpretation": "Primary confirmation of the pre-registered frozen detector suite: hard detector target met (worst-of-74 pooled ROC AUC = 0.694444; hard target <= 0.700; stronger research aim <= 0.600 not met).",
+      "combined_evidence": "outputs/i2_broad_followup/conditions/local-penalized/evidence/combined_detector_summary.json",
+      "combined_evidence_sha256": "0e62bd4f00f5479fed497b41e70ae6fdff19f0c9c5a4e5f0f322ac851c33cd32"
+    },
+    "uniform-control": {
+      "condition": "uniform-control",
+      "role": "exploratory-cost-ablation",
+      "design": "A",
+      "cost_mode": "uniform-control",
+      "selector_mode": "hmac-global",
+      "primary_confirmation": false,
+      "confirmation_only": false,
+      "exploratory": true,
+      "worst_auc": 0.5833333333333334,
+      "worst_configs": [
+        "D1::logistic::global_class_sign::C=1"
+      ],
+      "configuration_counts": {
+        "d1": 57,
+        "d1_site_occupancy_negative_controls": 3,
+        "d2_univariate": 14,
+        "d2_logistic": 3,
+        "total": 74,
+        "negative_controls": 3,
+        "signal": 71
+      },
+      "hard_detector_target_met": true,
+      "stronger_research_aim_met": true,
+      "verdict_scope": "exploratory",
+      "confirmation_verdict": null,
+      "verdict": "EXPLORATORY_TARGET_MET",
+      "interpretation": "Exploratory arm (exploratory-cost-ablation); NOT a primary confirmation. Worst-of-74 pooled ROC AUC = 0.583333; hard target <= 0.700 met; stronger research aim <= 0.600 met.",
+      "combined_evidence": "outputs/i2_broad_followup/conditions/uniform-control/evidence/combined_detector_summary.json",
+      "combined_evidence_sha256": "439a807f723c1444a5feaa38420e5bdcf8c399f1b8c9486ea715bd1939d4b9e7"
+    },
+    "local-consistency": {
+      "condition": "local-consistency",
+      "role": "exploratory-cost-ablation",
+      "design": "A",
+      "cost_mode": "local-consistency",
+      "selector_mode": "hmac-global",
+      "primary_confirmation": false,
+      "confirmation_only": false,
+      "exploratory": true,
+      "worst_auc": 0.6944444444444444,
+      "worst_configs": [
+        "D2::univariate::agreement_3_of_4_fraction",
+        "D2::logistic::morphology_logistic_C=10.0"
+      ],
+      "configuration_counts": {
+        "d1": 57,
+        "d1_site_occupancy_negative_controls": 3,
+        "d2_univariate": 14,
+        "d2_logistic": 3,
+        "total": 74,
+        "negative_controls": 3,
+        "signal": 71
+      },
+      "hard_detector_target_met": true,
+      "stronger_research_aim_met": false,
+      "verdict_scope": "exploratory",
+      "confirmation_verdict": null,
+      "verdict": "EXPLORATORY_TARGET_MET",
+      "interpretation": "Exploratory arm (exploratory-cost-ablation); NOT a primary confirmation. Worst-of-74 pooled ROC AUC = 0.694444; hard target <= 0.700 met; stronger research aim <= 0.600 not met.",
+      "combined_evidence": "outputs/i2_broad_followup/conditions/local-consistency/evidence/combined_detector_summary.json",
+      "combined_evidence_sha256": "d73e30c8c1fedbd317973b433252a18e3c4858d634af534aac8b3eebabb28ec0"
+    },
+    "local-penalized-slice-stratified": {
+      "condition": "local-penalized-slice-stratified",
+      "role": "exploratory-selector-ablation",
+      "design": "B",
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "primary_confirmation": false,
+      "confirmation_only": false,
+      "exploratory": true,
+      "worst_auc": 0.7222222222222222,
+      "worst_configs": [
+        "D2::logistic::morphology_logistic_C=10.0"
+      ],
+      "configuration_counts": {
+        "d1": 57,
+        "d1_site_occupancy_negative_controls": 3,
+        "d2_univariate": 14,
+        "d2_logistic": 3,
+        "total": 74,
+        "negative_controls": 3,
+        "signal": 71
+      },
+      "hard_detector_target_met": false,
+      "stronger_research_aim_met": false,
+      "verdict_scope": "exploratory",
+      "confirmation_verdict": null,
+      "verdict": "EXPLORATORY_TARGET_NOT_MET",
+      "interpretation": "Exploratory arm (exploratory-selector-ablation); NOT a primary confirmation. Worst-of-74 pooled ROC AUC = 0.722222; hard target <= 0.700 not met; stronger research aim <= 0.600 not met.",
+      "combined_evidence": "outputs/i2_broad_followup/conditions/local-penalized-slice-stratified/evidence/combined_detector_summary.json",
+      "combined_evidence_sha256": "a23c10475334b2c23d264650962a5dfca56fea880ea2d596695e367cdac055c3"
+    }
+  }
+}

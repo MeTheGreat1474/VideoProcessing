@@ -1,0 +1,2310 @@
+{
+  "clip": "ducks",
+  "cover": "outputs/i2_broad_followup/holdout/streams/ducks.h264",
+  "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+  "cover_bytes": 22881649,
+  "frames": 500,
+  "parse_counts": {
+    "all_cavlc_trailing_sign_sites": 19000609,
+    "all_ebsp_safe_trailing_sign_sites": 9231799,
+    "frozen_scope_ebsp_safe_sites_from_expanded_parse": 1061823,
+    "manifest_frozen_scope_eligible_sites": 1061823,
+    "additional_ebsp_safe_sites": 8169976,
+    "ratio_all_safe_to_frozen_scope": 8.694291798162217,
+    "ratio_additional_to_frozen_scope": 7.694291798162217
+  },
+  "by_slice_scope": {
+    "B_nonref": {
+      "all": 2326264,
+      "all_ebsp_safe": 1130088,
+      "additional_safe": 68265
+    },
+    "B_ref": {
+      "all": 5233657,
+      "all_ebsp_safe": 2549550,
+      "additional_safe": 2549550
+    },
+    "I_ref": {
+      "all": 97242,
+      "all_ebsp_safe": 47350,
+      "additional_safe": 47350
+    },
+    "P_ref": {
+      "all": 11343446,
+      "all_ebsp_safe": 5504811,
+      "additional_safe": 5504811
+    }
+  },
+  "by_category": {
+    "chroma_ac": {
+      "all": 1376601,
+      "all_ebsp_safe": 674308,
+      "additional_safe": 674308
+    },
+    "chroma_dc": {
+      "all": 958021,
+      "all_ebsp_safe": 441608,
+      "additional_safe": 441608
+    },
+    "luma_ac": {
+      "all": 16664026,
+      "all_ebsp_safe": 8114997,
+      "additional_safe": 7053209
+    },
+    "luma_dc": {
+      "all": 1961,
+      "all_ebsp_safe": 886,
+      "additional_safe": 851
+    }
+  },
+  "sample_decode_test": {
+    "purpose": "Empirical legality check only; not a carrier capacity measurement, payload trial, or detector result.",
+    "population": "additional_ebsp_safe_sites only (outside frozen luma/non-reference-B scope)",
+    "selection": "deterministic evenly spaced sample within each slice-scope x block-category stratum; up to 16 per stratum",
+    "sample_size": 214,
+    "sample_strata": {
+      "B_nonref|chroma_ac": {
+        "population": 18873,
+        "selected": 16
+      },
+      "B_nonref|chroma_dc": {
+        "population": 49392,
+        "selected": 16
+      },
+      "B_ref|chroma_ac": {
+        "population": 85165,
+        "selected": 16
+      },
+      "B_ref|chroma_dc": {
+        "population": 96880,
+        "selected": 16
+      },
+      "B_ref|luma_ac": {
+        "population": 2367458,
+        "selected": 16
+      },
+      "B_ref|luma_dc": {
+        "population": 47,
+        "selected": 16
+      },
+      "I_ref|chroma_ac": {
+        "population": 9074,
+        "selected": 16
+      },
+      "I_ref|chroma_dc": {
+        "population": 3000,
+        "selected": 16
+      },
+      "I_ref|luma_ac": {
+        "population": 35270,
+        "selected": 16
+      },
+      "I_ref|luma_dc": {
+        "population": 6,
+        "selected": 6
+      },
+      "P_ref|chroma_ac": {
+        "population": 561196,
+        "selected": 16
+      },
+      "P_ref|chroma_dc": {
+        "population": 292336,
+        "selected": 16
+      },
+      "P_ref|luma_ac": {
+        "population": 4650481,
+        "selected": 16
+      },
+      "P_ref|luma_dc": {
+        "population": 798,
+        "selected": 16
+      }
+    },
+    "bytes_changed": 214,
+    "file_length_unchanged": true,
+    "sample_sha256": "2e01e4c67a9947a3c4af767118902f269b189e055eaeab5c7adf5a63cd41da93",
+    "selected_sites": [
+      {
+        "nal_index": 3,
+        "rbsp_bit": 93,
+        "file_offset": 742,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 0,
+        "block": "luma_AC0",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 436,
+        "file_offset": 785,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 0,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 941,
+        "file_offset": 848,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 55789,
+        "file_offset": 7704,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 178,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 59455,
+        "file_offset": 8162,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 189,
+        "block": "luma_AC14",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 77485,
+        "file_offset": 10416,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 251,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 112636,
+        "file_offset": 14810,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 370,
+        "block": "V_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 118373,
+        "file_offset": 15527,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 391,
+        "block": "luma_AC9",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 143500,
+        "file_offset": 18668,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 472,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 166551,
+        "file_offset": 21549,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 547,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 175343,
+        "file_offset": 22648,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 580,
+        "block": "luma_AC7",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 207734,
+        "file_offset": 26697,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 681,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 224869,
+        "file_offset": 28839,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 737,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 237293,
+        "file_offset": 30392,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 776,
+        "block": "luma_AC14",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 289439,
+        "file_offset": 36910,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 939,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 290765,
+        "file_offset": 37076,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 942,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 297300,
+        "file_offset": 37893,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 960,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 346647,
+        "file_offset": 44061,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 1112,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 356325,
+        "file_offset": 45271,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1145,
+        "block": "luma_AC2",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 378420,
+        "file_offset": 48033,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 1207,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 407900,
+        "file_offset": 51718,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 1298,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 419901,
+        "file_offset": 53218,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1334,
+        "block": "luma_AC10",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 451077,
+        "file_offset": 57115,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1438,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 469662,
+        "file_offset": 59438,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 1504,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 481239,
+        "file_offset": 60885,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 1538,
+        "block": "luma_AC2",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 519573,
+        "file_offset": 65677,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1680,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 528389,
+        "file_offset": 66779,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 1718,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 540383,
+        "file_offset": 68278,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 1762,
+        "block": "luma_AC9",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 585527,
+        "file_offset": 73921,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 1946,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 591494,
+        "file_offset": 74667,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 1965,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 594414,
+        "file_offset": 75032,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 1976,
+        "block": "luma_AC10",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 649645,
+        "file_offset": 81936,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 2174,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 652534,
+        "file_offset": 82297,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 2189,
+        "block": "luma_AC6",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 653861,
+        "file_offset": 82463,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 2193,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 707335,
+        "file_offset": 89147,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 2411,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 709884,
+        "file_offset": 89466,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 2426,
+        "block": "luma_AC11",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 720068,
+        "file_offset": 90739,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 2470,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 751948,
+        "file_offset": 94724,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 2643,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 767287,
+        "file_offset": 96641,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 2731,
+        "block": "luma_AC13",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 779015,
+        "file_offset": 98107,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 2798,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 795430,
+        "file_offset": 100159,
+        "mask": 2,
+        "slice_index": 0,
+        "mb_index": 2891,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 815380,
+        "file_offset": 102653,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 3010,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 826957,
+        "file_offset": 104100,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3081,
+        "block": "luma_AC0",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 834381,
+        "file_offset": 105028,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3133,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 836028,
+        "file_offset": 105234,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 3144,
+        "block": "V_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 840516,
+        "file_offset": 105795,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 3178,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 848413,
+        "file_offset": 106782,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3229,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 865133,
+        "file_offset": 108872,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3353,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 866820,
+        "file_offset": 109083,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 3361,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 884391,
+        "file_offset": 111279,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 3500,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 887452,
+        "file_offset": 111662,
+        "mask": 8,
+        "slice_index": 0,
+        "mb_index": 3525,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 895789,
+        "file_offset": 112704,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3596,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 896455,
+        "file_offset": 112787,
+        "mask": 1,
+        "slice_index": 0,
+        "mb_index": 3599,
+        "block": "luma_AC11",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 3,
+        "rbsp_bit": 896557,
+        "file_offset": 112800,
+        "mask": 4,
+        "slice_index": 0,
+        "mb_index": 3599,
+        "block": "V_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 4,
+        "rbsp_bit": 85,
+        "file_offset": 112817,
+        "mask": 4,
+        "slice_index": 1,
+        "mb_index": 0,
+        "block": "luma_AC2",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 4,
+        "rbsp_bit": 263,
+        "file_offset": 112839,
+        "mask": 1,
+        "slice_index": 1,
+        "mb_index": 0,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 4,
+        "rbsp_bit": 276,
+        "file_offset": 112841,
+        "mask": 8,
+        "slice_index": 1,
+        "mb_index": 0,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 4,
+        "rbsp_bit": 620023,
+        "file_offset": 190309,
+        "mask": 1,
+        "slice_index": 1,
+        "mb_index": 2694,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 5,
+        "rbsp_bit": 61,
+        "file_offset": 203094,
+        "mask": 4,
+        "slice_index": 2,
+        "mb_index": 0,
+        "block": "luma_AC2",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 5,
+        "rbsp_bit": 511,
+        "file_offset": 203150,
+        "mask": 1,
+        "slice_index": 2,
+        "mb_index": 6,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 5,
+        "rbsp_bit": 3382,
+        "file_offset": 203509,
+        "mask": 2,
+        "slice_index": 2,
+        "mb_index": 88,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 6,
+        "rbsp_bit": 182,
+        "file_offset": 225422,
+        "mask": 2,
+        "slice_index": 3,
+        "mb_index": 60,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 6,
+        "rbsp_bit": 396,
+        "file_offset": 225449,
+        "mask": 8,
+        "slice_index": 3,
+        "mb_index": 71,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 36,
+        "rbsp_bit": 441604,
+        "file_offset": 1174974,
+        "mask": 8,
+        "slice_index": 33,
+        "mb_index": 1754,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 36,
+        "rbsp_bit": 489069,
+        "file_offset": 1180907,
+        "mask": 4,
+        "slice_index": 33,
+        "mb_index": 1970,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 41,
+        "rbsp_bit": 60479,
+        "file_offset": 1346280,
+        "mask": 1,
+        "slice_index": 38,
+        "mb_index": 1174,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 41,
+        "rbsp_bit": 105308,
+        "file_offset": 1351884,
+        "mask": 8,
+        "slice_index": 38,
+        "mb_index": 1706,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 44,
+        "rbsp_bit": 426268,
+        "file_offset": 1427490,
+        "mask": 8,
+        "slice_index": 41,
+        "mb_index": 1660,
+        "block": "luma_AC9",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 51,
+        "rbsp_bit": 151,
+        "file_offset": 1623422,
+        "mask": 1,
+        "slice_index": 48,
+        "mb_index": 8,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 67,
+        "rbsp_bit": 42101,
+        "file_offset": 2142774,
+        "mask": 4,
+        "slice_index": 64,
+        "mb_index": 2871,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 72,
+        "rbsp_bit": 31877,
+        "file_offset": 2278301,
+        "mask": 4,
+        "slice_index": 69,
+        "mb_index": 143,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 72,
+        "rbsp_bit": 247262,
+        "file_offset": 2305224,
+        "mask": 2,
+        "slice_index": 69,
+        "mb_index": 1026,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 73,
+        "rbsp_bit": 45068,
+        "file_offset": 2371233,
+        "mask": 8,
+        "slice_index": 70,
+        "mb_index": 1042,
+        "block": "luma_AC8",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 73,
+        "rbsp_bit": 113140,
+        "file_offset": 2379742,
+        "mask": 8,
+        "slice_index": 70,
+        "mb_index": 1813,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 77,
+        "rbsp_bit": 87767,
+        "file_offset": 2505626,
+        "mask": 1,
+        "slice_index": 74,
+        "mb_index": 1416,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 77,
+        "rbsp_bit": 171693,
+        "file_offset": 2516117,
+        "mask": 4,
+        "slice_index": 74,
+        "mb_index": 2276,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 80,
+        "rbsp_bit": 685039,
+        "file_offset": 2622479,
+        "mask": 1,
+        "slice_index": 77,
+        "mb_index": 3193,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 87,
+        "rbsp_bit": 18126,
+        "file_offset": 2811527,
+        "mask": 2,
+        "slice_index": 84,
+        "mb_index": 1169,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 88,
+        "rbsp_bit": 135804,
+        "file_offset": 2838348,
+        "mask": 8,
+        "slice_index": 85,
+        "mb_index": 619,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 89,
+        "rbsp_bit": 191756,
+        "file_offset": 2937634,
+        "mask": 8,
+        "slice_index": 86,
+        "mb_index": 1972,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 91,
+        "rbsp_bit": 7687,
+        "file_offset": 2964193,
+        "mask": 1,
+        "slice_index": 88,
+        "mb_index": 790,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 93,
+        "rbsp_bit": 109076,
+        "file_offset": 3084113,
+        "mask": 8,
+        "slice_index": 90,
+        "mb_index": 1330,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 97,
+        "rbsp_bit": 73543,
+        "file_offset": 3248473,
+        "mask": 1,
+        "slice_index": 94,
+        "mb_index": 1089,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 97,
+        "rbsp_bit": 159773,
+        "file_offset": 3259252,
+        "mask": 4,
+        "slice_index": 94,
+        "mb_index": 1550,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 99,
+        "rbsp_bit": 102485,
+        "file_offset": 3315918,
+        "mask": 4,
+        "slice_index": 96,
+        "mb_index": 1783,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 101,
+        "rbsp_bit": 35631,
+        "file_offset": 3425888,
+        "mask": 1,
+        "slice_index": 98,
+        "mb_index": 722,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 101,
+        "rbsp_bit": 140572,
+        "file_offset": 3439006,
+        "mask": 8,
+        "slice_index": 98,
+        "mb_index": 1411,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 101,
+        "rbsp_bit": 298052,
+        "file_offset": 3458691,
+        "mask": 8,
+        "slice_index": 98,
+        "mb_index": 2289,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 103,
+        "rbsp_bit": 34639,
+        "file_offset": 3493468,
+        "mask": 1,
+        "slice_index": 100,
+        "mb_index": 1064,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 104,
+        "rbsp_bit": 401462,
+        "file_offset": 3562387,
+        "mask": 2,
+        "slice_index": 101,
+        "mb_index": 1543,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 104,
+        "rbsp_bit": 485519,
+        "file_offset": 3572894,
+        "mask": 1,
+        "slice_index": 101,
+        "mb_index": 1813,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 105,
+        "rbsp_bit": 21918,
+        "file_offset": 3614245,
+        "mask": 2,
+        "slice_index": 102,
+        "mb_index": 506,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 105,
+        "rbsp_bit": 52390,
+        "file_offset": 3618054,
+        "mask": 2,
+        "slice_index": 102,
+        "mb_index": 871,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 105,
+        "rbsp_bit": 192302,
+        "file_offset": 3635543,
+        "mask": 2,
+        "slice_index": 102,
+        "mb_index": 1648,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 106,
+        "rbsp_bit": 173454,
+        "file_offset": 3681437,
+        "mask": 2,
+        "slice_index": 103,
+        "mb_index": 2634,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 108,
+        "rbsp_bit": 39957,
+        "file_offset": 3712688,
+        "mask": 4,
+        "slice_index": 105,
+        "mb_index": 172,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 109,
+        "rbsp_bit": 18173,
+        "file_offset": 3811868,
+        "mask": 4,
+        "slice_index": 106,
+        "mb_index": 396,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 113,
+        "rbsp_bit": 74679,
+        "file_offset": 4025792,
+        "mask": 1,
+        "slice_index": 110,
+        "mb_index": 963,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 114,
+        "rbsp_bit": 17860,
+        "file_offset": 4072193,
+        "mask": 8,
+        "slice_index": 111,
+        "mb_index": 659,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 115,
+        "rbsp_bit": 202548,
+        "file_offset": 4120054,
+        "mask": 8,
+        "slice_index": 112,
+        "mb_index": 3240,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 117,
+        "rbsp_bit": 58668,
+        "file_offset": 4234950,
+        "mask": 8,
+        "slice_index": 114,
+        "mb_index": 821,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 117,
+        "rbsp_bit": 76455,
+        "file_offset": 4237173,
+        "mask": 1,
+        "slice_index": 114,
+        "mb_index": 963,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 117,
+        "rbsp_bit": 87927,
+        "file_offset": 4238607,
+        "mask": 1,
+        "slice_index": 114,
+        "mb_index": 1040,
+        "block": "luma_AC9",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 117,
+        "rbsp_bit": 235701,
+        "file_offset": 4257079,
+        "mask": 4,
+        "slice_index": 114,
+        "mb_index": 1666,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 119,
+        "rbsp_bit": 219542,
+        "file_offset": 4338420,
+        "mask": 2,
+        "slice_index": 116,
+        "mb_index": 3299,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 120,
+        "rbsp_bit": 412492,
+        "file_offset": 4390566,
+        "mask": 8,
+        "slice_index": 117,
+        "mb_index": 1490,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 124,
+        "rbsp_bit": 517549,
+        "file_offset": 4623730,
+        "mask": 4,
+        "slice_index": 121,
+        "mb_index": 1761,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 127,
+        "rbsp_bit": 212143,
+        "file_offset": 4785158,
+        "mask": 1,
+        "slice_index": 124,
+        "mb_index": 3299,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 129,
+        "rbsp_bit": 58839,
+        "file_offset": 4907149,
+        "mask": 1,
+        "slice_index": 126,
+        "mb_index": 715,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 131,
+        "rbsp_bit": 2334,
+        "file_offset": 4987681,
+        "mask": 2,
+        "slice_index": 128,
+        "mb_index": 38,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 133,
+        "rbsp_bit": 5998,
+        "file_offset": 5131481,
+        "mask": 2,
+        "slice_index": 130,
+        "mb_index": 71,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 133,
+        "rbsp_bit": 340855,
+        "file_offset": 5173338,
+        "mask": 1,
+        "slice_index": 130,
+        "mb_index": 2032,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 135,
+        "rbsp_bit": 218559,
+        "file_offset": 5248124,
+        "mask": 1,
+        "slice_index": 132,
+        "mb_index": 3373,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 136,
+        "rbsp_bit": 508702,
+        "file_offset": 5312041,
+        "mask": 2,
+        "slice_index": 133,
+        "mb_index": 1676,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 136,
+        "rbsp_bit": 740229,
+        "file_offset": 5340982,
+        "mask": 4,
+        "slice_index": 133,
+        "mb_index": 2396,
+        "block": "V_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 136,
+        "rbsp_bit": 770436,
+        "file_offset": 5344758,
+        "mask": 8,
+        "slice_index": 133,
+        "mb_index": 2528,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 137,
+        "rbsp_bit": 37655,
+        "file_offset": 5369814,
+        "mask": 1,
+        "slice_index": 134,
+        "mb_index": 411,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 141,
+        "rbsp_bit": 440085,
+        "file_offset": 5653238,
+        "mask": 4,
+        "slice_index": 138,
+        "mb_index": 2679,
+        "block": "luma_AC11",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 146,
+        "rbsp_bit": 161223,
+        "file_offset": 5913179,
+        "mask": 1,
+        "slice_index": 143,
+        "mb_index": 2652,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 147,
+        "rbsp_bit": 162516,
+        "file_offset": 5936082,
+        "mask": 8,
+        "slice_index": 144,
+        "mb_index": 2507,
+        "block": "V_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 153,
+        "rbsp_bit": 29598,
+        "file_offset": 6295022,
+        "mask": 2,
+        "slice_index": 150,
+        "mb_index": 465,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 153,
+        "rbsp_bit": 188740,
+        "file_offset": 6314915,
+        "mask": 8,
+        "slice_index": 150,
+        "mb_index": 1414,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 156,
+        "rbsp_bit": 533661,
+        "file_offset": 6463220,
+        "mask": 4,
+        "slice_index": 153,
+        "mb_index": 1685,
+        "block": "luma_AC1",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 156,
+        "rbsp_bit": 935710,
+        "file_offset": 6513476,
+        "mask": 2,
+        "slice_index": 153,
+        "mb_index": 3254,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 159,
+        "rbsp_bit": 165975,
+        "file_offset": 6622348,
+        "mask": 1,
+        "slice_index": 156,
+        "mb_index": 2967,
+        "block": "V_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 167,
+        "rbsp_bit": 6133,
+        "file_offset": 7058281,
+        "mask": 4,
+        "slice_index": 164,
+        "mb_index": 308,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 168,
+        "rbsp_bit": 639821,
+        "file_offset": 7160407,
+        "mask": 4,
+        "slice_index": 165,
+        "mb_index": 1920,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 169,
+        "rbsp_bit": 74391,
+        "file_offset": 7213466,
+        "mask": 1,
+        "slice_index": 166,
+        "mb_index": 850,
+        "block": "luma_AC7",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 172,
+        "rbsp_bit": 176414,
+        "file_offset": 7332561,
+        "mask": 2,
+        "slice_index": 169,
+        "mb_index": 695,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 172,
+        "rbsp_bit": 670846,
+        "file_offset": 7394365,
+        "mask": 2,
+        "slice_index": 169,
+        "mb_index": 2023,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 177,
+        "rbsp_bit": 357398,
+        "file_offset": 7705863,
+        "mask": 2,
+        "slice_index": 174,
+        "mb_index": 1954,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 181,
+        "rbsp_bit": 507943,
+        "file_offset": 7955802,
+        "mask": 1,
+        "slice_index": 178,
+        "mb_index": 3562,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 182,
+        "rbsp_bit": 63694,
+        "file_offset": 7963853,
+        "mask": 2,
+        "slice_index": 179,
+        "mb_index": 1311,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 188,
+        "rbsp_bit": 130580,
+        "file_offset": 8240540,
+        "mask": 8,
+        "slice_index": 185,
+        "mb_index": 504,
+        "block": "luma_AC12",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 192,
+        "rbsp_bit": 255092,
+        "file_offset": 8487594,
+        "mask": 8,
+        "slice_index": 189,
+        "mb_index": 900,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 193,
+        "rbsp_bit": 25941,
+        "file_offset": 8584302,
+        "mask": 4,
+        "slice_index": 190,
+        "mb_index": 289,
+        "block": "luma_AC8",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 194,
+        "rbsp_bit": 163757,
+        "file_offset": 8667961,
+        "mask": 4,
+        "slice_index": 191,
+        "mb_index": 3594,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 204,
+        "rbsp_bit": 641647,
+        "file_offset": 9222831,
+        "mask": 1,
+        "slice_index": 201,
+        "mb_index": 1887,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 208,
+        "rbsp_bit": 58036,
+        "file_offset": 9377194,
+        "mask": 8,
+        "slice_index": 205,
+        "mb_index": 215,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 208,
+        "rbsp_bit": 611596,
+        "file_offset": 9446389,
+        "mask": 8,
+        "slice_index": 205,
+        "mb_index": 1806,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 213,
+        "rbsp_bit": 31533,
+        "file_offset": 9731710,
+        "mask": 4,
+        "slice_index": 210,
+        "mb_index": 381,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 213,
+        "rbsp_bit": 404837,
+        "file_offset": 9778373,
+        "mask": 4,
+        "slice_index": 210,
+        "mb_index": 2280,
+        "block": "luma_AC4",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 216,
+        "rbsp_bit": 457372,
+        "file_offset": 9886546,
+        "mask": 8,
+        "slice_index": 213,
+        "mb_index": 1412,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 217,
+        "rbsp_bit": 386550,
+        "file_offset": 10003947,
+        "mask": 2,
+        "slice_index": 214,
+        "mb_index": 2173,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 230,
+        "rbsp_bit": 10383,
+        "file_offset": 10712803,
+        "mask": 1,
+        "slice_index": 227,
+        "mb_index": 477,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 232,
+        "rbsp_bit": 168748,
+        "file_offset": 10768771,
+        "mask": 8,
+        "slice_index": 229,
+        "mb_index": 623,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 237,
+        "rbsp_bit": 221894,
+        "file_offset": 11133468,
+        "mask": 2,
+        "slice_index": 234,
+        "mb_index": 1451,
+        "block": "luma_AC0",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 240,
+        "rbsp_bit": 966940,
+        "file_offset": 11322160,
+        "mask": 8,
+        "slice_index": 237,
+        "mb_index": 2993,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 243,
+        "rbsp_bit": 80420,
+        "file_offset": 11419756,
+        "mask": 8,
+        "slice_index": 240,
+        "mb_index": 1748,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 244,
+        "rbsp_bit": 17614,
+        "file_offset": 11429137,
+        "mask": 2,
+        "slice_index": 241,
+        "mb_index": 69,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 244,
+        "rbsp_bit": 581975,
+        "file_offset": 11499682,
+        "mask": 1,
+        "slice_index": 241,
+        "mb_index": 1734,
+        "block": "luma_AC10",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 252,
+        "rbsp_bit": 967269,
+        "file_offset": 11990075,
+        "mask": 4,
+        "slice_index": 249,
+        "mb_index": 3262,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 253,
+        "rbsp_bit": 391006,
+        "file_offset": 12042345,
+        "mask": 2,
+        "slice_index": 250,
+        "mb_index": 2380,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 257,
+        "rbsp_bit": 325092,
+        "file_offset": 12250092,
+        "mask": 8,
+        "slice_index": 254,
+        "mb_index": 1913,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 261,
+        "rbsp_bit": 116038,
+        "file_offset": 12439027,
+        "mask": 2,
+        "slice_index": 258,
+        "mb_index": 1037,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 266,
+        "rbsp_bit": 442447,
+        "file_offset": 12759635,
+        "mask": 1,
+        "slice_index": 263,
+        "mb_index": 2704,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 267,
+        "rbsp_bit": 53454,
+        "file_offset": 12771144,
+        "mask": 2,
+        "slice_index": 264,
+        "mb_index": 1370,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 273,
+        "rbsp_bit": 162774,
+        "file_offset": 13018936,
+        "mask": 2,
+        "slice_index": 270,
+        "mb_index": 613,
+        "block": "luma_AC1",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 277,
+        "rbsp_bit": 182733,
+        "file_offset": 13227516,
+        "mask": 4,
+        "slice_index": 274,
+        "mb_index": 674,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 277,
+        "rbsp_bit": 761967,
+        "file_offset": 13299920,
+        "mask": 1,
+        "slice_index": 274,
+        "mb_index": 2298,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 281,
+        "rbsp_bit": 541860,
+        "file_offset": 13474304,
+        "mask": 8,
+        "slice_index": 278,
+        "mb_index": 1675,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 286,
+        "rbsp_bit": 205710,
+        "file_offset": 13758163,
+        "mask": 2,
+        "slice_index": 283,
+        "mb_index": 1554,
+        "block": "luma_AC2",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 290,
+        "rbsp_bit": 307687,
+        "file_offset": 13968586,
+        "mask": 1,
+        "slice_index": 287,
+        "mb_index": 2065,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 301,
+        "rbsp_bit": 769781,
+        "file_offset": 14490432,
+        "mask": 4,
+        "slice_index": 298,
+        "mb_index": 2382,
+        "block": "luma_AC14",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 302,
+        "rbsp_bit": 336631,
+        "file_offset": 14556727,
+        "mask": 1,
+        "slice_index": 299,
+        "mb_index": 2317,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 307,
+        "rbsp_bit": 31820,
+        "file_offset": 14759702,
+        "mask": 8,
+        "slice_index": 304,
+        "mb_index": 1278,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 309,
+        "rbsp_bit": 812990,
+        "file_offset": 14880264,
+        "mask": 2,
+        "slice_index": 306,
+        "mb_index": 2565,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 313,
+        "rbsp_bit": 405911,
+        "file_offset": 15018570,
+        "mask": 1,
+        "slice_index": 310,
+        "mb_index": 1339,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 314,
+        "rbsp_bit": 155039,
+        "file_offset": 15106185,
+        "mask": 1,
+        "slice_index": 311,
+        "mb_index": 1340,
+        "block": "luma_AC8",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 317,
+        "rbsp_bit": 900935,
+        "file_offset": 15265592,
+        "mask": 1,
+        "slice_index": 314,
+        "mb_index": 3055,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 320,
+        "rbsp_bit": 58511,
+        "file_offset": 15336097,
+        "mask": 1,
+        "slice_index": 317,
+        "mb_index": 2476,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 326,
+        "rbsp_bit": 170350,
+        "file_offset": 15661465,
+        "mask": 2,
+        "slice_index": 323,
+        "mb_index": 1459,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 333,
+        "rbsp_bit": 670436,
+        "file_offset": 15970262,
+        "mask": 8,
+        "slice_index": 330,
+        "mb_index": 2109,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 342,
+        "rbsp_bit": 231516,
+        "file_offset": 16392055,
+        "mask": 8,
+        "slice_index": 339,
+        "mb_index": 1862,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 345,
+        "rbsp_bit": 147855,
+        "file_offset": 16442936,
+        "mask": 1,
+        "slice_index": 342,
+        "mb_index": 581,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 345,
+        "rbsp_bit": 470397,
+        "file_offset": 16483254,
+        "mask": 4,
+        "slice_index": 342,
+        "mb_index": 1534,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 346,
+        "rbsp_bit": 16303,
+        "file_offset": 16542954,
+        "mask": 1,
+        "slice_index": 343,
+        "mb_index": 249,
+        "block": "luma_AC10",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 351,
+        "rbsp_bit": 37093,
+        "file_offset": 16769669,
+        "mask": 4,
+        "slice_index": 348,
+        "mb_index": 2059,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 357,
+        "rbsp_bit": 909477,
+        "file_offset": 17066595,
+        "mask": 4,
+        "slice_index": 354,
+        "mb_index": 3390,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 362,
+        "rbsp_bit": 22030,
+        "file_offset": 17246490,
+        "mask": 2,
+        "slice_index": 359,
+        "mb_index": 399,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 365,
+        "rbsp_bit": 840286,
+        "file_offset": 17404694,
+        "mask": 2,
+        "slice_index": 362,
+        "mb_index": 2820,
+        "block": "luma_AC14",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 377,
+        "rbsp_bit": 371887,
+        "file_offset": 17860463,
+        "mask": 1,
+        "slice_index": 374,
+        "mb_index": 1274,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 377,
+        "rbsp_bit": 400524,
+        "file_offset": 17864043,
+        "mask": 8,
+        "slice_index": 374,
+        "mb_index": 1351,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 378,
+        "rbsp_bit": 121662,
+        "file_offset": 17944563,
+        "mask": 2,
+        "slice_index": 375,
+        "mb_index": 1299,
+        "block": "luma_AC5",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 382,
+        "rbsp_bit": 145823,
+        "file_offset": 18117648,
+        "mask": 1,
+        "slice_index": 379,
+        "mb_index": 1438,
+        "block": "U_AC2",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 394,
+        "rbsp_bit": 279615,
+        "file_offset": 18633752,
+        "mask": 1,
+        "slice_index": 391,
+        "mb_index": 2353,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 399,
+        "rbsp_bit": 43910,
+        "file_offset": 18811544,
+        "mask": 2,
+        "slice_index": 396,
+        "mb_index": 2450,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 401,
+        "rbsp_bit": 308501,
+        "file_offset": 18857992,
+        "mask": 4,
+        "slice_index": 398,
+        "mb_index": 1129,
+        "block": "luma_AC3",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 407,
+        "rbsp_bit": 2775,
+        "file_offset": 19136918,
+        "mask": 1,
+        "slice_index": 404,
+        "mb_index": 389,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 409,
+        "rbsp_bit": 227518,
+        "file_offset": 19176271,
+        "mask": 2,
+        "slice_index": 406,
+        "mb_index": 878,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 409,
+        "rbsp_bit": 545205,
+        "file_offset": 19215982,
+        "mask": 4,
+        "slice_index": 406,
+        "mb_index": 1805,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 414,
+        "rbsp_bit": 215103,
+        "file_offset": 19448849,
+        "mask": 1,
+        "slice_index": 411,
+        "mb_index": 1869,
+        "block": "luma_AC14",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 422,
+        "rbsp_bit": 25647,
+        "file_offset": 19750978,
+        "mask": 1,
+        "slice_index": 419,
+        "mb_index": 479,
+        "block": "U_AC0",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 425,
+        "rbsp_bit": 884989,
+        "file_offset": 19907955,
+        "mask": 4,
+        "slice_index": 422,
+        "mb_index": 3421,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 430,
+        "rbsp_bit": 111991,
+        "file_offset": 20086465,
+        "mask": 1,
+        "slice_index": 427,
+        "mb_index": 1273,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 437,
+        "rbsp_bit": 10684,
+        "file_offset": 20284455,
+        "mask": 8,
+        "slice_index": 434,
+        "mb_index": 65,
+        "block": "luma_AC13",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 440,
+        "rbsp_bit": 157924,
+        "file_offset": 20446430,
+        "mask": 8,
+        "slice_index": 437,
+        "mb_index": 1110,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 440,
+        "rbsp_bit": 283884,
+        "file_offset": 20462175,
+        "mask": 8,
+        "slice_index": 437,
+        "mb_index": 1757,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 452,
+        "rbsp_bit": 22357,
+        "file_offset": 20967284,
+        "mask": 4,
+        "slice_index": 449,
+        "mb_index": 1678,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 458,
+        "rbsp_bit": 119559,
+        "file_offset": 21255767,
+        "mask": 1,
+        "slice_index": 455,
+        "mb_index": 1297,
+        "block": "luma_AC15",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 462,
+        "rbsp_bit": 147686,
+        "file_offset": 21418407,
+        "mask": 2,
+        "slice_index": 459,
+        "mb_index": 1435,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 465,
+        "rbsp_bit": 431342,
+        "file_offset": 21501395,
+        "mask": 2,
+        "slice_index": 462,
+        "mb_index": 1481,
+        "block": "luma_AC0",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 466,
+        "rbsp_bit": 195557,
+        "file_offset": 21582124,
+        "mask": 4,
+        "slice_index": 463,
+        "mb_index": 1898,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 469,
+        "rbsp_bit": 245598,
+        "file_offset": 21634134,
+        "mask": 2,
+        "slice_index": 466,
+        "mb_index": 924,
+        "block": "U_AC1",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 469,
+        "rbsp_bit": 583996,
+        "file_offset": 21676434,
+        "mask": 8,
+        "slice_index": 466,
+        "mb_index": 1931,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 498,
+        "rbsp_bit": 293791,
+        "file_offset": 22815964,
+        "mask": 1,
+        "slice_index": 495,
+        "mb_index": 3595,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 498,
+        "rbsp_bit": 293932,
+        "file_offset": 22815982,
+        "mask": 8,
+        "slice_index": 495,
+        "mb_index": 3597,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 498,
+        "rbsp_bit": 294071,
+        "file_offset": 22815999,
+        "mask": 1,
+        "slice_index": 495,
+        "mb_index": 3599,
+        "block": "luma_AC10",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 501,
+        "rbsp_bit": 378478,
+        "file_offset": 22872983,
+        "mask": 2,
+        "slice_index": 498,
+        "mb_index": 3093,
+        "block": "luma_DC",
+        "category": "luma_dc"
+      },
+      {
+        "nal_index": 501,
+        "rbsp_bit": 392397,
+        "file_offset": 22874723,
+        "mask": 4,
+        "slice_index": 498,
+        "mb_index": 3514,
+        "block": "U_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 501,
+        "rbsp_bit": 396103,
+        "file_offset": 22875186,
+        "mask": 1,
+        "slice_index": 498,
+        "mb_index": 3599,
+        "block": "luma_AC12",
+        "category": "luma_ac"
+      },
+      {
+        "nal_index": 501,
+        "rbsp_bit": 396127,
+        "file_offset": 22875189,
+        "mask": 1,
+        "slice_index": 498,
+        "mb_index": 3599,
+        "block": "V_DC",
+        "category": "chroma_dc"
+      },
+      {
+        "nal_index": 502,
+        "rbsp_bit": 50934,
+        "file_offset": 22881565,
+        "mask": 2,
+        "slice_index": 499,
+        "mb_index": 3515,
+        "block": "V_AC3",
+        "category": "chroma_ac"
+      },
+      {
+        "nal_index": 502,
+        "rbsp_bit": 51542,
+        "file_offset": 22881641,
+        "mask": 2,
+        "slice_index": 499,
+        "mb_index": 3598,
+        "block": "U_DC",
+        "category": "chroma_dc"
+      }
+    ],
+    "cover_ffmpeg": {
+      "decoder": "ffmpeg",
+      "returncode": 0,
+      "stderr_empty": true,
+      "clean": true,
+      "log": "outputs/i2_broad_followup/expanded_sites_feasibility/logs/ducks.cover.ffmpeg.log"
+    },
+    "cover_openh264": {
+      "decoder": "openh264",
+      "returncode": 0,
+      "stderr_empty": true,
+      "decoded_frames": 500,
+      "reported_bytes": 691200000,
+      "output_bytes": 691200000,
+      "expected_frames": 500,
+      "expected_bytes": 691200000,
+      "clean": true,
+      "log": "outputs/i2_broad_followup/expanded_sites_feasibility/logs/ducks.cover.openh264.log"
+    },
+    "sample_ffmpeg": {
+      "decoder": "ffmpeg",
+      "returncode": 0,
+      "stderr_empty": true,
+      "clean": true,
+      "log": "outputs/i2_broad_followup/expanded_sites_feasibility/logs/ducks.sample.ffmpeg.log"
+    },
+    "sample_openh264": {
+      "decoder": "openh264",
+      "returncode": 0,
+      "stderr_empty": true,
+      "decoded_frames": 500,
+      "reported_bytes": 691200000,
+      "output_bytes": 691200000,
+      "expected_frames": 500,
+      "expected_bytes": 691200000,
+      "clean": true,
+      "log": "outputs/i2_broad_followup/expanded_sites_feasibility/logs/ducks.sample.openh264.log"
+    },
+    "all_pass": true
+  },
+  "started_at_utc": "2026-12-25T16:29:42+00:00",
+  "completed_at_utc": "2026-12-25T16:33:42+00:00"
+}
