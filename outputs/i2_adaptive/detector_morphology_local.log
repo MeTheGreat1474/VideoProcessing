@@ -1,0 +1,58 @@
+extracted uvg_bosphorus_1080p label=0
+extracted uvg_bosphorus_1080p label=1
+extracted uvg_honeybee_1080p label=0
+extracted uvg_honeybee_1080p label=1
+extracted uvg_jockey_720p label=0
+extracted uvg_jockey_720p label=1
+extracted uvg_yacht_ride_720p label=0
+extracted uvg_yacht_ride_720p label=1
+extracted cctv_retail_720p label=0
+extracted cctv_retail_720p label=1
+extracted cctv_residential_720p label=0
+extracted cctv_residential_720p label=1
+{
+  "univariate": [
+    {
+      "name": "isolated_fraction",
+      "auc": 0.2222222222222222,
+      "direction_auc": 0.7777777777777778
+    },
+    {
+      "name": "agreement_0_of_4_fraction",
+      "auc": 0.2222222222222222,
+      "direction_auc": 0.7777777777777778
+    },
+    {
+      "name": "agreement_3_of_4_fraction",
+      "auc": 0.6388888888888888,
+      "direction_auc": 0.6388888888888888
+    },
+    {
+      "name": "all_agree_fraction",
+      "auc": 0.6111111111111112,
+      "direction_auc": 0.6111111111111112
+    },
+    {
+      "name": "lag2_disagreement_rate",
+      "auc": 0.3888888888888889,
+      "direction_auc": 0.6111111111111112
+    }
+  ],
+  "models": [
+    {
+      "model": "morphology_logistic_C=0.1",
+      "C": 0.1,
+      "pooled_oof_roc_auc": 0.75
+    },
+    {
+      "model": "morphology_logistic_C=1.0",
+      "C": 1.0,
+      "pooled_oof_roc_auc": 0.7777777777777778
+    },
+    {
+      "model": "morphology_logistic_C=10.0",
+      "C": 10.0,
+      "pooled_oof_roc_auc": 0.75
+    }
+  ]
+}

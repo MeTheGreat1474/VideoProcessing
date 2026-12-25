@@ -1,0 +1,11 @@
+direction,packet_id,profile,gop,sender_counter,plaintext_len,packet_len,packet_hex,key_id,first_site_index,last_site_index,tag_bits
+sent,primary_gop0,primary_16B_p64,0,0,16,30,111000000000c69a09d9d346cdb32c866609754cfd33a4ef5138a1aa019a,fb96116ad9d357ce35a27e0ea6d123af,0,239,64
+sent,primary_gop1,primary_16B_p64,1,1,16,30,111001000000238dc91e8f27d22526ab35727260bd5948de3cd7e8a92b33,fb96116ad9d357ce35a27e0ea6d123af,0,239,64
+sent,stretch_gop1,stretch_64B_p128,1,0,64,86,1040000000007c60cce676e664f0387eaa3395775c608b11420900bbec9759bfb6edd8a2b59966f2c9f6c43784d7096e58f2778889367be293d7d1bffcd6d09cc448b3944df0f5c4ba68f140e1a5145dc3f603489b02,80c99499fdbc3d93f39c56bc5abae4da,240,927,128
+rejected,forged_tag,primary_16B_p64,0,,,,,,,,
+rejected,tampered_header,primary_16B_p64,0,,,,,,,,
+rejected,tampered_ciphertext,primary_16B_p64,0,,,,,,,,
+rejected,wrong_key,primary_16B_p64,0,,,,,,,,
+rejected,wrong_epoch,primary_16B_p64,0,,,,,,,,
+rejected,replay_immediate,primary_16B_p64,0,,,,,,,,
+rejected,replay_stale,primary_16B_p64,0,,,,,,,,

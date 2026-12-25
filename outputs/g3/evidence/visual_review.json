@@ -1,0 +1,22 @@
+{
+  "schema": "scss264.g3.visual_review.v1",
+  "reviewer": "lead (AI agent visual inspection; not a human perceptual study)",
+  "blinded": true,
+  "mapping_opened_before_this_record": false,
+  "review_method": "Viewed each of the six primary-profile blind sheets as static side-by-side paired images at the provided 640x360 per-panel rendering. Compared each left/right pair for any obvious local block, repeated pattern, or flicker-like difference. No motion playback or human participants were used.",
+  "sheets": [
+    {"clip": "uvg_bosphorus_1080p", "rows_reviewed": 1, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "Left and right boats, water, fog and background are visually indistinguishable at this scale."},
+    {"clip": "uvg_honeybee_1080p", "rows_reviewed": 2, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "Both flower rows appear visually indistinguishable across each pair."},
+    {"clip": "uvg_jockey_720p", "rows_reviewed": 1, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "Horse, rider, rails and background look equivalent across the pair."},
+    {"clip": "uvg_yacht_ride_720p", "rows_reviewed": 1, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "Boat, passengers, wake and shore look equivalent across the pair."},
+    {"clip": "cctv_retail_720p", "rows_reviewed": 5, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "All five shelf/people rows appear equivalent across each pair at the displayed scale."},
+    {"clip": "cctv_residential_720p", "rows_reviewed": 3, "visible_local_blocking": false, "visible_repeated_pattern": false, "visible_flicker_like_pair_difference": false, "notes": "All three vehicle/driveway rows appear equivalent across each pair at the displayed scale."}
+  ],
+  "overall_observation": "No visible local blocking, repeated pattern, or flicker-like left/right difference was apparent on any of the 13 primary-profile rows.",
+  "limitations": [
+    "This is a qualitative static-frame spot check by an AI agent, not a human subjective-quality experiment.",
+    "A single still cannot demonstrate the absence of temporal flicker during playback.",
+    "The available changed display frames were fewer than five for several clips; the protocol amendment includes all changed frames in those cases."
+  ],
+  "reviewed_before_mapping": true
+}

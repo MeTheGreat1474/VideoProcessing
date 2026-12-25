@@ -1,0 +1,29 @@
+[bench] uvg_jockey_720p frames=150 mode=local-consistency warmup=1 rounds=3
+        sender median 990.12 fps peak 11.2 MiB | receiver median 1103.28 fps peak 11.2 MiB | parity=True
+[bench] uvg_jockey_720p frames=150 mode=uniform-control warmup=1 rounds=3
+        sender median 981.02 fps peak 11.2 MiB | receiver median 1120.78 fps peak 11.3 MiB | parity=True
+[bench] uvg_jockey_720p frames=150 mode=local-penalized warmup=1 rounds=3
+        sender median 1011.09 fps peak 11.5 MiB | receiver median 1142.20 fps peak 11.2 MiB | parity=True
+[bench] uvg_yacht_ride_720p frames=150 mode=local-consistency warmup=1 rounds=3
+        sender median 266.98 fps peak 41.7 MiB | receiver median 276.74 fps peak 41.7 MiB | parity=True
+[bench] uvg_yacht_ride_720p frames=150 mode=uniform-control warmup=1 rounds=3
+        sender median 269.92 fps peak 41.9 MiB | receiver median 275.01 fps peak 41.7 MiB | parity=True
+[bench] uvg_yacht_ride_720p frames=150 mode=local-penalized warmup=1 rounds=3
+        sender median 266.11 fps peak 41.9 MiB | receiver median 273.84 fps peak 41.9 MiB | parity=True
+[bench] cctv_retail_720p frames=900 mode=local-consistency warmup=1 rounds=3
+        sender median 3414.87 fps peak 20.2 MiB | receiver median 3522.12 fps peak 14.1 MiB | parity=True
+[bench] cctv_retail_720p frames=900 mode=uniform-control warmup=1 rounds=3
+        sender median 3500.93 fps peak 20.7 MiB | receiver median 3510.44 fps peak 14.0 MiB | parity=True
+[bench] cctv_retail_720p frames=900 mode=local-penalized warmup=1 rounds=3
+        sender median 3398.37 fps peak 14.6 MiB | receiver median 3455.78 fps peak 14.1 MiB | parity=True
+[bench] cctv_residential_720p frames=900 mode=local-consistency warmup=1 rounds=3
+        sender median 4081.08 fps peak 16.9 MiB | receiver median 4393.43 fps peak 12.6 MiB | parity=True
+[bench] cctv_residential_720p frames=900 mode=uniform-control warmup=1 rounds=3
+        sender median 4124.87 fps peak 16.9 MiB | receiver median 4479.56 fps peak 12.6 MiB | parity=True
+[bench] cctv_residential_720p frames=900 mode=local-penalized warmup=1 rounds=3
+        sender median 4026.38 fps peak 16.9 MiB | receiver median 4407.35 fps peak 12.6 MiB | parity=True
+[bench] wrote C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\i2_adaptive\native\i2_native_bench.json
+[bench] wrote C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\i2_adaptive\native\i2_native_bench.md
+[bench] local-consistency: pass=True fps_pass=True rss_pass=True parity_all_match=True
+[bench] uniform-control: pass=True fps_pass=True rss_pass=True parity_all_match=True
+[bench] local-penalized: pass=True fps_pass=True rss_pass=True parity_all_match=True

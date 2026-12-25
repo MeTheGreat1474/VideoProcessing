@@ -1,0 +1,3 @@
+command: C:\Users\ahmad\AppData\Local\dsh\bin\ffmpeg.EXE -hide_banner -nostdin -y -loglevel warning -xerror -err_detect explode -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\stego\bbb_scene4_ref3_crf17.h264 -map 0:v:0 -fps_mode passthrough -f rawvideo -pix_fmt yuv420p C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\validation\bbb_scene4_ref3_crf17\ffmpeg_stego.yuv
+exit_code: 0
+--- stderr ---

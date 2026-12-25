@@ -1,0 +1,669 @@
+<!-- Generated on +2026-12-14 08:16:57 EET. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Ultra Video Group &ndash; UVG Dataset</title>
+  <meta name="description" content="Ultra video group website, YUV 4K video material">
+  <meta name="keywords" content="4K, video sequences, YUV, RAW video">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Social Media Meta data -->
+  <meta property="og:title" content="Ultra Video Group &ndash; UVG Dataset">
+  <meta property="og:type" content="website" />
+  <meta property="og:description" content="Ultra video group website, YUV 4K video material.">
+  <meta property="og:image" content="thumbnail.jpg">
+  <meta property="og:url" content="index.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <style type="text/css">
+    @font-face {
+      font-family: "Tw Cen MT Condensed Extra Bold";
+      src: url("fonts/TwCenMTCondensedExtraBold.eot");
+      src: url("fonts/TwCenMTCondensedExtraBold.eot?#iefix")format("embedded-opentype"),
+        url("fonts/TwCenMTCondensedExtraBold.woff")format("woff"),
+        url("fonts/TwCenMTCondensedExtraBold.woff2")format("woff2"),
+        url("fonts/TwCenMTCondensedExtraBold.ttf")format("truetype"),
+        url("fonts/TwCenMTCondensedExtraBold.svg#Tw Cen MT Condensed Extra Bold")format("svg");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/color.css">
+  <script src="js/script.js"></script>
+</head>
+
+<body>
+  <div id="loadOverlay"
+    style="background-color:#FFF8F6; position:absolute; top:0px; left:0px; width:100%; height:100%; z-index:2000;">
+  </div>
+  <header>
+    <div class="container">
+      <nav class="topnav" id="mynav">
+        <div id="logo-container">
+          <a href="index.html" class="left-button">
+            <div id="home-logo"></div>
+            <div class="logo-text">Ultra Video Group</div>
+          </a>
+        </div>
+        <div class="header-right">
+          <a href="index.html"><span class="material-symbols-outlined home-icon">home</span><span
+              class="home-text">Home Page</span></a>
+          <div class="dropdown">
+            <a class="dropbtn">
+              Video Encoders
+              <span class="material-symbols-outlined">expand_more</span>
+            </a>
+            <div class="dropdown-content">
+              <a href="kvazaar.html">Kvazaar: HEVC Encoder</a>
+              <a href="uvgkvazaarhw.html">uvgKvazaarHW: Hardware HEVC Intra Encoder</a>
+              <a href="uvg266.html">uvg266: VVC Encoder</a>
+              <a href="uvgvpccenc.html">uvgVPCCenc: V-PCC Encoder</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a class="dropbtn" href="datasets.html">
+              Datasets
+              <span class="material-symbols-outlined">expand_more</span>
+            </a>
+            <div class="dropdown-content">
+              <a href="dataset.html">UVG Dataset: 4K sequences</a>
+              <a href="UVG-VCM/index.html">UVG-VCM Dataset: Video Coding for Machines Dataset</a>
+              <a href="UVG-VPC/index.html">UVG-VPC Dataset: Point Cloud Dataset</a>
+              <a href="UVG-VM/index.html">UVG-VM Dataset: Mesh Dataset</a>
+              <a href="UVG-GS/index.html">UVG-GS Dataset: Gaussian Splats Dataset</a>
+              <a href="UVG-CWI-DQPC/index.html">UVG-CWI-DQPC Dataset: Dual-Quality Point Cloud
+                Dataset</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a class="dropbtn">
+              Applications & Tools
+              <span class="material-symbols-outlined">expand_more</span>
+            </a>
+            <div class="dropdown-content">
+              <a href="uvgrtp.html">uvgRTP: Streaming Library</a>
+              <a href="cithrus.html">CiThruS: Virtual City Environment</a>
+              <a href="venctester.html">uvgVenctester: Encoder Test Framework</a>
+              <a href="kvazzup.html">uvgComm: Video Communication Application</a>
+            </div>
+          </div>
+          <a href="publications.html">Publications</a>
+          <div class="dropdown">
+            <a class="dropbtn">
+              About Us
+              <span class="material-symbols-outlined">expand_more</span>
+            </a>
+            <div class="dropdown-content">
+              <a href="index.html#contact">Contact</a>
+              <a href="https://github.com/ultravideo">Github</a>
+              <a href="https://discord.gg/fZpub7BPUA">Discord</a>
+
+            </div>
+          </div>
+        </div>
+        <a class="icon" onclick="reveal_topnav()">
+          <span class="material-symbols-outlined">menu</span>
+        </a>
+      </nav>
+    </div>
+  </header><main>
+  <div class="container">
+    <div class="plain">
+      <p class="last-modified-date">Page content last modified on 2026-08-14.</p>
+
+      <h1>UVG Dataset</h1>
+      <p class="abstract">The open Ultra Video Group (UVG) dataset is composed of 16 versatile 4K (3840×2160) test video
+        sequences
+        captured at 50/120 fps. All sequences are available under a <a
+          href="https://creativecommons.org/licenses/by-nc/3.0/deed.en_US">non-commercial Creative Commons BY-NC
+          license</a>.
+      </p>
+      <p>Please cite the following paper for any usage of the dataset: </p>
+      <blockquote class="cite-this">
+<p style="line-height: 1;">
+A. Mercat, M. Viitanen, and J. Vanne, “<a href="https://dl.acm.org/doi/abs/10.1145/3339825.3394937">UVG dataset: 50/120fps 4K sequences for video codec analysis and development,</a>” in Proc. ACM Multimedia Syst. Conf., Istanbul, Turkey, Jun. 2020.
+<b>[<a href="https://researchportal.tuni.fi/en/publications/uvg-dataset-50120fps-4k-sequences-for-video-codec-analysis-and-de">Tuni.fi</a>]</b> 
+<b>[<a href="https://researchportal.tuni.fi/files/42239069/MMSys20_UVG_Dataset_Camera_ready.pdf">PDF</a>]</b>
+</p>
+
+      </blockquote>
+    </div>
+    <div class="plain" style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:16px;">
+      <div class="notice" style="width: 100%;">
+        <strong>New content available:</strong> New sequences have been added as part of the <a
+          href="UVG-VCM/index.html">UVG-VCM
+          dataset</a> &mdash;
+        check it out!
+      </div>
+      <video src="UVG-VCM/FloorballTrain/FloorballTrain.mp4" poster="UVG-VCM/FloorballTrain/FloorballTrain.jpg" controls
+        muted loop preload="none" playsinline style="width:30%; min-width:250px; height:auto;"></video>
+      <video src="UVG-VCM/WinterDrive/WinterDrive.mp4" poster="UVG-VCM/WinterDrive/WinterDrive.jpg" controls muted loop
+        preload="none" playsinline style="width:30%; min-width:250px; height:auto;"></video>
+      <video src="UVG-VCM/VolleyballGame/VolleyballGame.mp4" poster="UVG-VCM/VolleyballGame/VolleyballGame.jpg" controls
+        muted loop preload="none" playsinline style="width:30%; min-width:250px; height:auto;"></video>
+    </div>
+
+
+    <div class="uvg-data-grid-container">
+<div class="grid-item">
+<h2>Beauty</h2>
+<img src="img/UVG_dataset/beauty_480.jpg" alt="Beauty"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Beauty-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="Beauty-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Closeup on female face, hair waving around. Black background</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Beauty-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="Beauty-download-section" style="display:none">
+<a class="button Beauty 3840x2160 8bit YUV RAW" href="/video/Beauty_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.87 GiB)</a>
+<a class="button Beauty 3840x2160 10bit YUV RAW" href="/video/Beauty_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.98 GiB)</a>
+<a class="button Beauty 3840x2160 8bit HEVC RAW" href="/video/Beauty_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button Beauty 1920x1080 8bit YUV RAW" href="/video/Beauty_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.86 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>Bosphorus</h2>
+<img src="img/UVG_dataset/bosphorus_480.jpg" alt="Bosphorus"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Bosphorus-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="Bosphorus-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Zoomed in luxury yacht, huge bridge on background. Panning right.</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Bosphorus-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="Bosphorus-download-section" style="display:none">
+<a class="button Bosphorus 3840x2160 8bit YUV RAW" href="/video/Bosphorus_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (2.66 GiB)</a>
+<a class="button Bosphorus 3840x2160 10bit YUV RAW" href="/video/Bosphorus_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (2.67 GiB)</a>
+<a class="button Bosphorus 3840x2160 8bit HEVC RAW" href="/video/Bosphorus_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button Bosphorus 1920x1080 8bit YUV RAW" href="/video/Bosphorus_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.63 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>HoneyBee</h2>
+<img src="img/UVG_dataset/honeybee_480.jpg" alt="HoneyBee"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('HoneyBee-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="HoneyBee-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Bee harvesting blue flowers</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('HoneyBee-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="HoneyBee-download-section" style="display:none">
+<a class="button HoneyBee 3840x2160 8bit YUV RAW" href="/video/HoneyBee_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.51 GiB)</a>
+<a class="button HoneyBee 3840x2160 10bit YUV RAW" href="/video/HoneyBee_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.6 GiB)</a>
+<a class="button HoneyBee 3840x2160 8bit HEVC RAW" href="/video/HoneyBee_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button HoneyBee 1920x1080 8bit YUV RAW" href="/video/HoneyBee_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.84 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>Jockey</h2>
+<img src="img/UVG_dataset/jockey_480.jpg" alt="Jockey"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Jockey-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="Jockey-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Horse racing with camera panning to the left to follow.</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Jockey-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="Jockey-download-section" style="display:none">
+<a class="button Jockey 3840x2160 8bit YUV RAW" href="/video/Jockey_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.22 GiB)</a>
+<a class="button Jockey 3840x2160 10bit YUV RAW" href="/video/Jockey_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.27 GiB)</a>
+<a class="button Jockey 3840x2160 8bit HEVC RAW" href="/video/Jockey_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button Jockey 1920x1080 8bit YUV RAW" href="/video/Jockey_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.72 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>ReadySetGo</h2>
+<img src="img/UVG_dataset/readysetgo_480.jpg" alt="ReadySetGo"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('ReadySetGo-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="ReadySetGo-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Horse racing track, riders getting ready for launch. The gates open and horses are running to the left.</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('ReadySetGo-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="ReadySetGo-download-section" style="display:none">
+<a class="button ReadySetGo 3840x2160 8bit YUV RAW" href="/video/ReadySetGo_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.06 GiB)</a>
+<a class="button ReadySetGo 3840x2160 10bit YUV RAW" href="/video/ReadySetGo_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.13 GiB)</a>
+<a class="button ReadySetGo 3840x2160 8bit HEVC RAW" href="/video/ReadySetGo_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button ReadySetGo 1920x1080 8bit YUV RAW" href="/video/ReadySetGo_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.77 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>ShakeNDry</h2>
+<img src="img/UVG_dataset/shakendry_480.jpg" alt="ShakeNDry"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('ShakeNDry-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="ShakeNDry-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 2,5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Dog drying himself and then walks to the left.</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('ShakeNDry-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="ShakeNDry-download-section" style="display:none">
+<a class="button ShakeNDry 3840x2160 8bit YUV RAW" href="/video/ShakeNDry_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (1.75 GiB)</a>
+<a class="button ShakeNDry 3840x2160 10bit YUV RAW" href="/video/ShakeNDry_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (1.75 GiB)</a>
+<a class="button ShakeNDry 3840x2160 8bit HEVC RAW" href="/video/ShakeNDry_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.01 GiB)</a>
+<a class="button ShakeNDry 1920x1080 8bit YUV RAW" href="/video/ShakeNDry_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.43 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>YachtRide</h2>
+<img src="img/UVG_dataset/yachtride_480.jpg" alt="YachtRide"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('YachtRide-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="YachtRide-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> Zoomed in luxury yacht moves away from shot. Wavy water.</li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('YachtRide-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="YachtRide-download-section" style="display:none">
+<a class="button YachtRide 3840x2160 8bit YUV RAW" href="/video/YachtRide_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (2.68 GiB)</a>
+<a class="button YachtRide 3840x2160 10bit YUV RAW" href="/video/YachtRide_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (2.62 GiB)</a>
+<a class="button YachtRide 3840x2160 8bit HEVC RAW" href="/video/YachtRide_3840x2160_120fps_420_8bit_HEVC_RAW.hevc">3840x2160 8bit HEVC RAW (0.03 GiB)</a>
+<a class="button YachtRide 1920x1080 8bit YUV RAW" href="/video/YachtRide_1920x1080_120fps_420_8bit_YUV_RAW.7z">1920x1080 8bit YUV RAW (0.67 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>CityAlley</h2>
+<img src="img/UVG_dataset/cityalley_480.jpg" alt="CityAlley"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('CityAlley-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="CityAlley-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('CityAlley-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="CityAlley-download-section" style="display:none">
+<a class="button CityAlley 3840x2160 8bit YUV RAW" href="/video/CityAlley_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.16 GiB)</a>
+<a class="button CityAlley 3840x2160 10bit YUV RAW" href="/video/CityAlley_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.28 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>FlowerFocus</h2>
+<img src="img/UVG_dataset/flowerfocus_480.jpg" alt="FlowerFocus"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerFocus-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="FlowerFocus-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerFocus-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="FlowerFocus-download-section" style="display:none">
+<a class="button FlowerFocus 3840x2160 8bit YUV RAW" href="/video/FlowerFocus_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.46 GiB)</a>
+<a class="button FlowerFocus 3840x2160 10bit YUV RAW" href="/video/FlowerFocus_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.51 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>FlowerKids</h2>
+<img src="img/UVG_dataset/flowerkids_480.jpg" alt="FlowerKids"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerKids-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="FlowerKids-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerKids-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="FlowerKids-download-section" style="display:none">
+<a class="button FlowerKids 3840x2160 8bit YUV RAW" href="/video/FlowerKids_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (2.87 GiB)</a>
+<a class="button FlowerKids 3840x2160 10bit YUV RAW" href="/video/FlowerKids_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (2.98 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>FlowerPan</h2>
+<img src="img/UVG_dataset/flowerpan_480.jpg" alt="FlowerPan"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerPan-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="FlowerPan-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('FlowerPan-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="FlowerPan-download-section" style="display:none">
+<a class="button FlowerPan 3840x2160 8bit YUV RAW" href="/video/FlowerPan_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (4.05 GiB)</a>
+<a class="button FlowerPan 3840x2160 10bit YUV RAW" href="/video/FlowerPan_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (4.18 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>Lips</h2>
+<img src="img/UVG_dataset/lips_480.jpg" alt="Lips"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Lips-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="Lips-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 5 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 120 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Lips-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="Lips-download-section" style="display:none">
+<a class="button Lips 3840x2160 8bit YUV RAW" href="/video/Lips_3840x2160_120fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.93 GiB)</a>
+<a class="button Lips 3840x2160 10bit YUV RAW" href="/video/Lips_3840x2160_120fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (4.04 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>RaceNight</h2>
+<img src="img/UVG_dataset/racenight_480.jpg" alt="RaceNight"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('RaceNight-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="RaceNight-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('RaceNight-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="RaceNight-download-section" style="display:none">
+<a class="button RaceNight 3840x2160 8bit YUV RAW" href="/video/RaceNight_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.68 GiB)</a>
+<a class="button RaceNight 3840x2160 10bit YUV RAW" href="/video/RaceNight_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (4.04 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>RiverBank</h2>
+<img src="img/UVG_dataset/riverbank_480.jpg" alt="RiverBank"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('RiverBank-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="RiverBank-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('RiverBank-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="RiverBank-download-section" style="display:none">
+<a class="button RiverBank 3840x2160 8bit YUV RAW" href="/video/RiverBank_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.57 GiB)</a>
+<a class="button RiverBank 3840x2160 10bit YUV RAW" href="/video/RiverBank_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.78 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>SunBath</h2>
+<img src="img/UVG_dataset/sunbath_480.jpg" alt="SunBath"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('SunBath-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="SunBath-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 6 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('SunBath-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="SunBath-download-section" style="display:none">
+<a class="button SunBath 3840x2160 8bit YUV RAW" href="/video/SunBath_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (1.17 GiB)</a>
+<a class="button SunBath 3840x2160 10bit YUV RAW" href="/video/SunBath_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (1.05 GiB)</a>
+</div>
+</div>
+<div class="grid-item">
+<h2>Twilight</h2>
+<img src="img/UVG_dataset/twilight_480.jpg" alt="Twilight"/>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Twilight-dropdown-section')">Details<span class="material-symbols-outlined">expand_more</span></a>
+<div class="dropdown-section" id="Twilight-dropdown-section" style="display:none">
+<ul>
+<li><b>Date:</b> May 2013, Turkey</li>
+<li><b>Length:</b> 12 s</li>
+<li><b>Camera:</b> <a href="https://pro.sony/ue_US/products/digital-cinema-cameras/f65">Sony F65</a></li>
+<li><b>Description:</b> </li>
+<li><b>Original Footage:</b></li>
+<ul>
+<li><b>Resolution:</b> 4096 x 2160 pixels</li>
+<li><b>Frame Rate:</b> 50 fps (progressive)</li>
+<li><b>Subsampling:</b> 4:4:4</li>
+<li><b>Bit depth:</b> 16 bit</li>
+<li><b>Data format:</b> RAW</li>
+</ul>
+<li><b>License:</b> <a target="_blank" rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a></li>
+<li><b>Copyright:</b> <a href="http://www.digiturk.com.tr/"><img src="/img/UVG_dataset/digiturk-logo.png" /></a></li>
+</ul>
+</div>
+<a class="dropbutton" href="javascript:void(0)" onclick="reveal_details('Twilight-download-section')">Downloads<span class="material-symbols-outlined">expand_more</span></a>
+<div class="download-section" id="Twilight-download-section" style="display:none">
+<a class="button Twilight 3840x2160 8bit YUV RAW" href="/video/Twilight_3840x2160_50fps_420_8bit_YUV_RAW.7z">3840x2160 8bit YUV RAW (3.32 GiB)</a>
+<a class="button Twilight 3840x2160 10bit YUV RAW" href="/video/Twilight_3840x2160_50fps_420_10bit_YUV_RAW.7z">3840x2160 10bit YUV RAW (3.1 GiB)</a>
+</div>
+</div>
+    </div>
+    <div class="plain">
+      <h2>Disclaimer</h2>
+      <p>All the information and any part thereof provided on this website are provided « AS IS » without warranty of
+        any
+        kind either expressed or implied including, without limitation, warranties of merchantability, fitness for a
+        particular purpose or non infringement of intellectual property rights.<br /><br />Tampere University makes no
+        representations or
+        warranties as to the accuracy or completeness of any materials and information incorporated thereto and
+        contained
+        on this website. Tampere University makes no representations or warranties that access to this website will be
+        uninterrupted or
+        error-free, that this website (the materials and/or any information incorporated thereto) will be secure and
+        free
+        of virus or other harmful components.<br /></p>
+    </div>
+  </div>
+</main>
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="footer-col footer-left">
+                <a href="https://www.tuni.fi"><img id="tuni-logo" src="img/tuni-logo-neg.svg" /></a>
+            </div>
+            <div class="footer-col">
+                <p>
+                    <a href="index.html#contact"><img id="social-icon" src="img/address-card-plain.svg" /></a>
+                    <a href="https://discord.gg/fZpub7BPUA"><img id="social-icon" src="img/discord.svg" /></a>
+                    <a href="https://github.com/ultravideo"><img id="social-icon" src="img/github.svg" /></a>
+                    <br />
+                    &copy;2023&ndash;2025 &mdash; All rights reserved.
+                </p>
+            </div>
+            <div class="footer-col footer-right">
+                <!-- <p>Page last modified on last_mod_date.</p> -->
+                <!-- <div>
+                            <p>Home<br/>
+                                Contact<br/>
+                                About</p>
+                        </div>
+                        <div>
+                            TOP <span class="material-symbols-outlined">expand_more</span>
+                        </div> -->
+
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>

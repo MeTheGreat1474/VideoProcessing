@@ -1,0 +1,7 @@
+[openh264 stego] $ C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll outputs/g3/stego/uvg_yacht_ride_720p__p64-30b.h264 outputs/g3/work/uvg_yacht_ride_720p__p64-30b__stego_openh264.yuv
+[exit code: 0]
+[elapsed seconds: 2.013]
+[stdout]
+{"decoder":"OpenH264","frames":150,"bytes":207360000,"input_nals":153}
+
+[stderr]

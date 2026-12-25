@@ -1,0 +1,1 @@
+$ ffmpeg -hide_banner -v error -xerror -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\mp4\uvg_bosphorus_1080p__native_crf23.mp4 -map 0:v:0 -an -sn -dn -f null -

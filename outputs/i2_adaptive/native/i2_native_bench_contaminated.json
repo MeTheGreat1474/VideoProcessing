@@ -1,0 +1,3956 @@
+{
+  "timestamp_utc": "2026-12-25T05:39:36.187050+00:00",
+  "binary": "native\\zig-out\\bin\\vp_native.exe",
+  "binary_sha256": "6c7f7909833b61c48a64807acf35f06d0beb8b19e54866033f19fdef5dcaad62",
+  "binary_bytes": 1125376,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.5",
+  "psutil": "7.2.2",
+  "cpu_count": 12,
+  "warmup": 1,
+  "rounds": 3,
+  "sample_interval_ms": 5.0,
+  "target_fps": 30.0,
+  "max_rss_mib": 256.0,
+  "modes": [
+    "local-consistency",
+    "uniform-control",
+    "local-penalized"
+  ],
+  "clips": [
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900
+    }
+  ],
+  "other_python_processes_at_start": [
+    {
+      "pid": 19188,
+      "cmdline": "C:\\Python314\\python.exe -u scripts/evaluate_i2_legacy_suite.py --mode local-penalized"
+    },
+    {
+      "pid": 19844,
+      "cmdline": "C:\\Python314\\python.exe -u scripts/evaluate_i2_morphology_suite.py --mode local-penalized"
+    }
+  ],
+  "results": [
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "mode": "local-consistency",
+      "cover": "outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+      "cover_bytes": 2507864,
+      "cover_sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.19096800000261283,
+          "fps": 785.471911513697,
+          "peak_rss_bytes": 11747328,
+          "peak_rss_mib": 11.203125,
+          "rss_samples": 34,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 46,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-consistency"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.1766618000001472,
+          "fps": 849.0799935236424,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 31,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.18713190000198665,
+          "fps": 801.5736493799697,
+          "peak_rss_bytes": 11747328,
+          "peak_rss_mib": 11.203125,
+          "rss_samples": 34,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 46,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.2214438999981212,
+          "fps": 677.3724631894247,
+          "peak_rss_bytes": 11747328,
+          "peak_rss_mib": 11.203125,
+          "rss_samples": 40,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 46,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.16683190000185277,
+          "fps": 899.1086237004683,
+          "peak_rss_bytes": 12042240,
+          "peak_rss_mib": 11.484375,
+          "rss_samples": 30,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 46,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.17220420000012382,
+          "fps": 871.0588940333171,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 31,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.1775621000015235,
+          "fps": 844.7748703057296,
+          "peak_rss_bytes": 11886592,
+          "peak_rss_mib": 11.3359375,
+          "rss_samples": 32,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.15608159999828786,
+          "fps": 961.0357659176061,
+          "peak_rss_bytes": 11890688,
+          "peak_rss_mib": 11.33984375,
+          "rss_samples": 28,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.18713190000198665,
+          0.2214438999981212,
+          0.16683190000185277
+        ],
+        "fps_values": [
+          801.5736493799697,
+          677.3724631894247,
+          899.1086237004683
+        ],
+        "median_seconds": 0.18713190000198665,
+        "median_fps": 801.5736493799697,
+        "min_fps": 677.3724631894247,
+        "max_fps": 899.1086237004683,
+        "peak_rss_bytes_values": [
+          11747328,
+          11747328,
+          12042240
+        ],
+        "peak_rss_bytes": 12042240,
+        "peak_rss_mib": 11.484375,
+        "median_peak_rss_bytes": 11747328,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.17220420000012382,
+          0.1775621000015235,
+          0.15608159999828786
+        ],
+        "fps_values": [
+          871.0588940333171,
+          844.7748703057296,
+          961.0357659176061
+        ],
+        "median_seconds": 0.17220420000012382,
+        "median_fps": 871.0588940333171,
+        "min_fps": 844.7748703057296,
+        "max_fps": 961.0357659176061,
+        "peak_rss_bytes_values": [
+          11718656,
+          11886592,
+          11890688
+        ],
+        "peak_rss_bytes": 11890688,
+        "peak_rss_mib": 11.33984375,
+        "median_peak_rss_bytes": 11886592,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 2507864,
+      "stego_sha256": "15d670ce447c2aa4319c37e3974faad44048e0089825ab8c6f018e08a0efe583",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_jockey_720p__p64-30b-adaptive-A-local-consistency.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "mode": "uniform-control",
+      "cover": "outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+      "cover_bytes": 2507864,
+      "cover_sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.21405930000037188,
+          "fps": 700.7404023078624,
+          "peak_rss_bytes": 11743232,
+          "peak_rss_mib": 11.19921875,
+          "rss_samples": 38,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "uniform-control"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.19878329999846756,
+          "fps": 754.5905516266023,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 35,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.2228703000000678,
+          "fps": 673.0371879965809,
+          "peak_rss_bytes": 12079104,
+          "peak_rss_mib": 11.51953125,
+          "rss_samples": 40,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.20005850000234204,
+          "fps": 749.7806891396466,
+          "peak_rss_bytes": 12079104,
+          "peak_rss_mib": 11.51953125,
+          "rss_samples": 36,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.20955809999941266,
+          "fps": 715.7919450520901,
+          "peak_rss_bytes": 11743232,
+          "peak_rss_mib": 11.19921875,
+          "rss_samples": 38,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.16713829999935115,
+          "fps": 897.4603666579253,
+          "peak_rss_bytes": 11800576,
+          "peak_rss_mib": 11.25390625,
+          "rss_samples": 29,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.1607038999973156,
+          "fps": 933.3936513208802,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 29,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.1790164999983972,
+          "fps": 837.9115891626917,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 32,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.2228703000000678,
+          0.20005850000234204,
+          0.20955809999941266
+        ],
+        "fps_values": [
+          673.0371879965809,
+          749.7806891396466,
+          715.7919450520901
+        ],
+        "median_seconds": 0.20955809999941266,
+        "median_fps": 715.7919450520901,
+        "min_fps": 673.0371879965809,
+        "max_fps": 749.7806891396466,
+        "peak_rss_bytes_values": [
+          12079104,
+          12079104,
+          11743232
+        ],
+        "peak_rss_bytes": 12079104,
+        "peak_rss_mib": 11.51953125,
+        "median_peak_rss_bytes": 12079104,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.16713829999935115,
+          0.1607038999973156,
+          0.1790164999983972
+        ],
+        "fps_values": [
+          897.4603666579253,
+          933.3936513208802,
+          837.9115891626917
+        ],
+        "median_seconds": 0.16713829999935115,
+        "median_fps": 897.4603666579253,
+        "min_fps": 837.9115891626917,
+        "max_fps": 933.3936513208802,
+        "peak_rss_bytes_values": [
+          11800576,
+          11718656,
+          11718656
+        ],
+        "peak_rss_bytes": 11800576,
+        "peak_rss_mib": 11.25390625,
+        "median_peak_rss_bytes": 11718656,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 2507864,
+      "stego_sha256": "a719a228cc060a606032d53dc36dcf37ecd0fefad953d95914df33edb53405b7",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_jockey_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "mode": "local-penalized",
+      "cover": "outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+      "cover_bytes": 2507864,
+      "cover_sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.19292160000259173,
+          "fps": 777.5179140022935,
+          "peak_rss_bytes": 12075008,
+          "peak_rss_mib": 11.515625,
+          "rss_samples": 34,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-penalized"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.2104490000019723,
+          "fps": 712.7617617503254,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 38,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.18536959999983083,
+          "fps": 809.1941720764187,
+          "peak_rss_bytes": 11747328,
+          "peak_rss_mib": 11.203125,
+          "rss_samples": 33,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.1852690999985498,
+          "fps": 809.6331228530507,
+          "peak_rss_bytes": 11747328,
+          "peak_rss_mib": 11.203125,
+          "rss_samples": 33,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.17145820000223466,
+          "fps": 874.8487969548555,
+          "peak_rss_bytes": 12079104,
+          "peak_rss_mib": 11.51953125,
+          "rss_samples": 31,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "flipped_sites": 39,
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+            "stego_bytes": 2507864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_jockey_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.156202400001348,
+          "fps": 960.2925435121709,
+          "peak_rss_bytes": 11739136,
+          "peak_rss_mib": 11.1953125,
+          "rss_samples": 28,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.15671149999980116,
+          "fps": 957.1728941410829,
+          "peak_rss_bytes": 11718656,
+          "peak_rss_mib": 11.17578125,
+          "rss_samples": 28,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.16705630000069505,
+          "fps": 897.9008873019211,
+          "peak_rss_bytes": 11898880,
+          "peak_rss_mib": 11.34765625,
+          "rss_samples": 30,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 73199,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.h264",
+            "--key",
+            "uvg_jockey_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_jockey_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.18536959999983083,
+          0.1852690999985498,
+          0.17145820000223466
+        ],
+        "fps_values": [
+          809.1941720764187,
+          809.6331228530507,
+          874.8487969548555
+        ],
+        "median_seconds": 0.1852690999985498,
+        "median_fps": 809.6331228530507,
+        "min_fps": 809.1941720764187,
+        "max_fps": 874.8487969548555,
+        "peak_rss_bytes_values": [
+          11747328,
+          11747328,
+          12079104
+        ],
+        "peak_rss_bytes": 12079104,
+        "peak_rss_mib": 11.51953125,
+        "median_peak_rss_bytes": 11747328,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.156202400001348,
+          0.15671149999980116,
+          0.16705630000069505
+        ],
+        "fps_values": [
+          960.2925435121709,
+          957.1728941410829,
+          897.9008873019211
+        ],
+        "median_seconds": 0.15671149999980116,
+        "median_fps": 957.1728941410829,
+        "min_fps": 897.9008873019211,
+        "max_fps": 960.2925435121709,
+        "peak_rss_bytes_values": [
+          11739136,
+          11718656,
+          11898880
+        ],
+        "peak_rss_bytes": 11898880,
+        "peak_rss_mib": 11.34765625,
+        "median_peak_rss_bytes": 11739136,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000c67547c3ef0b609236dca4a18c31bc38355c38350fd0842b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 2507864,
+      "stego_sha256": "ad4638e48341196d39aa97139e38a5fa03333a5b3dc48eccbc4b5d74fb1dfb2d",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_jockey_720p__p64-30b-adaptive-B-local-penalized.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "mode": "local-consistency",
+      "cover": "outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+      "cover_bytes": 5352864,
+      "cover_sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.7053297999991628,
+          "fps": 212.66647176991253,
+          "peak_rss_bytes": 43884544,
+          "peak_rss_mib": 41.8515625,
+          "rss_samples": 128,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 58,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-consistency"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.7702435000028345,
+          "fps": 194.74361029914306,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 140,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.709841800002323,
+          "fps": 211.3146901175855,
+          "peak_rss_bytes": 43757568,
+          "peak_rss_mib": 41.73046875,
+          "rss_samples": 130,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 58,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.765193499999441,
+          "fps": 196.0288476053568,
+          "peak_rss_bytes": 43892736,
+          "peak_rss_mib": 41.859375,
+          "rss_samples": 139,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 58,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.7412528000022576,
+          "fps": 202.3601125008137,
+          "peak_rss_bytes": 43831296,
+          "peak_rss_mib": 41.80078125,
+          "rss_samples": 135,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 58,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.6620646000010311,
+          "fps": 226.563993905982,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 121,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.7068053000002692,
+          "fps": 212.22251729004137,
+          "peak_rss_bytes": 43835392,
+          "peak_rss_mib": 41.8046875,
+          "rss_samples": 129,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.6974384999994072,
+          "fps": 215.0727268427646,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 127,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.709841800002323,
+          0.765193499999441,
+          0.7412528000022576
+        ],
+        "fps_values": [
+          211.3146901175855,
+          196.0288476053568,
+          202.3601125008137
+        ],
+        "median_seconds": 0.7412528000022576,
+        "median_fps": 202.3601125008137,
+        "min_fps": 196.0288476053568,
+        "max_fps": 211.3146901175855,
+        "peak_rss_bytes_values": [
+          43757568,
+          43892736,
+          43831296
+        ],
+        "peak_rss_bytes": 43892736,
+        "peak_rss_mib": 41.859375,
+        "median_peak_rss_bytes": 43831296,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.6620646000010311,
+          0.7068053000002692,
+          0.6974384999994072
+        ],
+        "fps_values": [
+          226.563993905982,
+          212.22251729004137,
+          215.0727268427646
+        ],
+        "median_seconds": 0.6974384999994072,
+        "median_fps": 215.0727268427646,
+        "min_fps": 212.22251729004137,
+        "max_fps": 226.563993905982,
+        "peak_rss_bytes_values": [
+          43724800,
+          43835392,
+          43724800
+        ],
+        "peak_rss_bytes": 43835392,
+        "peak_rss_mib": 41.8046875,
+        "median_peak_rss_bytes": 43724800,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5352864,
+      "stego_sha256": "749f4a36422a91e032c0510ca1c2df53346856b3af78d0ed4b7b1d8e954f9375",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_yacht_ride_720p__p64-30b-adaptive-A-local-consistency.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "mode": "uniform-control",
+      "cover": "outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+      "cover_bytes": 5352864,
+      "cover_sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.7513201000001573,
+          "fps": 199.648591858475,
+          "peak_rss_bytes": 43892736,
+          "peak_rss_mib": 41.859375,
+          "rss_samples": 135,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "uniform-control"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.7485775999994075,
+          "fps": 200.38002740145942,
+          "peak_rss_bytes": 43749376,
+          "peak_rss_mib": 41.72265625,
+          "rss_samples": 136,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.7051606999993965,
+          "fps": 212.71746993292223,
+          "peak_rss_bytes": 43753472,
+          "peak_rss_mib": 41.7265625,
+          "rss_samples": 129,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.7698071000013442,
+          "fps": 194.85400953009926,
+          "peak_rss_bytes": 43749376,
+          "peak_rss_mib": 41.72265625,
+          "rss_samples": 140,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.7578458999996656,
+          "fps": 197.92942074380318,
+          "peak_rss_bytes": 43892736,
+          "peak_rss_mib": 41.859375,
+          "rss_samples": 139,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.6739342000000761,
+          "fps": 222.57365778436986,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 123,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.6661595999976271,
+          "fps": 225.17126526516216,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 121,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.685072799999034,
+          "fps": 218.95483224587446,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 125,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.7051606999993965,
+          0.7698071000013442,
+          0.7578458999996656
+        ],
+        "fps_values": [
+          212.71746993292223,
+          194.85400953009926,
+          197.92942074380318
+        ],
+        "median_seconds": 0.7578458999996656,
+        "median_fps": 197.92942074380318,
+        "min_fps": 194.85400953009926,
+        "max_fps": 212.71746993292223,
+        "peak_rss_bytes_values": [
+          43753472,
+          43749376,
+          43892736
+        ],
+        "peak_rss_bytes": 43892736,
+        "peak_rss_mib": 41.859375,
+        "median_peak_rss_bytes": 43753472,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.6739342000000761,
+          0.6661595999976271,
+          0.685072799999034
+        ],
+        "fps_values": [
+          222.57365778436986,
+          225.17126526516216,
+          218.95483224587446
+        ],
+        "median_seconds": 0.6739342000000761,
+        "median_fps": 222.57365778436986,
+        "min_fps": 218.95483224587446,
+        "max_fps": 225.17126526516216,
+        "peak_rss_bytes_values": [
+          43724800,
+          43724800,
+          43724800
+        ],
+        "peak_rss_bytes": 43724800,
+        "peak_rss_mib": 41.69921875,
+        "median_peak_rss_bytes": 43724800,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5352864,
+      "stego_sha256": "3cebb72bf4eabaac0cff5544fa09a6ad26c4dd19cc1945e51aa21873f50cadaf",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_yacht_ride_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "mode": "local-penalized",
+      "cover": "outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+      "cover_bytes": 5352864,
+      "cover_sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.7421970999967016,
+          "fps": 202.10264901421283,
+          "peak_rss_bytes": 43696128,
+          "peak_rss_mib": 41.671875,
+          "rss_samples": 135,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-penalized"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.6777419999998529,
+          "fps": 221.32315837004725,
+          "peak_rss_bytes": 43909120,
+          "peak_rss_mib": 41.875,
+          "rss_samples": 123,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.7135748999971838,
+          "fps": 210.20918757174894,
+          "peak_rss_bytes": 43892736,
+          "peak_rss_mib": 41.859375,
+          "rss_samples": 130,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.7928985000035027,
+          "fps": 189.179321185924,
+          "peak_rss_bytes": 43892736,
+          "peak_rss_mib": 41.859375,
+          "rss_samples": 145,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.6722988000001351,
+          "fps": 223.11507918795908,
+          "peak_rss_bytes": 43839488,
+          "peak_rss_mib": 41.80859375,
+          "rss_samples": 122,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+            "stego_bytes": 5352864
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\uvg_yacht_ride_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.6520215999989887,
+          "fps": 230.05372828175118,
+          "peak_rss_bytes": 43663360,
+          "peak_rss_mib": 41.640625,
+          "rss_samples": 118,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.6586403000001155,
+          "fps": 227.741910113872,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 119,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.7118421000013768,
+          "fps": 210.72088880344373,
+          "peak_rss_bytes": 43724800,
+          "peak_rss_mib": 41.69921875,
+          "rss_samples": 130,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 650215,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.h264",
+            "--key",
+            "uvg_yacht_ride_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\uvg_yacht_ride_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.7135748999971838,
+          0.7928985000035027,
+          0.6722988000001351
+        ],
+        "fps_values": [
+          210.20918757174894,
+          189.179321185924,
+          223.11507918795908
+        ],
+        "median_seconds": 0.7135748999971838,
+        "median_fps": 210.20918757174894,
+        "min_fps": 189.179321185924,
+        "max_fps": 223.11507918795908,
+        "peak_rss_bytes_values": [
+          43892736,
+          43892736,
+          43839488
+        ],
+        "peak_rss_bytes": 43892736,
+        "peak_rss_mib": 41.859375,
+        "median_peak_rss_bytes": 43892736,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.6520215999989887,
+          0.6586403000001155,
+          0.7118421000013768
+        ],
+        "fps_values": [
+          230.05372828175118,
+          227.741910113872,
+          210.72088880344373
+        ],
+        "median_seconds": 0.6586403000001155,
+        "median_fps": 227.741910113872,
+        "min_fps": 210.72088880344373,
+        "max_fps": 230.05372828175118,
+        "peak_rss_bytes_values": [
+          43663360,
+          43724800,
+          43724800
+        ],
+        "peak_rss_bytes": 43724800,
+        "peak_rss_mib": 41.69921875,
+        "median_peak_rss_bytes": 43724800,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000e8145eb04fa98e509d548648694e87cb53bec3c61f640820",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5352864,
+      "stego_sha256": "a374a97c5e4c2b1b637b6c74a6e0beb3f9e3cef4ed7f0aba688ef3f4d8c7a45c",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\uvg_yacht_ride_720p__p64-30b-adaptive-B-local-penalized.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "mode": "local-consistency",
+      "cover": "outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+      "cover_bytes": 6869081,
+      "cover_sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.354018800000631,
+          "fps": 2542.237869848708,
+          "peak_rss_bytes": 21680128,
+          "peak_rss_mib": 20.67578125,
+          "rss_samples": 64,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-consistency"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.31353049999961513,
+          "fps": 2870.534126667437,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 57,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.31025700000100187,
+          "fps": 2900.8209323144806,
+          "peak_rss_bytes": 21020672,
+          "peak_rss_mib": 20.046875,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.40245209999920917,
+          "fps": 2236.2909772411886,
+          "peak_rss_bytes": 14663680,
+          "peak_rss_mib": 13.984375,
+          "rss_samples": 73,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.3424468000011984,
+          "fps": 2628.1454520727025,
+          "peak_rss_bytes": 21680128,
+          "peak_rss_mib": 20.67578125,
+          "rss_samples": 62,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.30738100000235136,
+          "fps": 2927.9623659013255,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.31048979999832227,
+          "fps": 2898.6459458728214,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.3094258999990416,
+          "fps": 2908.612368915426,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.31025700000100187,
+          0.40245209999920917,
+          0.3424468000011984
+        ],
+        "fps_values": [
+          2900.8209323144806,
+          2236.2909772411886,
+          2628.1454520727025
+        ],
+        "median_seconds": 0.3424468000011984,
+        "median_fps": 2628.1454520727025,
+        "min_fps": 2236.2909772411886,
+        "max_fps": 2900.8209323144806,
+        "peak_rss_bytes_values": [
+          21020672,
+          14663680,
+          21680128
+        ],
+        "peak_rss_bytes": 21680128,
+        "peak_rss_mib": 20.67578125,
+        "median_peak_rss_bytes": 21020672,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.30738100000235136,
+          0.31048979999832227,
+          0.3094258999990416
+        ],
+        "fps_values": [
+          2927.9623659013255,
+          2898.6459458728214,
+          2908.612368915426
+        ],
+        "median_seconds": 0.3094258999990416,
+        "median_fps": 2908.612368915426,
+        "min_fps": 2898.6459458728214,
+        "max_fps": 2927.9623659013255,
+        "peak_rss_bytes_values": [
+          14635008,
+          14635008,
+          14635008
+        ],
+        "peak_rss_bytes": 14635008,
+        "peak_rss_mib": 13.95703125,
+        "median_peak_rss_bytes": 14635008,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 6869081,
+      "stego_sha256": "e360d2f5cd2ccad0ae250fe6c28d04670de0fe9d67aa7130535cb176ecf79152",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_retail_720p__p64-30b-adaptive-A-local-consistency.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "mode": "uniform-control",
+      "cover": "outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+      "cover_bytes": 6869081,
+      "cover_sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.3188485999999102,
+          "fps": 2822.656270092619,
+          "peak_rss_bytes": 17219584,
+          "peak_rss_mib": 16.421875,
+          "rss_samples": 57,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "uniform-control"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.3811730000015814,
+          "fps": 2361.132609067972,
+          "peak_rss_bytes": 14684160,
+          "peak_rss_mib": 14.00390625,
+          "rss_samples": 68,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.36000939999939874,
+          "fps": 2499.934723930828,
+          "peak_rss_bytes": 21671936,
+          "peak_rss_mib": 20.66796875,
+          "rss_samples": 65,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.3837719000002835,
+          "fps": 2345.143039392241,
+          "peak_rss_bytes": 17154048,
+          "peak_rss_mib": 16.359375,
+          "rss_samples": 69,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.3602489000004425,
+          "fps": 2498.2727219955273,
+          "peak_rss_bytes": 16105472,
+          "peak_rss_mib": 15.359375,
+          "rss_samples": 65,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.35796879999907105,
+          "fps": 2514.1855938348135,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 65,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.35490280000158236,
+          "fps": 2535.905605692565,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 64,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.3267180000002554,
+          "fps": 2754.669164231222,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 59,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.36000939999939874,
+          0.3837719000002835,
+          0.3602489000004425
+        ],
+        "fps_values": [
+          2499.934723930828,
+          2345.143039392241,
+          2498.2727219955273
+        ],
+        "median_seconds": 0.3602489000004425,
+        "median_fps": 2498.2727219955273,
+        "min_fps": 2345.143039392241,
+        "max_fps": 2499.934723930828,
+        "peak_rss_bytes_values": [
+          21671936,
+          17154048,
+          16105472
+        ],
+        "peak_rss_bytes": 21671936,
+        "peak_rss_mib": 20.66796875,
+        "median_peak_rss_bytes": 17154048,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.35796879999907105,
+          0.35490280000158236,
+          0.3267180000002554
+        ],
+        "fps_values": [
+          2514.1855938348135,
+          2535.905605692565,
+          2754.669164231222
+        ],
+        "median_seconds": 0.35490280000158236,
+        "median_fps": 2535.905605692565,
+        "min_fps": 2514.1855938348135,
+        "max_fps": 2754.669164231222,
+        "peak_rss_bytes_values": [
+          14635008,
+          14635008,
+          14635008
+        ],
+        "peak_rss_bytes": 14635008,
+        "peak_rss_mib": 13.95703125,
+        "median_peak_rss_bytes": 14635008,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 6869081,
+      "stego_sha256": "263a11fe154d2be505a66faa1f44525d45ca2b0ecadd3dcabc60307467c6d366",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_retail_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "mode": "local-penalized",
+      "cover": "outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+      "cover_bytes": 6869081,
+      "cover_sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.3414073999992979,
+          "fps": 2636.1467267606113,
+          "peak_rss_bytes": 21676032,
+          "peak_rss_mib": 20.671875,
+          "rss_samples": 61,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-penalized"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.35168459999840707,
+          "fps": 2559.111203629833,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 63,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.3523416999996698,
+          "fps": 2554.338586664149,
+          "peak_rss_bytes": 16236544,
+          "peak_rss_mib": 15.484375,
+          "rss_samples": 64,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.3277957999998762,
+          "fps": 2745.611749755,
+          "peak_rss_bytes": 21680128,
+          "peak_rss_mib": 20.67578125,
+          "rss_samples": 59,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.325346300000092,
+          "fps": 2766.283188097561,
+          "peak_rss_bytes": 21680128,
+          "peak_rss_mib": 20.67578125,
+          "rss_samples": 59,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "flipped_sites": 100,
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+            "stego_bytes": 6869081
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_retail_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.3094810000002326,
+          "fps": 2908.0945195321315,
+          "peak_rss_bytes": 14630912,
+          "peak_rss_mib": 13.953125,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.3256584999980987,
+          "fps": 2763.6312272065816,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 59,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.326067800000601,
+          "fps": 2760.162150320704,
+          "peak_rss_bytes": 14635008,
+          "peak_rss_mib": 13.95703125,
+          "rss_samples": 59,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 298,
+            "sites_per_block": 14,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.h264",
+            "--key",
+            "cctv_retail_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_retail_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.3523416999996698,
+          0.3277957999998762,
+          0.325346300000092
+        ],
+        "fps_values": [
+          2554.338586664149,
+          2745.611749755,
+          2766.283188097561
+        ],
+        "median_seconds": 0.3277957999998762,
+        "median_fps": 2745.611749755,
+        "min_fps": 2554.338586664149,
+        "max_fps": 2766.283188097561,
+        "peak_rss_bytes_values": [
+          16236544,
+          21680128,
+          21680128
+        ],
+        "peak_rss_bytes": 21680128,
+        "peak_rss_mib": 20.67578125,
+        "median_peak_rss_bytes": 21680128,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.3094810000002326,
+          0.3256584999980987,
+          0.326067800000601
+        ],
+        "fps_values": [
+          2908.0945195321315,
+          2763.6312272065816,
+          2760.162150320704
+        ],
+        "median_seconds": 0.3256584999980987,
+        "median_fps": 2763.6312272065816,
+        "min_fps": 2760.162150320704,
+        "max_fps": 2908.0945195321315,
+        "peak_rss_bytes_values": [
+          14630912,
+          14635008,
+          14635008
+        ],
+        "peak_rss_bytes": 14635008,
+        "peak_rss_mib": 13.95703125,
+        "median_peak_rss_bytes": 14635008,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "11100000000003c62d6819c4b6017c38dc5e42c6e7d7d49ccdf06b8bee5b",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 6869081,
+      "stego_sha256": "e360d2f5cd2ccad0ae250fe6c28d04670de0fe9d67aa7130535cb176ecf79152",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_retail_720p__p64-30b-adaptive-B-local-penalized.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "mode": "local-consistency",
+      "cover": "outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+      "cover_bytes": 5180150,
+      "cover_sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.2560544000007212,
+          "fps": 3514.8780883963136,
+          "peak_rss_bytes": 17723392,
+          "peak_rss_mib": 16.90234375,
+          "rss_samples": 46,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 53,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-consistency"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.23585689999890747,
+          "fps": 3815.873099341885,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 42,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.307760399999097,
+          "fps": 2924.35284072493,
+          "peak_rss_bytes": 17727488,
+          "peak_rss_mib": 16.90625,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 53,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.28168799999912153,
+          "fps": 3195.0242821945085,
+          "peak_rss_bytes": 17727488,
+          "peak_rss_mib": 16.90625,
+          "rss_samples": 51,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 53,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.2917928999995638,
+          "fps": 3084.3793663291513,
+          "peak_rss_bytes": 17727488,
+          "peak_rss_mib": 16.90625,
+          "rss_samples": 53,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 53,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-consistency"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.2589284999994561,
+          "fps": 3475.863027831585,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 47,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.28524079999988317,
+          "fps": 3155.228845243628,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 51,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.24864399999933084,
+          "fps": 3619.6328887985314,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 45,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-consistency.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.307760399999097,
+          0.28168799999912153,
+          0.2917928999995638
+        ],
+        "fps_values": [
+          2924.35284072493,
+          3195.0242821945085,
+          3084.3793663291513
+        ],
+        "median_seconds": 0.2917928999995638,
+        "median_fps": 3084.3793663291513,
+        "min_fps": 2924.35284072493,
+        "max_fps": 3195.0242821945085,
+        "peak_rss_bytes_values": [
+          17727488,
+          17727488,
+          17727488
+        ],
+        "peak_rss_bytes": 17727488,
+        "peak_rss_mib": 16.90625,
+        "median_peak_rss_bytes": 17727488,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.2589284999994561,
+          0.28524079999988317,
+          0.24864399999933084
+        ],
+        "fps_values": [
+          3475.863027831585,
+          3155.228845243628,
+          3619.6328887985314
+        ],
+        "median_seconds": 0.2589284999994561,
+        "median_fps": 3475.863027831585,
+        "min_fps": 3155.228845243628,
+        "max_fps": 3619.6328887985314,
+        "peak_rss_bytes_values": [
+          13258752,
+          13258752,
+          13258752
+        ],
+        "peak_rss_bytes": 13258752,
+        "peak_rss_mib": 12.64453125,
+        "median_peak_rss_bytes": 13258752,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5180150,
+      "stego_sha256": "9121d9100dcb37b90f3a774fbb1935bfa6b1dfd7c311b135fd2b737ef4923852",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_residential_720p__p64-30b-adaptive-A-local-consistency.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "mode": "uniform-control",
+      "cover": "outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+      "cover_bytes": 5180150,
+      "cover_sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.25831359999938286,
+          "fps": 3484.1371108689214,
+          "peak_rss_bytes": 16084992,
+          "peak_rss_mib": 15.33984375,
+          "rss_samples": 46,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "uniform-control"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.24486650000108057,
+          "fps": 3675.4721450097436,
+          "peak_rss_bytes": 13238272,
+          "peak_rss_mib": 12.625,
+          "rss_samples": 44,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.2866974999997183,
+          "fps": 3139.1972375095156,
+          "peak_rss_bytes": 15036416,
+          "peak_rss_mib": 14.33984375,
+          "rss_samples": 52,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.2656587999990734,
+          "fps": 3387.804206008381,
+          "peak_rss_bytes": 13262848,
+          "peak_rss_mib": 12.6484375,
+          "rss_samples": 48,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.2508254999993369,
+          "fps": 3588.1519223618784,
+          "peak_rss_bytes": 13262848,
+          "peak_rss_mib": 12.6484375,
+          "rss_samples": 45,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "uniform-control"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.2966134999987844,
+          "fps": 3034.2516439868327,
+          "peak_rss_bytes": 13254656,
+          "peak_rss_mib": 12.640625,
+          "rss_samples": 54,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.24797449999823584,
+          "fps": 3629.4054429241833,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 45,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.27337619999889284,
+          "fps": 3292.1666187606857,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 50,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__uniform-control.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.2866974999997183,
+          0.2656587999990734,
+          0.2508254999993369
+        ],
+        "fps_values": [
+          3139.1972375095156,
+          3387.804206008381,
+          3588.1519223618784
+        ],
+        "median_seconds": 0.2656587999990734,
+        "median_fps": 3387.804206008381,
+        "min_fps": 3139.1972375095156,
+        "max_fps": 3588.1519223618784,
+        "peak_rss_bytes_values": [
+          15036416,
+          13262848,
+          13262848
+        ],
+        "peak_rss_bytes": 15036416,
+        "peak_rss_mib": 14.33984375,
+        "median_peak_rss_bytes": 13262848,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.2966134999987844,
+          0.24797449999823584,
+          0.27337619999889284
+        ],
+        "fps_values": [
+          3034.2516439868327,
+          3629.4054429241833,
+          3292.1666187606857
+        ],
+        "median_seconds": 0.27337619999889284,
+        "median_fps": 3292.1666187606857,
+        "min_fps": 3034.2516439868327,
+        "max_fps": 3629.4054429241833,
+        "peak_rss_bytes_values": [
+          13254656,
+          13258752,
+          13258752
+        ],
+        "peak_rss_bytes": 13258752,
+        "peak_rss_mib": 12.64453125,
+        "median_peak_rss_bytes": 13258752,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5180150,
+      "stego_sha256": "f91d8ec8101d2dc142e6fefbdcab461e96fad261abde0061ef7bafd82e71cf44",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_residential_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "parity_vs_python_reference": true
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "mode": "local-penalized",
+      "cover": "outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+      "cover_bytes": 5180150,
+      "cover_sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520",
+      "work_stego": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+      "work_plaintext": "outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.plaintext.bin",
+      "sender_warmup": [
+        {
+          "seconds": 0.2565424999993411,
+          "fps": 3508.1906506809264,
+          "peak_rss_bytes": 17723392,
+          "peak_rss_mib": 16.90234375,
+          "rss_samples": 46,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-penalized"
+          ]
+        }
+      ],
+      "receiver_warmup": [
+        {
+          "seconds": 0.2618097000013222,
+          "fps": 3437.6113642674613,
+          "peak_rss_bytes": 13238272,
+          "peak_rss_mib": 12.625,
+          "rss_samples": 47,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.plaintext.bin"
+          ]
+        }
+      ],
+      "sender_rounds": [
+        {
+          "seconds": 0.30964769999991404,
+          "fps": 2906.5289359496287,
+          "peak_rss_bytes": 17727488,
+          "peak_rss_mib": 16.90625,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 0
+        },
+        {
+          "seconds": 0.30969120000008843,
+          "fps": 2906.1206776290155,
+          "peak_rss_bytes": 16805888,
+          "peak_rss_mib": 16.02734375,
+          "rss_samples": 56,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 1
+        },
+        {
+          "seconds": 0.3107739000006404,
+          "fps": 2895.9960923299714,
+          "peak_rss_bytes": 13266944,
+          "peak_rss_mib": 12.65234375,
+          "rss_samples": 57,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "flipped_sites": 40,
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+            "stego_bytes": 5180150
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "embed",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\g2_v2\\streams\\cctv_residential_720p.h264",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--mode",
+            "local-penalized"
+          ],
+          "round": 2
+        }
+      ],
+      "receiver_rounds": [
+        {
+          "seconds": 0.2919571000020369,
+          "fps": 3082.64467619976,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 53,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 0,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.2426789999990433,
+          "fps": 3708.6027221290183,
+          "peak_rss_bytes": 13238272,
+          "peak_rss_mib": 12.625,
+          "rss_samples": 44,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 1,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        },
+        {
+          "seconds": 0.3063289000019722,
+          "fps": 2938.0185806634818,
+          "peak_rss_bytes": 13258752,
+          "peak_rss_mib": 12.64453125,
+          "rss_samples": 55,
+          "exit_code": 0,
+          "summary": {
+            "ok": true,
+            "eligible_sites": 29230,
+            "sites_per_block": 256,
+            "plaintext_hex": "493220616461707469766520706b7421",
+            "packet_hex": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2"
+          },
+          "stderr": "",
+          "command": [
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\native\\zig-out\\bin\\vp_native.exe",
+            "recover",
+            "--cover",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.h264",
+            "--key",
+            "cctv_residential_720p",
+            "--out",
+            "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\i2_adaptive\\native\\work\\bench\\cctv_residential_720p__local-penalized.plaintext.bin"
+          ],
+          "round": 2,
+          "plaintext_file_hex": "493220616461707469766520706b7421",
+          "plaintext_file_matches": true
+        }
+      ],
+      "sender": {
+        "rounds": 3,
+        "seconds_values": [
+          0.30964769999991404,
+          0.30969120000008843,
+          0.3107739000006404
+        ],
+        "fps_values": [
+          2906.5289359496287,
+          2906.1206776290155,
+          2895.9960923299714
+        ],
+        "median_seconds": 0.30969120000008843,
+        "median_fps": 2906.1206776290155,
+        "min_fps": 2895.9960923299714,
+        "max_fps": 2906.5289359496287,
+        "peak_rss_bytes_values": [
+          17727488,
+          16805888,
+          13266944
+        ],
+        "peak_rss_bytes": 17727488,
+        "peak_rss_mib": 16.90625,
+        "median_peak_rss_bytes": 16805888,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "receiver": {
+        "rounds": 3,
+        "seconds_values": [
+          0.2919571000020369,
+          0.2426789999990433,
+          0.3063289000019722
+        ],
+        "fps_values": [
+          3082.64467619976,
+          3708.6027221290183,
+          2938.0185806634818
+        ],
+        "median_seconds": 0.2919571000020369,
+        "median_fps": 3082.64467619976,
+        "min_fps": 2938.0185806634818,
+        "max_fps": 3708.6027221290183,
+        "peak_rss_bytes_values": [
+          13258752,
+          13238272,
+          13258752
+        ],
+        "peak_rss_bytes": 13258752,
+        "peak_rss_mib": 12.64453125,
+        "median_peak_rss_bytes": 13258752,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true
+      },
+      "packet_hex_expected": null,
+      "packet_hex_recovered": "111000000000f1e249b5ef6b71c30db2ee7d79aed431641747f104109ed2",
+      "plaintext_hex_expected": "493220616461707469766520706b7421",
+      "plaintext_hex_recovered": "493220616461707469766520706b7421",
+      "stego_bytes": 5180150,
+      "stego_sha256": "57f36b4327ed02533d6800188d7ee8135c1aba529badacb0eab4f9f4c44ff8f3",
+      "file_byte_length_unchanged": true,
+      "python_reference": "outputs\\i2_adaptive\\stego\\cctv_residential_720p__p64-30b-adaptive-B-local-penalized.h264",
+      "parity_vs_python_reference": true
+    }
+  ],
+  "summary": {
+    "by_mode": {
+      "local-consistency": {
+        "clips": 4,
+        "fps_pass": true,
+        "rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true,
+        "parity_all_match": true,
+        "parity_compared": 4,
+        "worst_sender_median_fps": 202.3601125008137,
+        "worst_receiver_median_fps": 215.0727268427646,
+        "max_sender_peak_rss_mib": 41.859375,
+        "max_receiver_peak_rss_mib": 41.8046875
+      },
+      "uniform-control": {
+        "clips": 4,
+        "fps_pass": true,
+        "rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true,
+        "parity_all_match": true,
+        "parity_compared": 4,
+        "worst_sender_median_fps": 197.92942074380318,
+        "worst_receiver_median_fps": 222.57365778436986,
+        "max_sender_peak_rss_mib": 41.859375,
+        "max_receiver_peak_rss_mib": 41.69921875
+      },
+      "local-penalized": {
+        "clips": 4,
+        "fps_pass": true,
+        "rss_pass": true,
+        "pass": true,
+        "all_rounds_ok": true,
+        "parity_all_match": true,
+        "parity_compared": 4,
+        "worst_sender_median_fps": 210.20918757174894,
+        "worst_receiver_median_fps": 227.741910113872,
+        "max_sender_peak_rss_mib": 41.859375,
+        "max_receiver_peak_rss_mib": 41.69921875
+      }
+    },
+    "finished_utc": "2026-12-25T05:40:12.859725+00:00",
+    "other_python_processes_at_end": [
+      {
+        "pid": 19188,
+        "cmdline": "C:\\Python314\\python.exe -u scripts/evaluate_i2_legacy_suite.py --mode local-penalized"
+      },
+      {
+        "pid": 19844,
+        "cmdline": "C:\\Python314\\python.exe -u scripts/evaluate_i2_morphology_suite.py --mode local-penalized"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+[metrics psnr] $ ffmpeg -hide_banner -nostats -v error -f rawvideo -pix_fmt yuv420p -video_size 1920x1080 -framerate 30 -i outputs/g3/work/uvg_honeybee_1080p__p128-86b__cover.yuv -f rawvideo -pix_fmt yuv420p -video_size 1920x1080 -framerate 30 -i outputs/g3/work/uvg_honeybee_1080p__p128-86b__stego.yuv -lavfi [0:v][1:v]psnr=stats_file=outputs/g3/evidence/logs/metrics_uvg_honeybee_1080p_p128-86b_psnr.log:shortest=1 -f null -
+[exit code: 0]
+[elapsed seconds: 0.691]
+[stdout]
+
+[stderr]

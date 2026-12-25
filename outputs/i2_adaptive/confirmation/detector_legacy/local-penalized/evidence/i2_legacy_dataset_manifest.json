@@ -1,0 +1,111 @@
+{
+  "schema": "scss264.i2.legacy_dataset_manifest.v1",
+  "created_at_utc": "2026-12-25T05:57:17+00:00",
+  "protocol": "docs/i2_holdout_protocol.md",
+  "protocol_sha256": "597d4df708d7f1b73f43b394576819a5643c582c6149fdaa3ed2cfd8e5fa93da",
+  "mode": "local-penalized",
+  "development_only": false,
+  "confirmation_only": true,
+  "embedding_evidence": "outputs/i2_adaptive/confirmation/evidence/i2_confirmation_embedding_evidence.json",
+  "embedding_evidence_sha256": "29f462e9fe2b16f9a7775e85978b4b1069c476ad413c1af723a7f05e0e2282c0",
+  "n_sources": 6,
+  "n_rows": 12,
+  "files": [
+    {
+      "clip": "park_joy_420_720p50",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/park_joy_420_720p50.h264",
+      "bytes": 19394058,
+      "sha256": "4e154724da1839e58a15d936a88ae2669220ab0d7733b6de66a051b390627121"
+    },
+    {
+      "clip": "park_joy_420_720p50",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/park_joy_420_720p50__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 19394058,
+      "sha256": "2e619166b7c559ffcf20a1659f78ee8a5aac27654e5f7848939045383d78bff6"
+    },
+    {
+      "clip": "720p50_mobcal_ter",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/720p50_mobcal_ter.h264",
+      "bytes": 4072234,
+      "sha256": "55320bdb948f6cfce3ecf0d6fe3eb4eef24f4cc7018611ca6bff7520164652c5"
+    },
+    {
+      "clip": "720p50_mobcal_ter",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/720p50_mobcal_ter__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 4072234,
+      "sha256": "070a264d1455c5c4ea0c715a4e24fe623db8a2bb18f7c7f50e54949b737e1c7a"
+    },
+    {
+      "clip": "720p50_parkrun_ter",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/720p50_parkrun_ter.h264",
+      "bytes": 16039217,
+      "sha256": "e3a8cf171b5ff03bd4fa141dc97149ea9732c6dd41486204f4bf95e00cbfb719"
+    },
+    {
+      "clip": "720p50_parkrun_ter",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/720p50_parkrun_ter__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 16039217,
+      "sha256": "d1b4ec5ecc563a5f9122c82ca914b3d114d00c23a92e8000f6b3ddc4c00dad2a"
+    },
+    {
+      "clip": "720p50_shields_ter",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/720p50_shields_ter.h264",
+      "bytes": 4654463,
+      "sha256": "d0848cca5131de69b7328caddf1be7b73bb3399a7bbfad5d39309a0527c107db"
+    },
+    {
+      "clip": "720p50_shields_ter",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/720p50_shields_ter__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 4654463,
+      "sha256": "15298a4228ff9829bcd3de29c03918402a6e018b1b5e8c7783229a5dedb51422"
+    },
+    {
+      "clip": "720p5994_stockholm_ter",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/720p5994_stockholm_ter.h264",
+      "bytes": 4010284,
+      "sha256": "b0894f9ee58071a975dca6db5b3efbc4ff867cb7e88bda5cb4913e353acaea55"
+    },
+    {
+      "clip": "720p5994_stockholm_ter",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/720p5994_stockholm_ter__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 4010284,
+      "sha256": "1d71f96bcc2a3be19e7f7c764ab0b51187cbf0154f3eee4bb135ca925054053f"
+    },
+    {
+      "clip": "old_town_cross_420_720p50",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/i2_adaptive/holdout/streams/old_town_cross_420_720p50.h264",
+      "bytes": 3166355,
+      "sha256": "9390ee559590cf6db1ca6f4b9c8a2c07ac38f3caa2dccbf514b6c5f7f58f23ad"
+    },
+    {
+      "clip": "old_town_cross_420_720p50",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/confirmation/stego/old_town_cross_420_720p50__p64-30b-adaptive-B-local-penalized.h264",
+      "bytes": 3166355,
+      "sha256": "b4222e02e860845ecef128732aed7de2e5747022168d4434596f321dfe43c625"
+    }
+  ]
+}

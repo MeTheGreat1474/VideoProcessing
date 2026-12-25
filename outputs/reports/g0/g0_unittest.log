@@ -1,0 +1,57 @@
+test_empty_plaintext_and_empty_ad_round_trip (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_empty_plaintext_and_empty_ad_round_trip) ... ok
+test_every_single_bit_flip_in_full_tag_is_rejected (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_every_single_bit_flip_in_full_tag_is_rejected) ... ok
+test_modified_associated_data_is_rejected (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_modified_associated_data_is_rejected) ... ok
+test_modified_ciphertext_is_rejected (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_modified_ciphertext_is_rejected) ... ok
+test_parameter_lengths_and_types_are_validated (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_parameter_lengths_and_types_are_validated) ... ok
+test_wrong_key_or_nonce_is_rejected_and_matching_truncation_works (tests.unit.crypto.test_ascon_aead128.AsconNegativeTests.test_wrong_key_or_nonce_is_rejected_and_matching_truncation_works) ... ok
+test_all_1089_official_vectors_accept_leftmost_64_bit_tag (tests.unit.crypto.test_ascon_aead128.AsconOfficialKatTests.test_all_1089_official_vectors_accept_leftmost_64_bit_tag) ... ok
+test_all_1089_official_vectors_decrypt (tests.unit.crypto.test_ascon_aead128.AsconOfficialKatTests.test_all_1089_official_vectors_decrypt) ... ok
+test_all_1089_official_vectors_encrypt (tests.unit.crypto.test_ascon_aead128.AsconOfficialKatTests.test_all_1089_official_vectors_encrypt) ... ok
+test_official_kat_provenance_and_count (tests.unit.crypto.test_ascon_aead128.AsconOfficialKatTests.test_official_kat_provenance_and_count) ... ok
+test_case_1_basic_sha256_vector (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_case_1_basic_sha256_vector) ... ok
+test_case_2_long_inputs_and_multi_block_output (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_case_2_long_inputs_and_multi_block_output) ... ok
+test_case_3_zero_length_salt_and_info (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_case_3_zero_length_salt_and_info) ... ok
+test_context_and_output_length_boundaries (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_context_and_output_length_boundaries) ... ok
+test_invalid_parameters_are_rejected (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_invalid_parameters_are_rejected) ... ok
+test_omitted_salt_is_zero_hashlen_salt (tests.unit.crypto.test_kdf.HkdfRfc5869Tests.test_omitted_salt_is_zero_hashlen_salt) ... ok
+test_generated_default_is_128_bit_with_fresh_epoch (tests.unit.crypto.test_scss264.KeyPolicyTests.test_generated_default_is_128_bit_with_fresh_epoch) ... ok
+test_key_id_binds_profile (tests.unit.crypto.test_scss264.KeyPolicyTests.test_key_id_binds_profile) ... ok
+test_master_key_and_epoch_validation (tests.unit.crypto.test_scss264.KeyPolicyTests.test_master_key_and_epoch_validation) ... ok
+test_profile_values_and_coercion (tests.unit.crypto.test_scss264.KeyPolicyTests.test_profile_values_and_coercion) ... ok
+test_subkeys_are_deterministic_independent_and_not_master (tests.unit.crypto.test_scss264.KeyPolicyTests.test_subkeys_are_deterministic_independent_and_not_master) ... ok
+test_wrapper_uses_k_enc_not_master_and_truncates_from_leftmost_bits (tests.unit.crypto.test_scss264.KeyPolicyTests.test_wrapper_uses_k_enc_not_master_and_truncates_from_leftmost_bits) ... ok
+test_extra_trailing_bytes_are_rejected (tests.unit.crypto.test_scss264.MalformedPacketTests.test_extra_trailing_bytes_are_rejected) ... ok
+test_invalid_payload_len_headers_are_rejected (tests.unit.crypto.test_scss264.MalformedPacketTests.test_invalid_payload_len_headers_are_rejected) ... ok
+test_packet_where_length_and_payload_disagree_is_rejected (tests.unit.crypto.test_scss264.MalformedPacketTests.test_packet_where_length_and_payload_disagree_is_rejected) ... ok
+test_reserved_version_flags_bits_are_rejected (tests.unit.crypto.test_scss264.MalformedPacketTests.test_reserved_version_flags_bits_are_rejected) ... ok
+test_short_header_only_and_truncated_packets (tests.unit.crypto.test_scss264.MalformedPacketTests.test_short_header_only_and_truncated_packets) ... ok
+test_unsupported_packet_versions_are_rejected (tests.unit.crypto.test_scss264.MalformedPacketTests.test_unsupported_packet_versions_are_rejected) ... ok
+test_extreme_wire_sizes_are_30_and_86_bytes (tests.unit.crypto.test_scss264.PacketFormatTests.test_extreme_wire_sizes_are_30_and_86_bytes) ... ok
+test_header_is_authenticated_as_associated_data (tests.unit.crypto.test_scss264.PacketFormatTests.test_header_is_authenticated_as_associated_data) ... ok
+test_header_layout_wire_sizes_and_counter_order (tests.unit.crypto.test_scss264.PacketFormatTests.test_header_layout_wire_sizes_and_counter_order) ... ok
+test_no_per_packet_tag_or_profile_override (tests.unit.crypto.test_scss264.PacketFormatTests.test_no_per_packet_tag_or_profile_override) ... ok
+test_sender_enforces_16_to_64_byte_plaintext_range (tests.unit.crypto.test_scss264.PacketFormatTests.test_sender_enforces_16_to_64_byte_plaintext_range) ... ok
+test_initial_export_restore_and_continuation (tests.unit.crypto.test_scss264.ReceiverStateTests.test_initial_export_restore_and_continuation) ... ok
+test_receiver_state_boundaries (tests.unit.crypto.test_scss264.ReceiverStateTests.test_receiver_state_boundaries) ... ok
+test_restore_rejects_wrong_key_profile_and_malformed_state (tests.unit.crypto.test_scss264.ReceiverStateTests.test_restore_rejects_wrong_key_profile_and_malformed_state) ... ok
+test_first_packet_can_arrive_with_skipped_lower_counters (tests.unit.crypto.test_scss264.ReplayPolicyTests.test_first_packet_can_arrive_with_skipped_lower_counters) ... ok
+test_receiver_requires_strictly_increasing_accepted_counters (tests.unit.crypto.test_scss264.ReplayPolicyTests.test_receiver_requires_strictly_increasing_accepted_counters) ... ok
+test_replay_rejection_survives_receiver_restore_and_json (tests.unit.crypto.test_scss264.ReplayPolicyTests.test_replay_rejection_survives_receiver_restore_and_json) ... ok
+test_export_is_json_safe_and_restore_resumes_counter (tests.unit.crypto.test_scss264.SenderStateAndExhaustionTests.test_export_is_json_safe_and_restore_resumes_counter) ... ok
+test_last_counter_is_used_once_then_exhaustion_raises_without_wrapping (tests.unit.crypto.test_scss264.SenderStateAndExhaustionTests.test_last_counter_is_used_once_then_exhaustion_raises_without_wrapping) ... ok
+test_restore_rejects_wrong_key_epoch_and_malformed_state (tests.unit.crypto.test_scss264.SenderStateAndExhaustionTests.test_restore_rejects_wrong_key_epoch_and_malformed_state) ... ok
+test_sessions_require_an_aead_key (tests.unit.crypto.test_scss264.SenderStateAndExhaustionTests.test_sessions_require_an_aead_key) ... ok
+test_noise_or_padding_cannot_convert_profiles (tests.unit.crypto.test_scss264.TagProfilePolicyTests.test_noise_or_padding_cannot_convert_profiles) ... ok
+test_profiles_cannot_interoperate_or_be_downgraded (tests.unit.crypto.test_scss264.TagProfilePolicyTests.test_profiles_cannot_interoperate_or_be_downgraded) ... ok
+test_selector_flip_is_rejected_before_authentication (tests.unit.crypto.test_scss264.TagProfilePolicyTests.test_selector_flip_is_rejected_before_authentication) ... ok
+test_ciphertext_bit_flips_fail_without_state_change (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_ciphertext_bit_flips_fail_without_state_change) ... ok
+test_every_single_bit_in_64_bit_tag_is_rejected (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_every_single_bit_in_64_bit_tag_is_rejected) ... ok
+test_every_tag_byte_is_authenticated (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_every_tag_byte_is_authenticated) ... ok
+test_failed_authentication_does_not_advance_or_block_receiver (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_failed_authentication_does_not_advance_or_block_receiver) ... ok
+test_wrong_epoch_packet_does_not_prevent_correct_packet (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_wrong_epoch_packet_does_not_prevent_correct_packet) ... ok
+test_wrong_master_key_or_epoch_is_rejected (tests.unit.crypto.test_scss264.TamperAndAuthenticationTests.test_wrong_master_key_or_epoch_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 0.468s
+
+OK

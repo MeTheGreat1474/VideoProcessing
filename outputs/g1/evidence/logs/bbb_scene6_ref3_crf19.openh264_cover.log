@@ -1,0 +1,5 @@
+command: C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\corpus\streams\bbb_scene6_ref3_crf19.h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\validation\bbb_scene6_ref3_crf19\openh264_cover.yuv
+exit_code: 0
+--- stdout ---
+{"decoder":"OpenH264","frames":11,"bytes":769824,"input_nals":14}
+--- stderr ---

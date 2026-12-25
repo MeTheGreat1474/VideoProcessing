@@ -1,0 +1,44 @@
+[
+  {
+    "name": "cctv_residential.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/IProx_CCTV_Super_HD_IP_Security_Camera_For_Residential_Installation.webm",
+    "bytes": 65559465,
+    "sha256": "a1fd6644d9dbeca6d1d5261733cf20807dce9a218b18bea34900c6c7953e43ab",
+    "status": "downloaded"
+  },
+  {
+    "name": "cctv_retail.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/HD_CCTV_Camera_video_3MP_4MP_iProx_CCTV_HDCCTVCameras.net_retail_store.webm",
+    "bytes": 16045214,
+    "sha256": "bb8869dde65ecb114f34f9cbdff30b810801c8de979bc6fc756b039777a8ee46",
+    "status": "downloaded"
+  },
+  {
+    "name": "uvg_bosphorus_1080p120.7z",
+    "url": "https://ultravideo.fi/video/Bosphorus_1920x1080_120fps_420_8bit_YUV_RAW.7z",
+    "bytes": 680772328,
+    "sha256": "e73a54088e88e6465f578625d185933e85c3209ab7105deb755a8b8918b78cab",
+    "status": "downloaded"
+  },
+  {
+    "name": "uvg_honeybee_1080p120.7z",
+    "url": "https://ultravideo.fi/video/HoneyBee_1920x1080_120fps_420_8bit_YUV_RAW.7z",
+    "bytes": 906770507,
+    "sha256": "ac5a631b60a86b6f7836b7f3e74742e35f6939c7db70c22e75b4186d26bdca3d",
+    "status": "downloaded"
+  },
+  {
+    "name": "uvg_jockey_1080p120.7z",
+    "url": "https://ultravideo.fi/video/Jockey_1920x1080_120fps_420_8bit_YUV_RAW.7z",
+    "bytes": 770631599,
+    "sha256": "a918d6eb01ebe2bcbe8740ecab51fe67bac854d7df7f9eca79037a3a6038f651",
+    "status": "downloaded"
+  },
+  {
+    "name": "uvg_yacht_ride_1080p120.7z",
+    "url": "https://ultravideo.fi/video/YachtRide_1920x1080_120fps_420_8bit_YUV_RAW.7z",
+    "bytes": 724220168,
+    "sha256": "65e50e9c7a24d9ff2b44eadd7b769ab9ef6441211aeb83b3c8215ccd1bcf2ffc",
+    "status": "downloaded"
+  }
+]

@@ -1,0 +1,11 @@
+event,profile,gop,accepted,returned_len,plaintext_exact,exception_class,counter_before,counter_after,pass
+positive_primary_gop0,primary_16B_p64,0,True,16,True,,,0,True
+positive_primary_gop1,primary_16B_p64,1,True,16,True,,0,1,True
+positive_stretch_gop1,stretch_64B_p128,1,True,64,True,,,0,True
+negative_forged_tag,primary_16B_p64,0,False,,False,AuthenticationError,,,True
+negative_tampered_header,primary_16B_p64,0,False,,False,PacketFormatError,,,True
+negative_tampered_ciphertext,primary_16B_p64,0,False,,False,AuthenticationError,,,True
+negative_wrong_key,primary_16B_p64,0,False,,False,AuthenticationError,,,True
+negative_wrong_epoch,primary_16B_p64,0,False,,False,AuthenticationError,,,True
+negative_replay_immediate,primary_16B_p64,0,False,,False,ReplayError,0,0,True
+negative_replay_stale,primary_16B_p64,0,False,,False,ReplayError,1,1,True

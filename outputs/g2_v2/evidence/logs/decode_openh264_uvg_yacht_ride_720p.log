@@ -1,0 +1,5 @@
+$ C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g2_v2\streams\uvg_yacht_ride_720p.h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g2_v2\work\uvg_yacht_ride_720p_openh264.yuv
+[exit code: 0]
+[stdout]
+{"decoder":"OpenH264","frames":150,"bytes":207360000,"input_nals":153}
+[stderr]

@@ -1,0 +1,2499 @@
+{
+  "schema": "scss264.g1.validation.v1",
+  "gate": "G1",
+  "verdict": "PASS",
+  "generated_utc": "2026-12-24T13:14:58+00:00",
+  "environment": {
+    "ffmpeg": "ffmpeg version 6.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2023 the FFmpeg developers",
+    "second_decoder": "OpenH264 2.5.0 (vendored win64 DLL; independent decoder CLI)",
+    "ffmpeg_strict_flags": [
+      "-loglevel warning",
+      "-xerror",
+      "-err_detect explode"
+    ],
+    "openh264_cli": "tools/bin/openh264_decode.exe",
+    "payload": "every eligible carrier in each frozen stream; deterministic per-stream SHA-256 expansion",
+    "crypto_enabled": false,
+    "corpus_manifest": "outputs/g1/corpus/manifest.json",
+    "corpus_manifest_sha256": "fb1450b1555943dd37788ccff7c10d01a6431669b02b346c056f4417b5685e86"
+  },
+  "aggregate": {
+    "streams_total": 20,
+    "streams_passed": 20,
+    "streams_failed": 0,
+    "cover_bytes_total": 1038469,
+    "stego_bytes_total": 1038469,
+    "decoded_frames_per_decoder": 401,
+    "nonref_b_frames_total": 142,
+    "raw_carrier_sites_total": 64539,
+    "eligible_sites_total": 31402,
+    "eligible_categories_total": {
+      "luma_ac": 30946,
+      "luma_dc": 456
+    },
+    "payload_bits_embedded_total": 31402,
+    "payload_bits_recovered_total": 31402,
+    "flipped_signs_total": 15809,
+    "changed_bytes_total": 12096,
+    "changed_display_frames_ffmpeg_total": 141,
+    "changed_display_frames_openh264_total": 141,
+    "min_eligible_sites_per_stream": 195,
+    "max_eligible_sites_per_stream": 10815,
+    "all_streams_have_20": true
+  },
+  "errors": [],
+  "streams": [
+    {
+      "name": "bbb_scene1_ref2_crf18",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene1_ref2_crf18.h264",
+        "bytes": 77156,
+        "sha256": "952dfb1c4d7fef5565a45b9242f6417f7770f1cdc0f75bd4ee5b82ae01a3383c"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene1_ref2_crf18.h264",
+        "bytes": 77156,
+        "sha256": "91e461aa2b71344243f1c0e032de80748231fdd0b49f0e5096dccbe7acbff9fb"
+      },
+      "geometry": {
+        "width": 320,
+        "height": 180,
+        "frame_size_yuv420": 86400
+      },
+      "frames": 13,
+      "slice_counts": {
+        "B": 7,
+        "I": 2,
+        "P": 4
+      },
+      "nonref_b_frames": 4,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "raw_carrier_sites": 555,
+      "eligible_sites": 253,
+      "eligible_categories": {
+        "luma_ac": 253
+      },
+      "payload_bits_embedded": 253,
+      "payload_bits_recovered": 253,
+      "flipped_signs": 124,
+      "unchanged_signs": 129,
+      "changed_bytes": 108,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "dd942bddf586df70e7febd19f86a46a4e4992e27c423d3004a051323462860d7",
+        "ffmpeg_stego": "841a01f1c114f7d7493e8fb157487e112152bbf02718054747740fddc24fa53e",
+        "openh264_cover": "9dc99343eb4b1da8a682fdc95d4ba14474acdc1ad9b54b2171d16c5655d22ded",
+        "openh264_stego": "aa0293cca36ca3b3c19c999fbde4e9607f76f26cd4a2debb28d4ced95fc5010c"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "bbb_scene2_ref2_crf17",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene2_ref2_crf17.h264",
+        "bytes": 98957,
+        "sha256": "d08e60734c24388bd67d4b000afc1328213cf95a806fe06ce88bd7ddef9618da"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene2_ref2_crf17.h264",
+        "bytes": 98957,
+        "sha256": "1bbe0a1b7fe9c60771189c380e5e39ba01e555e67c1b6bd2fd79e543d70a0059"
+      },
+      "geometry": {
+        "width": 320,
+        "height": 180,
+        "frame_size_yuv420": 86400
+      },
+      "frames": 17,
+      "slice_counts": {
+        "B": 10,
+        "I": 2,
+        "P": 5
+      },
+      "nonref_b_frames": 7,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "raw_carrier_sites": 1649,
+      "eligible_sites": 785,
+      "eligible_categories": {
+        "luma_ac": 785
+      },
+      "payload_bits_embedded": 785,
+      "payload_bits_recovered": 785,
+      "flipped_signs": 403,
+      "unchanged_signs": 382,
+      "changed_bytes": 340,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "23bdf51c6fcf79aec1371dae7907b1023b108436de23931a0deb608e96692d68",
+        "ffmpeg_stego": "7d88101d6a854e77ba75018371cd5cb8efc5d93570483c1d45165e50485c3803",
+        "openh264_cover": "e41ed390cf362f5a9497ac03034b8735f704e3fd44b7cc8da38e4f1252dfce2a",
+        "openh264_stego": "94c9d77c5bda36b15b161af9eabfab0ae975f626ce064bf381cb471fa12f2f06"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "bbb_scene3_ref2_crf17",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene3_ref2_crf17.h264",
+        "bytes": 115646,
+        "sha256": "e211d345e914b5c65a497c65e85819b56fbd566c2c79282437d2e0bf3586ed05"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene3_ref2_crf17.h264",
+        "bytes": 115646,
+        "sha256": "7fa896103a658aec79c83ddb92f02337c12bb79012ac830e98ed234344e0434f"
+      },
+      "geometry": {
+        "width": 320,
+        "height": 180,
+        "frame_size_yuv420": 86400
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 12,
+        "I": 3,
+        "P": 5
+      },
+      "nonref_b_frames": 7,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        18
+      ],
+      "raw_carrier_sites": 1227,
+      "eligible_sites": 609,
+      "eligible_categories": {
+        "luma_ac": 609
+      },
+      "payload_bits_embedded": 609,
+      "payload_bits_recovered": 609,
+      "flipped_signs": 322,
+      "unchanged_signs": 287,
+      "changed_bytes": 256,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        18
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "56b790b3dc6ff303363821a3b22408364fe335ee1ede13581c33f1a078eb6ac8",
+        "ffmpeg_stego": "21b0e55f7354cb03e48fdcc75b665521da450ae2ff4f8b0987f519f9958a3a27",
+        "openh264_cover": "c7b8aeb293483f17f55790bca866b7e15bf469813f26059cc700818d22ead591",
+        "openh264_stego": "be4c8de7310ce65fcdcef3af0c215727532cdd37cf8756ea69470e9b5263023b"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "bbb_scene4_ref3_crf17",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene4_ref3_crf17.h264",
+        "bytes": 104242,
+        "sha256": "0501dd89ea36f5a866a836c2883881f859a15e93f8407778d4124d5a567450f4"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene4_ref3_crf17.h264",
+        "bytes": 104242,
+        "sha256": "a990af6905d4472dfa2f1c26f2b37c40cc3eb3c3b029891bd8488a059f34824d"
+      },
+      "geometry": {
+        "width": 320,
+        "height": 180,
+        "frame_size_yuv420": 86400
+      },
+      "frames": 17,
+      "slice_counts": {
+        "B": 9,
+        "I": 2,
+        "P": 6
+      },
+      "nonref_b_frames": 5,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        13
+      ],
+      "raw_carrier_sites": 947,
+      "eligible_sites": 487,
+      "eligible_categories": {
+        "luma_ac": 487
+      },
+      "payload_bits_embedded": 487,
+      "payload_bits_recovered": 487,
+      "flipped_signs": 229,
+      "unchanged_signs": 258,
+      "changed_bytes": 190,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        13
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        13
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        13
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        13
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "8c2996bba349bbf63a72322c586f526d6bb3a5f798fff10f5e68811bbf5c0f86",
+        "ffmpeg_stego": "0c9cfe7bfb72a6d8187d8eb11c83025066dad05f5adcfc095f58ecea9d41bd29",
+        "openh264_cover": "14bbca5d10c8e19d76f0af984d664cf140ac8890922cbcd1f5719398f57d0f6c",
+        "openh264_stego": "0698cad1a426bec1112eddbaa7997e424da42e219b39d5917ff1719300b7a7a8"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "bbb_scene5_ref2_crf16",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene5_ref2_crf16.h264",
+        "bytes": 66362,
+        "sha256": "94fc34258c72f0692da4a5bede24416771e3df4607fb29004fd857220df64a9f"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene5_ref2_crf16.h264",
+        "bytes": 66362,
+        "sha256": "bb2cf8ebfc78e654a0bd6c4b05f5d6e0c3162d4d9e52f4c1684485e232573dd9"
+      },
+      "geometry": {
+        "width": 256,
+        "height": 144,
+        "frame_size_yuv420": 55296
+      },
+      "frames": 17,
+      "slice_counts": {
+        "B": 10,
+        "I": 2,
+        "P": 5
+      },
+      "nonref_b_frames": 7,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "raw_carrier_sites": 401,
+      "eligible_sites": 195,
+      "eligible_categories": {
+        "luma_ac": 195
+      },
+      "payload_bits_embedded": 195,
+      "payload_bits_recovered": 195,
+      "flipped_signs": 81,
+      "unchanged_signs": 114,
+      "changed_bytes": 70,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        15
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "5547e2be94c8cbcb1e2234ba4b980f8c20bff824525eec0af722c348eee03ba1",
+        "ffmpeg_stego": "c25da8730b89445ca13c7143fcfd5bdf93ed1dd5734b3f2d79f48e32c718e581",
+        "openh264_cover": "f9d37588391f660e4b19153243a99b4a831350e55eae969710cb05a5dd23e037",
+        "openh264_stego": "cd134b8a44f6bc85bbdad4555f55d5f451c446fc8a41d007dac110f539882aa1"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "bbb_scene6_ref3_crf19",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/bbb_scene6_ref3_crf19.h264",
+        "bytes": 42662,
+        "sha256": "590000b68a7b110726af7f1aee176a59727cfbe52d44f0883ab8f61013a6bc66"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/bbb_scene6_ref3_crf19.h264",
+        "bytes": 42662,
+        "sha256": "ae697534b3bd249ff72a63a4914114101ab22b503c78b166245c57a336f301ce"
+      },
+      "geometry": {
+        "width": 288,
+        "height": 162,
+        "frame_size_yuv420": 69984
+      },
+      "frames": 11,
+      "slice_counts": {
+        "B": 6,
+        "I": 1,
+        "P": 4
+      },
+      "nonref_b_frames": 3,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8
+      ],
+      "raw_carrier_sites": 736,
+      "eligible_sites": 352,
+      "eligible_categories": {
+        "luma_ac": 352
+      },
+      "payload_bits_embedded": 352,
+      "payload_bits_recovered": 352,
+      "flipped_signs": 169,
+      "unchanged_signs": 183,
+      "changed_bytes": 146,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "0beab8d72cbe83787587fc205fdd21620c9de72140c4e2ebe2c3d098cd9e2858",
+        "ffmpeg_stego": "f9cc16e4f0005f9dc9a1f503a39f90510945f094c4374acbc85ef1ffb40727cd",
+        "openh264_cover": "03c4d8bc31137bf2b2cb943c0cc545041293f0a4c4aceea87c1e1712ed40fd40",
+        "openh264_stego": "07abce25bd7d136fc4cd9babf231d38cb2c69bacbf346dfd0f789e100440c44d"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_moving_crf22",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_moving_crf22.h264",
+        "bytes": 22597,
+        "sha256": "ed86ffa0084ac7f2e69feace3c146e86f0578221c318059825a28de8de753d0e"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_moving_crf22.h264",
+        "bytes": 22597,
+        "sha256": "ce208e6943411d3210194039e962606ca4a854f29acfd45ae48204824088eed4"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 96,
+        "frame_size_yuv420": 23040
+      },
+      "frames": 24,
+      "slice_counts": {
+        "B": 16,
+        "I": 2,
+        "P": 6
+      },
+      "nonref_b_frames": 10,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        19,
+        22
+      ],
+      "raw_carrier_sites": 671,
+      "eligible_sites": 298,
+      "eligible_categories": {
+        "luma_ac": 298
+      },
+      "payload_bits_embedded": 298,
+      "payload_bits_recovered": 298,
+      "flipped_signs": 146,
+      "unchanged_signs": 152,
+      "changed_bytes": 115,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        19,
+        22
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        19,
+        22
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        19,
+        22
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        17,
+        19,
+        22
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "4a61a995ff644142fe512d6c65cfbcdfde7ac9cfb26c1db8cd696b4547c57cc5",
+        "ffmpeg_stego": "3342987a38d324cdc145e7ad29693a9912c2fe6b157beeec6aaef5fec3dd68c6",
+        "openh264_cover": "336810f09fc515044caf010b56018d86a2d8b1633330399165110bc2dcaaa6f7",
+        "openh264_stego": "a1e80dae5691de2f68afe629851306039018c7b6bdcdb25d81478d36041f1c2f"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "smptebars_noise_crf26",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/smptebars_noise_crf26.h264",
+        "bytes": 64653,
+        "sha256": "b81635fcbe0cbe9aef2b796c8d91d01a5ec37a572449aff0e56ee310aaf0eac0"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/smptebars_noise_crf26.h264",
+        "bytes": 64653,
+        "sha256": "d91a714699990fec694b6768ace47fe33ce8d61b3d1d1d67c30b48ef119101da"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 120,
+        "frame_size_yuv420": 28800
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 12,
+        "I": 2,
+        "P": 6
+      },
+      "nonref_b_frames": 6,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "raw_carrier_sites": 8771,
+      "eligible_sites": 4289,
+      "eligible_categories": {
+        "luma_ac": 4205,
+        "luma_dc": 84
+      },
+      "payload_bits_embedded": 4289,
+      "payload_bits_recovered": 4289,
+      "flipped_signs": 2165,
+      "unchanged_signs": 2124,
+      "changed_bytes": 1669,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "777c6a1a2daa47561612df781f8910bd08ee083f733b5da57f0784fc69668e81",
+        "ffmpeg_stego": "f3fad19d349a0395b98c7a03101078480272c08d7c429dbba1fa1c33d5e43745",
+        "openh264_cover": "3a7e83bf7609cf9747bd835971f263f98baa44476ba9c6d297d3964d609078ee",
+        "openh264_stego": "0612723a45eb6dbcc39489d3f745b84d038e6951756c5aed30bae61de3e2be99"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc_noise_crf20",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc_noise_crf20.h264",
+        "bytes": 13360,
+        "sha256": "74d8c69d04c9961e41ef33675abd057aab989e799f4effe5614ecf21d9a0846a"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc_noise_crf20.h264",
+        "bytes": 13360,
+        "sha256": "f00b6a8ced93d97cfbdee00747bb32a2c4f981f24c27e89536b11ec5767d7133"
+      },
+      "geometry": {
+        "width": 128,
+        "height": 96,
+        "frame_size_yuv420": 18432
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 12,
+        "I": 3,
+        "P": 5
+      },
+      "nonref_b_frames": 9,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        18
+      ],
+      "raw_carrier_sites": 1686,
+      "eligible_sites": 833,
+      "eligible_categories": {
+        "luma_ac": 830,
+        "luma_dc": 3
+      },
+      "payload_bits_embedded": 833,
+      "payload_bits_recovered": 833,
+      "flipped_signs": 440,
+      "unchanged_signs": 393,
+      "changed_bytes": 360,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        18
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "bef3c560d8bcd71a10ce2dad16e16381a9b54533ae0c396418d99ca50b0612e2",
+        "ffmpeg_stego": "1ac97cb67c88f499d8a1cc7ac1665e6147810693c8da6d2f197e29d175016b48",
+        "openh264_cover": "2bd62d4a1cf1c282352ac8f8ba350e3f7613590f84d1d6eb142074d2a3e1e1bf",
+        "openh264_stego": "0ffe7e7d52ccb39942125e0d23f3ec5be25dde28041345c593349f7ac021d3fb"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "mandelbrot_crf23",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/mandelbrot_crf23.h264",
+        "bytes": 20144,
+        "sha256": "cbc7c8f529f74cad44a194da5be59776fe8a7a054e24c32c3a2f8665ad441f76"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/mandelbrot_crf23.h264",
+        "bytes": 20144,
+        "sha256": "22d775cfe52e90e9d6ac701ed801bc95bf5fc3483798166368e39d4812508ecf"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 120,
+        "frame_size_yuv420": 28800
+      },
+      "frames": 18,
+      "slice_counts": {
+        "B": 12,
+        "I": 2,
+        "P": 4
+      },
+      "nonref_b_frames": 8,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16
+      ],
+      "raw_carrier_sites": 905,
+      "eligible_sites": 442,
+      "eligible_categories": {
+        "luma_ac": 442
+      },
+      "payload_bits_embedded": 442,
+      "payload_bits_recovered": 442,
+      "flipped_signs": 205,
+      "unchanged_signs": 237,
+      "changed_bytes": 157,
+      "targeted_nonref_b_display_indices": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16
+      ],
+      "flipped_display_indices": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16
+      ],
+      "openh264_changed_display_indices": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "0c76927f161647d31f632b4ae01b2fc7a95088fbea869df3df8c1bb2fd3516ac",
+        "ffmpeg_stego": "71a66bd4e9a6d034db48ed77e4a5a93e342390669a4b17bb267e581081175d4a",
+        "openh264_cover": "b7567eb495e100dfb2ed8280a1a7d0a5aca7af268ce5c1213392134cd1c13771",
+        "openh264_stego": "db94ce8af1e0150e1559b24b5db5bc4d28618c18b186f6baaf92429ddbbda822"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_hue_blur_crf21",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_hue_blur_crf21.h264",
+        "bytes": 21416,
+        "sha256": "b5049b003fbe02053ae8c079be7d90f621d48d09776001e61bb1ad7b45e6605a"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_hue_blur_crf21.h264",
+        "bytes": 21416,
+        "sha256": "687f0df13f0bcb708d7a6562f15b15f3363a19994c73afdb9382aaaa3ebbe34c"
+      },
+      "geometry": {
+        "width": 192,
+        "height": 108,
+        "frame_size_yuv420": 31104
+      },
+      "frames": 18,
+      "slice_counts": {
+        "B": 11,
+        "I": 2,
+        "P": 5
+      },
+      "nonref_b_frames": 7,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        16
+      ],
+      "raw_carrier_sites": 705,
+      "eligible_sites": 346,
+      "eligible_categories": {
+        "luma_ac": 346
+      },
+      "payload_bits_embedded": 346,
+      "payload_bits_recovered": 346,
+      "flipped_signs": 182,
+      "unchanged_signs": 164,
+      "changed_bytes": 144,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        16
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        16
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        16
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        11,
+        13,
+        16
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "ee7e8147b76e499df5b8939ad5c27e8ee1fed3db1909c252c749f95f702ec7a6",
+        "ffmpeg_stego": "096a23cc84c20d35803fca9609c5b0387025d69f4b78de5346d2106d9342633c",
+        "openh264_cover": "340813f84f4394488640d2d00ac0cfc4cbdbc520bd29da108420f5e29e04ca19",
+        "openh264_stego": "ff814e6b62b2c9ed3d57d20a9a41852758935aa7540724cbe2c04aeb5b2c00e6"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_vignette_crf22",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_vignette_crf22.h264",
+        "bytes": 41596,
+        "sha256": "aabd527892995b0cc64075576abcf350598b77dc9afcd83695e1eb8e886e5a9a"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_vignette_crf22.h264",
+        "bytes": 41596,
+        "sha256": "fe961c072631d9610dfe8e1611cca230e8fc8ab949524b0433f9ea49ef1e5bac"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 120,
+        "frame_size_yuv420": 28800
+      },
+      "frames": 24,
+      "slice_counts": {
+        "B": 12,
+        "I": 3,
+        "P": 9
+      },
+      "nonref_b_frames": 6,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        10,
+        13,
+        18,
+        21
+      ],
+      "raw_carrier_sites": 1127,
+      "eligible_sites": 532,
+      "eligible_categories": {
+        "luma_ac": 532
+      },
+      "payload_bits_embedded": 532,
+      "payload_bits_recovered": 532,
+      "flipped_signs": 255,
+      "unchanged_signs": 277,
+      "changed_bytes": 229,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        10,
+        13,
+        18,
+        21
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        10,
+        13,
+        18,
+        21
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        10,
+        13,
+        18,
+        21
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        10,
+        13,
+        18,
+        21
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "baf1ef8414a1c1c64d011431dc9fae2b13ee2bd25cb647d4bcd176369735a8a8",
+        "ffmpeg_stego": "07959d84b8f4dd47b9f671b9a989b1af1fd76d21bbf33e9007037c9a24aee608",
+        "openh264_cover": "0b85bb356989643a8c869402b173a87f05c909d80f33c6c2eee4007f4f0a658b",
+        "openh264_stego": "131e373755abbf24e6102cd2a06759a22eaa77a6145c7469fdd15e0b1dccdaba"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "life_moving_crf22",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/life_moving_crf22.h264",
+        "bytes": 39483,
+        "sha256": "befe2e86439d9c179b3ebf2149a22c91e23447b36056da7fe4276f71e3c071ca"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/life_moving_crf22.h264",
+        "bytes": 39483,
+        "sha256": "b9700c032de97dd59cdf478e1c52278812028abb3d9f5d04c4846562e22d473f"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 120,
+        "frame_size_yuv420": 28800
+      },
+      "frames": 18,
+      "slice_counts": {
+        "B": 10,
+        "I": 3,
+        "P": 5
+      },
+      "nonref_b_frames": 6,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14
+      ],
+      "raw_carrier_sites": 572,
+      "eligible_sites": 286,
+      "eligible_categories": {
+        "luma_ac": 286
+      },
+      "payload_bits_embedded": 286,
+      "payload_bits_recovered": 286,
+      "flipped_signs": 132,
+      "unchanged_signs": 154,
+      "changed_bytes": 110,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "eccbf79065ae90809735121ab25cf461aaf874e83f1df59f2b62dd2a9b0a99b5",
+        "ffmpeg_stego": "01a43107ee5ed27ee1418da70bec85e638a4ed4af17fd5b0463565a2c6e9b163",
+        "openh264_cover": "fa242a6ae85b9885dc286f6cadb20d6be64a1c6bb7b3b464b0f53cff232c7dab",
+        "openh264_stego": "8d7903491baffb06bb0037341719db11e31d6da7cbd354681e4b50a5bea8f783"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "rgbtestsrc_rotating_crf27",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/rgbtestsrc_rotating_crf27.h264",
+        "bytes": 19283,
+        "sha256": "dcfe8815258effd54a3f487c1a1428723fb055ece729a8c38eefa4044b469764"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/rgbtestsrc_rotating_crf27.h264",
+        "bytes": 19283,
+        "sha256": "da29ea09efd525258c614f02bd05d1960bbd844bfe5c0447357e63f339f51352"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 120,
+        "frame_size_yuv420": 28800
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 12,
+        "I": 2,
+        "P": 6
+      },
+      "nonref_b_frames": 6,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "raw_carrier_sites": 674,
+      "eligible_sites": 345,
+      "eligible_categories": {
+        "luma_ac": 339,
+        "luma_dc": 6
+      },
+      "payload_bits_embedded": 345,
+      "payload_bits_recovered": 345,
+      "flipped_signs": 180,
+      "unchanged_signs": 165,
+      "changed_bytes": 158,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "d4b9694186f50e5c850e232b470547ee0d95400eabdbe7c26dc56590e8c33dba",
+        "ffmpeg_stego": "21c16e8fca57c47b731e02372cfef6e0856fe2e17dc73a11218da97ccc77f8f3",
+        "openh264_cover": "69cb08424a823a83937f62aa46b5fb6459fdde72c354593c15831aaa834d2339",
+        "openh264_stego": "582dd643b47345364a6583774a1e976793e6f519aa37faf2d27b981266ae4e22"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "yuvtestsrc_noise_crf21",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/yuvtestsrc_noise_crf21.h264",
+        "bytes": 73658,
+        "sha256": "d354bacdbdd6ee4dbe2db028ad4333e1624105111bd55d859a16d332926858d3"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/yuvtestsrc_noise_crf21.h264",
+        "bytes": 73658,
+        "sha256": "bfc6b9831860a4f4d032b98f8b02a1ec4acc44a2fc6fc212beea633936e03f8f"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 96,
+        "frame_size_yuv420": 23040
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 13,
+        "I": 2,
+        "P": 5
+      },
+      "nonref_b_frames": 8,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        18
+      ],
+      "raw_carrier_sites": 19426,
+      "eligible_sites": 9426,
+      "eligible_categories": {
+        "luma_ac": 9229,
+        "luma_dc": 197
+      },
+      "payload_bits_embedded": 9426,
+      "payload_bits_recovered": 9426,
+      "flipped_signs": 4733,
+      "unchanged_signs": 4693,
+      "changed_bytes": 3460,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        18
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "5eab3fd3fc86ec1b1aa8f27d7b2182e99c2415a15c2c7a9ebbf9fa905f3ba6f3",
+        "ffmpeg_stego": "a64bc1613795c37533e2a3e97849014210533f3aa219934ac1a742204831fa8d",
+        "openh264_cover": "dfc2748614d56736234e6dde3ae57edd8091e18d3c361f7f50c20f9df7d2cbd1",
+        "openh264_stego": "2c278062398404737eefdbac67f5cce650a7b464beeee0de53669e97231c5b40"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "geq_waves_crf14",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/geq_waves_crf14.h264",
+        "bytes": 23341,
+        "sha256": "a4e4751be56123c27a98a032fcd86d5293d2bad98815cd462788fbee553643e8"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/geq_waves_crf14.h264",
+        "bytes": 23341,
+        "sha256": "856012786c5b143d324ee054f22e39364d15727613edb4eea7a71dcad8ae3edf"
+      },
+      "geometry": {
+        "width": 256,
+        "height": 144,
+        "frame_size_yuv420": 55296
+      },
+      "frames": 24,
+      "slice_counts": {
+        "B": 13,
+        "I": 3,
+        "P": 8
+      },
+      "nonref_b_frames": 8,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        7,
+        11,
+        14,
+        16,
+        20,
+        22
+      ],
+      "raw_carrier_sites": 595,
+      "eligible_sites": 297,
+      "eligible_categories": {
+        "luma_ac": 278,
+        "luma_dc": 19
+      },
+      "payload_bits_embedded": 297,
+      "payload_bits_recovered": 297,
+      "flipped_signs": 138,
+      "unchanged_signs": 159,
+      "changed_bytes": 136,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        7,
+        11,
+        14,
+        16,
+        20,
+        22
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        7,
+        11,
+        14,
+        16,
+        20,
+        22
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        7,
+        11,
+        14,
+        16,
+        20,
+        22
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        7,
+        11,
+        14,
+        16,
+        20,
+        22
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "86ece8ef61054c0b51d153585e30ceea7c5ecfda7827b7e9be76f2da8247a5d5",
+        "ffmpeg_stego": "53ce653a560319dc40c805ff49407773af6d96b67cb72aa22a7d02cb62cc03c2",
+        "openh264_cover": "1b9c1204b58d0b9e1815f57b0cc7ce05888ca4f16c446ce8934324e9d8c55f97",
+        "openh264_stego": "b629823972ad52bd97667605640e658b45755b2e033f5c16ffcaca8d81e04e71"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_blurred_crf21",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_blurred_crf21.h264",
+        "bytes": 19402,
+        "sha256": "2c7f2f9604628e253ddfb49e34996213cf2304747b878ab8861e731dd8bc3d92"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_blurred_crf21.h264",
+        "bytes": 19402,
+        "sha256": "acda608c829f5fc091f7ee6ad61f43b75ab06a0fef4e6418251cbb99eb85572a"
+      },
+      "geometry": {
+        "width": 144,
+        "height": 80,
+        "frame_size_yuv420": 17280
+      },
+      "frames": 28,
+      "slice_counts": {
+        "B": 17,
+        "I": 4,
+        "P": 7
+      },
+      "nonref_b_frames": 10,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        22,
+        26
+      ],
+      "raw_carrier_sites": 758,
+      "eligible_sites": 358,
+      "eligible_categories": {
+        "luma_ac": 358
+      },
+      "payload_bits_embedded": 358,
+      "payload_bits_recovered": 358,
+      "flipped_signs": 193,
+      "unchanged_signs": 165,
+      "changed_bytes": 161,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        22,
+        26
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        22,
+        26
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        22,
+        26
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        22,
+        26
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "27734611c1eb57efebf9611fe0c6bb7ce92c38b44f0f8225dda651a04f001bc7",
+        "ffmpeg_stego": "2367381bc7cec8fbcd379cba0a20e5ac79cab9cc535a9b355af25e50f0c6168e",
+        "openh264_cover": "0b570cee3b9d4782462e0cac148dfc40ad936fc147ed220f76272a00bda8f461",
+        "openh264_stego": "0180e94684e3126706c4481de29ee9a3e6b95c27bc12017b1c46a5e476b59aaf"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_edges_crf17",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_edges_crf17.h264",
+        "bytes": 30727,
+        "sha256": "16bf2ed3e22b2db0f858dc8d46af4accba553fd448bab93306e551ab3d0ea26c"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_edges_crf17.h264",
+        "bytes": 30727,
+        "sha256": "1965302acf5aafdacccd2e297d07790ffb84193e3a0386afa8082a367f3c301b"
+      },
+      "geometry": {
+        "width": 176,
+        "height": 144,
+        "frame_size_yuv420": 38016
+      },
+      "frames": 20,
+      "slice_counts": {
+        "B": 12,
+        "I": 2,
+        "P": 6
+      },
+      "nonref_b_frames": 6,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "raw_carrier_sites": 492,
+      "eligible_sites": 214,
+      "eligible_categories": {
+        "luma_ac": 214
+      },
+      "payload_bits_embedded": 214,
+      "payload_bits_recovered": 214,
+      "flipped_signs": 104,
+      "unchanged_signs": 110,
+      "changed_bytes": 80,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        12,
+        15,
+        18
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "c3f11cc567e563e008a393f0b901b5630d13110eb39bcd3452ca8998534019e6",
+        "ffmpeg_stego": "95275d9bcc3abc707aff134cf73a4df2a58bce7218c123fed17af43460fd29c2",
+        "openh264_cover": "ee4b1d008d42475b0ddecfb2909704093fd3ef11fb8f6fb8fd7c917d118dbc6f",
+        "openh264_stego": "3eae3943c8fe07426b28d6840c91cb2de67568b3ae73ba36d5d206349b0319ab"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "smptehdbars_motion_crf23",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/smptehdbars_motion_crf23.h264",
+        "bytes": 116357,
+        "sha256": "7e9c8c1ccbfd503869a302bd3ec5fd6e7f75f28e2a37a10db45ae0fdfb578066"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/smptehdbars_motion_crf23.h264",
+        "bytes": 116357,
+        "sha256": "a67fde5db14e21948fd9d6f0b50bd7c8b8dfe25e0618caa285a3da78f042d5b4"
+      },
+      "geometry": {
+        "width": 176,
+        "height": 96,
+        "frame_size_yuv420": 25344
+      },
+      "frames": 24,
+      "slice_counts": {
+        "B": 16,
+        "I": 3,
+        "P": 5
+      },
+      "nonref_b_frames": 11,
+      "nonref_b_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        16,
+        18,
+        22
+      ],
+      "raw_carrier_sites": 22119,
+      "eligible_sites": 10815,
+      "eligible_categories": {
+        "luma_ac": 10668,
+        "luma_dc": 147
+      },
+      "payload_bits_embedded": 10815,
+      "payload_bits_recovered": 10815,
+      "flipped_signs": 5481,
+      "unchanged_signs": 5334,
+      "changed_bytes": 4113,
+      "targeted_nonref_b_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        16,
+        18,
+        22
+      ],
+      "flipped_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        16,
+        18,
+        22
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        16,
+        18,
+        22
+      ],
+      "openh264_changed_display_indices": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11,
+        13,
+        14,
+        16,
+        18,
+        22
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "2421eecb1d3e31cd2f4e18f24d811015988009aa54c24870b5491967e312a785",
+        "ffmpeg_stego": "8314145d09a6f6344a0b269000f58952451875a9a9589b9a1396b2d330a9aadc",
+        "openh264_cover": "bf9a763b3f5399f77bafb046bb53dbd15a33ec186050f6034abdda1f886f9e39",
+        "openh264_stego": "d1751672d9b044206123e537e7cf96a3c1882362328b9a58fbdd67ee90138dcd"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    },
+    {
+      "name": "testsrc2_fast_crf19",
+      "passed": true,
+      "failed_checks": [],
+      "cover": {
+        "path": "outputs/g1/corpus/streams/testsrc2_fast_crf19.h264",
+        "bytes": 27427,
+        "sha256": "72b3009148cd4d55776ca827e69c218631f02a9445790fc49d762ea47e6b3d5f"
+      },
+      "stego": {
+        "path": "outputs/g1/stego/testsrc2_fast_crf19.h264",
+        "bytes": 27427,
+        "sha256": "300331ce4745078101b761840644d23a71b3e48fadfe71242648f91cf2b3a6c2"
+      },
+      "geometry": {
+        "width": 160,
+        "height": 96,
+        "frame_size_yuv420": 23040
+      },
+      "frames": 28,
+      "slice_counts": {
+        "B": 16,
+        "I": 2,
+        "P": 10
+      },
+      "nonref_b_frames": 8,
+      "nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        16,
+        19,
+        22,
+        25
+      ],
+      "raw_carrier_sites": 523,
+      "eligible_sites": 240,
+      "eligible_categories": {
+        "luma_ac": 240
+      },
+      "payload_bits_embedded": 240,
+      "payload_bits_recovered": 240,
+      "flipped_signs": 127,
+      "unchanged_signs": 113,
+      "changed_bytes": 94,
+      "targeted_nonref_b_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        16,
+        19,
+        22,
+        25
+      ],
+      "flipped_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        16,
+        19,
+        22,
+        25
+      ],
+      "targeted_frames_without_a_flip": [],
+      "ffmpeg_changed_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        16,
+        19,
+        22,
+        25
+      ],
+      "openh264_changed_display_indices": [
+        2,
+        5,
+        8,
+        11,
+        16,
+        19,
+        22,
+        25
+      ],
+      "decoded_sha256": {
+        "ffmpeg_cover": "c3654c1128c991b17ffac2b403977a834d1b12a80cc8ad9b1e1ac07864d07fcd",
+        "ffmpeg_stego": "30a68398cce0b96f3d7a68a8fc7867670561ccb82f466e5a4c2f40f2c777c841",
+        "openh264_cover": "61ed4cdaa18cbb6ad47d16ae093d1b60341a1338a1f0b38168282729baea3b65",
+        "openh264_stego": "e3d4501733593b3d1b7b3ef3ca44d46e0660c4fa864c069e176ca8abdc483e99"
+      },
+      "checks": {
+        "manifest_sha256": true,
+        "manifest_bytes": true,
+        "eligible_count_matches_manifest": true,
+        "all_eligible_sites_nonref_b": true,
+        "target_indices_within_nonref_b": true,
+        "payload_length_matches": true,
+        "length_equal_cover_stego": true,
+        "stego_sha256_changed_from_cover": true,
+        "eligible_sites_survive_reparse": true,
+        "eligible_site_positions_identical": true,
+        "nal_framing_identical": true,
+        "recovered_all_bits": true,
+        "changed_bytes_only_at_carriers": true,
+        "all_flipped_bytes_changed": true,
+        "expected_changes_only_nonref_b": true,
+        "ffmpeg_cover_exit0": true,
+        "ffmpeg_cover_no_warnings_or_errors": true,
+        "ffmpeg_stego_exit0": true,
+        "ffmpeg_stego_no_warnings_or_errors": true,
+        "ffmpeg_cover_frame_count": true,
+        "ffmpeg_stego_frame_count": true,
+        "ffmpeg_only_expected_frames_changed": true,
+        "openh264_cover_exit0": true,
+        "openh264_cover_no_stderr": true,
+        "openh264_cover_json_frames": true,
+        "openh264_stego_exit0": true,
+        "openh264_stego_no_stderr": true,
+        "openh264_stego_json_frames": true,
+        "openh264_cover_frame_count": true,
+        "openh264_stego_frame_count": true,
+        "openh264_only_expected_frames_changed": true
+      }
+    }
+  ]
+}

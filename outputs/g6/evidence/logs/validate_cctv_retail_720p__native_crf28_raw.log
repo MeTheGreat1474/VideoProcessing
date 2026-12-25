@@ -1,0 +1,1 @@
+$ ffmpeg -hide_banner -v error -xerror -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\raw\cctv_retail_720p__native_crf28.h264 -map 0:v:0 -an -sn -dn -f null -

@@ -1,0 +1,6 @@
+[cover] $ ffmpeg -hide_banner -nostats -v error -xerror -err_detect explode -i outputs/g2_v2/streams/uvg_jockey_720p.h264 -map 0:v:0 -an -pix_fmt yuv420p -fps_mode passthrough -f rawvideo -y outputs/g3/work/uvg_jockey_720p__p64-30b__cover.yuv
+[exit code: 0]
+[elapsed seconds: 0.360]
+[stdout]
+
+[stderr]

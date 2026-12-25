@@ -1,0 +1,4 @@
+$ ffmpeg -hide_banner -v error -xerror -err_detect explode -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g2_v2\streams\uvg_jockey_720p.h264 -map 0:v:0 -f null -
+[exit code: 0]
+[stdout]
+[stderr]

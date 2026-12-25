@@ -1,0 +1,515 @@
+{
+  "schema": "scss264.g6.carrier_tampering.v1",
+  "gate": "G6",
+  "scope": "section B of the frozen protocol",
+  "protocol": "docs/g6_auth_integrity_protocol.md",
+  "protocol_sha256": "2217f7c6ad598e83371052cca70d94da01ede1bd84d6b7ff66c9bf7be27aee6c",
+  "started_at_utc": "2026-12-24T16:22:45.066665+00:00",
+  "completed_at_utc": "2026-12-24T16:33:20.461268+00:00",
+  "clips": [
+    {
+      "clip": "uvg_bosphorus_1080p",
+      "cover": "outputs/g2_v2/streams/uvg_bosphorus_1080p.h264",
+      "stego": "outputs/g3/stego/uvg_bosphorus_1080p__p64-30b.h264",
+      "stego_sha256": "d80484df9e8051d2039bb0e59fe7efb6232f5c3e32d94bae97d924190da5ee00",
+      "packet_bytes": 30,
+      "packet_sha256": "089d20405eee2070d121a71a516962a263e4a4c96ee79d10fe123f352b124d49",
+      "key_id": "4966518b00cc507228aab5b7796d822b",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 206,
+          "site_file_offset": 196264,
+          "site_mask": 2,
+          "old_byte_hex": "75",
+          "new_byte_hex": "77",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "4349c69fd857e269c4e0d854b8babe48c4094d7775fa2785a59ae24dc158a845",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 10149,
+          "site_file_offset": 197507,
+          "site_mask": 4,
+          "old_byte_hex": "9e",
+          "new_byte_hex": "9a",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "fe29d0f0b06839bc6b88db427730d0ef4b32d813ab39761e2a650c54cd149f9c",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 24652,
+          "site_file_offset": 199320,
+          "site_mask": 8,
+          "old_byte_hex": "95",
+          "new_byte_hex": "9d",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "550b2cf6dcd52aec2ab1feb65b2dce82c2baabc6f5799db0de720a97a5f95d5a",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 110.601
+    },
+    {
+      "clip": "uvg_honeybee_1080p",
+      "cover": "outputs/g2_v2/streams/uvg_honeybee_1080p.h264",
+      "stego": "outputs/g3/stego/uvg_honeybee_1080p__p64-30b.h264",
+      "stego_sha256": "b2427508ce2daa1c4bea9c8d295336d097319fa38735637769cc374b1f74dcfb",
+      "packet_bytes": 30,
+      "packet_sha256": "11d3dc6e42161b8a34b73232767106d2149c641b79a3f5b7a880da26ac1c89e7",
+      "key_id": "c976b629132b260281c2a2b94c095563",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 118,
+          "site_file_offset": 189586,
+          "site_mask": 2,
+          "old_byte_hex": "f5",
+          "new_byte_hex": "f7",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "bcc157f0a9bbebae6c91d4ae7b88036d909fa205c144cf0fbbcef05cb845d492",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 11254,
+          "site_file_offset": 193684,
+          "site_mask": 2,
+          "old_byte_hex": "cf",
+          "new_byte_hex": "cd",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "912a5a591ec6d730d55abd5d9cdef1a3a1685925af1a3404c20227bfa2e656c9",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 24086,
+          "site_file_offset": 195288,
+          "site_mask": 2,
+          "old_byte_hex": "cf",
+          "new_byte_hex": "cd",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "c0ebba5526390f7136282979226ad5037dd9d31fea328f1f16e74d71f9425ed1",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 28.376
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "cover": "outputs/g2_v2/streams/uvg_jockey_720p.h264",
+      "stego": "outputs/g3/stego/uvg_jockey_720p__p64-30b.h264",
+      "stego_sha256": "8eaf55a6f7110f3fa2611c6cd0d68208a6a6a6c74795c2d108331fd1b385bbdd",
+      "packet_bytes": 30,
+      "packet_sha256": "8e58269716801d89ce297cf7911592836c86d1377ab2062cb2050e8a6267513b",
+      "key_id": "fa80c7a2cb22ebaea1aab91f2f31a8f7",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 654,
+          "site_file_offset": 192385,
+          "site_mask": 2,
+          "old_byte_hex": "35",
+          "new_byte_hex": "37",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "d6dde92b4acba5594b3c3e304409f4aba603323b3d475184a6757cc234d12ac3",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 7237,
+          "site_file_offset": 193208,
+          "site_mask": 4,
+          "old_byte_hex": "ae",
+          "new_byte_hex": "aa",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "44dce6f47da92a2421ffeab61454216e1bbf951259526aa21dc214f0ddc7c9cf",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 13166,
+          "site_file_offset": 193949,
+          "site_mask": 2,
+          "old_byte_hex": "e4",
+          "new_byte_hex": "e6",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "542b035fc0e95057ab1c7bf4efdbddb0b224cbdcd26379afe1b074cbca70b3d9",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 60.927
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "cover": "outputs/g2_v2/streams/uvg_yacht_ride_720p.h264",
+      "stego": "outputs/g3/stego/uvg_yacht_ride_720p__p64-30b.h264",
+      "stego_sha256": "70c9ff5673ecc7cc81ec1bb88c1534b77c13183b3ead7b0794cfb06b468e251d",
+      "packet_bytes": 30,
+      "packet_sha256": "d68ca6d60878ef3bd89456df29e70d126b8e708905e90328e7fcd076a846d944",
+      "key_id": "1e3224b6d7c27c4af8205cf85cf6d8c5",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 237,
+          "site_file_offset": 125935,
+          "site_mask": 4,
+          "old_byte_hex": "20",
+          "new_byte_hex": "24",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "d697f5a2f849da27da29602d27e3ea455b321b4f548ae84ac1ba2a018161848c",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 5814,
+          "site_file_offset": 126632,
+          "site_mask": 2,
+          "old_byte_hex": "11",
+          "new_byte_hex": "13",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "528ad7e039b17f18015df521264185a9fca24055d07e864de8211be9a1365c44",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 11861,
+          "site_file_offset": 127388,
+          "site_mask": 4,
+          "old_byte_hex": "6a",
+          "new_byte_hex": "6e",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "d6dd39553da152afc39ab8786c8814cedb9a6771c99344250fa8740967734764",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 136.707
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "cover": "outputs/g2_v2/streams/cctv_retail_720p.h264",
+      "stego": "outputs/g3/stego/cctv_retail_720p__p64-30b.h264",
+      "stego_sha256": "517377d8a06e80597a4255688c1354dddc8de59fe0f7e4011cfe92456bf988a6",
+      "packet_bytes": 30,
+      "packet_sha256": "f1b5272784b62f12fe659c30f4ffe849ace82e6b3af1b49b103656b275866272",
+      "key_id": "87617635e33d42c074394ad700bdc1c3",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 1461,
+          "site_file_offset": 339836,
+          "site_mask": 4,
+          "old_byte_hex": "c9",
+          "new_byte_hex": "cd",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "9dcef768b87e054eb3f2894ee024143489bcb1d446f91d0770c79e3a76e08a0f",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 511,
+          "site_file_offset": 3938775,
+          "site_mask": 1,
+          "old_byte_hex": "aa",
+          "new_byte_hex": "ab",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "9cdeb4b2d1f0f3fc24e9831f053b1911e9625689ff62570f303a44fadb7b444d",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 326,
+          "site_file_offset": 6868565,
+          "site_mask": 2,
+          "old_byte_hex": "8d",
+          "new_byte_hex": "8f",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "9538eb38f87ab742473618e91c093fe9d537c5222e0e1b7c64f6fda42fbd958c",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 168.477
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "cover": "outputs/g2_v2/streams/cctv_residential_720p.h264",
+      "stego": "outputs/g3/stego/cctv_residential_720p__p64-30b.h264",
+      "stego_sha256": "fb664eea619de5b8daeadccee86e574078767c97e5f49c8a7d40acdc76c5c58a",
+      "packet_bytes": 30,
+      "packet_sha256": "fbed47d206b4df1ed16f2e67f9d185f5fd2f63fcb9a812f60cdf069188c1c550",
+      "key_id": "db4c783505f8f4f9e5b5a69c4eb59779",
+      "reconstruction_matches_g3_stego_exactly": true,
+      "recovered_packet_bits_exact": true,
+      "positive_decrypt_exact": true,
+      "immediate_replay_rejected": true,
+      "immediate_replay_exception": "ReplayError",
+      "counter_after_replay": 0,
+      "mutations": [
+        {
+          "recovered_packet_bit_index": 0,
+          "meaning": "header",
+          "site_rbsp_bit": 180,
+          "site_file_offset": 226416,
+          "site_mask": 8,
+          "old_byte_hex": "53",
+          "new_byte_hex": "5b",
+          "recovered_changed_bit_indices": [
+            0
+          ],
+          "recovered_packet_sha256": "93402239c2b6c568f7af31221413897e6433819f2cfa2ad81c0c3e2176499009",
+          "exception": {
+            "class": "PacketFormatError",
+            "message": "unsupported packet version"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 120,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 1893,
+          "site_file_offset": 232240,
+          "site_mask": 4,
+          "old_byte_hex": "19",
+          "new_byte_hex": "1d",
+          "recovered_changed_bit_indices": [
+            120
+          ],
+          "recovered_packet_sha256": "12f9f67a1526716a6d101a0d3486cc7769960319e5f09129e6d87e04daa935a4",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        },
+        {
+          "recovered_packet_bit_index": 239,
+          "meaning": "ciphertext_or_tag",
+          "site_rbsp_bit": 2911,
+          "site_file_offset": 232848,
+          "site_mask": 1,
+          "old_byte_hex": "fb",
+          "new_byte_hex": "fa",
+          "recovered_changed_bit_indices": [
+            239
+          ],
+          "recovered_packet_sha256": "7c3031ed5da78a3c1c4136cf19cd8de57464e31e6957283a8adf55909fe9847c",
+          "exception": {
+            "class": "AuthenticationError",
+            "message": "Ascon-AEAD128 authentication failed"
+          },
+          "returned_plaintext": false,
+          "state_unchanged_after_rejection": true,
+          "original_valid_packet_accepted_after_rejection": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "elapsed_seconds": 130.304
+    }
+  ],
+  "summary": {
+    "clips": 6,
+    "clips_passed": 6,
+    "carrier_mutations": 18,
+    "carrier_mutations_passed": 18,
+    "returned_plaintext_for_mutants": 0,
+    "mutant_exceptions": {
+      "AuthenticationError": 12,
+      "PacketFormatError": 6
+    },
+    "status": "PASS"
+  }
+}

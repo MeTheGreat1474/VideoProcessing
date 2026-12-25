@@ -1,0 +1,3 @@
+command: C:\Users\ahmad\AppData\Local\dsh\bin\ffmpeg.EXE -hide_banner -nostdin -y -loglevel warning -xerror -err_detect explode -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\corpus\streams\smptebars_noise_crf26.h264 -map 0:v:0 -fps_mode passthrough -f rawvideo -pix_fmt yuv420p C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\validation\smptebars_noise_crf26\ffmpeg_cover.yuv
+exit_code: 0
+--- stderr ---

@@ -1,0 +1,5 @@
+$ C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g7\stego\g7_telemetry.h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g7\work\stego.yuv
+[stdout]
+{"decoder":"OpenH264","frames":1800,"bytes":2488320000,"input_nals":1806}
+
+[stderr]

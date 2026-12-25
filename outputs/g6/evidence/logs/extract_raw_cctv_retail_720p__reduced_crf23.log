@@ -1,0 +1,1 @@
+$ ffmpeg -hide_banner -y -loglevel warning -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\mp4\cctv_retail_720p__reduced_crf23.mp4 -map 0:v:0 -an -sn -dn -c:v copy -bsf:v h264_mp4toannexb -f h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\raw\cctv_retail_720p__reduced_crf23.h264

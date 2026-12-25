@@ -1,0 +1,111 @@
+{
+  "schema": "scss264.g5.sparse_dataset_manifest.v1",
+  "created_at_utc": "2026-12-24T15:46:29+00:00",
+  "protocol": "docs/g5_sparse_trial_protocol.md",
+  "protocol_sha256": "7d81bee6cd327f0eec3b24318abfc3d323b53dc821c7ff80324081904dd6b23e",
+  "g3_visual_evidence": "outputs/g3/evidence/g3_visual_quality.json",
+  "g3_visual_evidence_sha256": "653df794cbb9aa2ad00d5a0797ec5cb0f54736e096a95c20ff436ee6172645e8",
+  "n_sources": 6,
+  "n_rows": 12,
+  "files": [
+    {
+      "clip": "uvg_bosphorus_1080p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_bosphorus_1080p.h264",
+      "bytes": 4177570,
+      "sha256": "0c6291d37f9cf4e6afddfa68c5f6765040cb844f14578222a586aea28e11e455"
+    },
+    {
+      "clip": "uvg_bosphorus_1080p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/uvg_bosphorus_1080p__p64-30b-sparse.h264",
+      "bytes": 4177570,
+      "sha256": "2bb65872359dffc0aec7636cc99ce7c1232fded727d9206aa72541bd70c292f5"
+    },
+    {
+      "clip": "uvg_honeybee_1080p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_honeybee_1080p.h264",
+      "bytes": 961330,
+      "sha256": "1a44c12a9df05009d7942eca009e3f3bd75ba70f672f1c31bbc6aadeed2d82c9"
+    },
+    {
+      "clip": "uvg_honeybee_1080p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/uvg_honeybee_1080p__p64-30b-sparse.h264",
+      "bytes": 961330,
+      "sha256": "9f9d8e6ad5973b0160fb6df48c01ad409497e38a2a86242183a7895c9a5895d6"
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_jockey_720p.h264",
+      "bytes": 2507864,
+      "sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf"
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/uvg_jockey_720p__p64-30b-sparse.h264",
+      "bytes": 2507864,
+      "sha256": "d5145b53b1ae7b8804bd67ca883b4bd76a03d38d9221c21d721a24615a1d9de4"
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_yacht_ride_720p.h264",
+      "bytes": 5352864,
+      "sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e"
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/uvg_yacht_ride_720p__p64-30b-sparse.h264",
+      "bytes": 5352864,
+      "sha256": "e9c4ec86068a1ed2911aa2ba86e8fab48b097987c67297b0f941e9fbbffa2dd2"
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/cctv_retail_720p.h264",
+      "bytes": 6869081,
+      "sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d"
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/cctv_retail_720p__p64-30b-sparse.h264",
+      "bytes": 6869081,
+      "sha256": "19b0699f87be0e3afada14d57fb33348df8f229e19d6920c06e7c27330db8d29"
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/cctv_residential_720p.h264",
+      "bytes": 5180150,
+      "sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520"
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/g5_sparse/stego/cctv_residential_720p__p64-30b-sparse.h264",
+      "bytes": 5180150,
+      "sha256": "9e307183d197e41f0d0ed31fdebc5a22ff161684f90046ca3c6de1968f9a5c81"
+    }
+  ],
+  "embedding_evidence": "outputs/g5_sparse/evidence/g5_sparse_embedding_evidence.json",
+  "embedding_evidence_sha256": "ab1546bea089a3c5d48964c4dae6fb4e2b88fa406b0ef879c615842b5c91bcc9",
+  "hardlink_staging_note": "Temporary hard links satisfied the frozen runner's dense filename constructor during reading; links were removed and canonical sparse paths are recorded here. Input bytes and SHA-256 hashes are unchanged."
+}

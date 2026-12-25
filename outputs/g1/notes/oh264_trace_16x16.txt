@@ -1,0 +1,36 @@
+H264 source file name: C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\probe\diag\test_16x16.h264..
+Sequence output file name: C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\notes\oh264_trace_16x16.yuv..
+OHCAV start=74 used=66 prop=3 idx=0 max=16 nC=0 TC=8 T1=3 zeros=5
+OHCAV start=140 used=6 prop=3 idx=1 max=16 nC=8 TC=0 T1=0
+OHCAV start=146 used=6 prop=3 idx=2 max=16 nC=8 TC=0 T1=0
+OHCAV start=152 used=89 prop=3 idx=3 max=16 nC=0 TC=15 T1=0 zeros=1
+OHCAV start=241 used=27 prop=3 idx=4 max=16 nC=0 TC=3 T1=1 zeros=7
+OHCAV start=268 used=58 prop=3 idx=5 max=16 nC=3 TC=8 T1=2 zeros=5
+OHCAV start=326 used=61 prop=3 idx=6 max=16 nC=9 TC=16 T1=0 zeros=0
+OHCAV start=387 used=75 prop=3 idx=7 max=16 nC=12 TC=14 T1=0 zeros=2
+OHCAV start=462 used=8 prop=3 idx=8 max=16 nC=0 TC=2 T1=2 zeros=0
+OHCAV start=470 used=64 prop=3 idx=9 max=16 nC=9 TC=14 T1=2 zeros=1
+OHCAV start=534 used=2 prop=3 idx=10 max=16 nC=2 TC=0 T1=0
+OHCAV start=536 used=65 prop=3 idx=11 max=16 nC=7 TC=11 T1=0 zeros=4
+OHCAV start=601 used=71 prop=3 idx=12 max=16 nC=15 TC=12 T1=2 zeros=4
+OHCAV start=672 used=65 prop=3 idx=13 max=16 nC=13 TC=12 T1=2 zeros=4
+OHCAV start=737 used=77 prop=3 idx=14 max=16 nC=12 TC=11 T1=0 zeros=4
+OHCAV start=814 used=70 prop=3 idx=15 max=16 nC=12 TC=12 T1=0 zeros=3
+OHCAV start=884 used=37 prop=4 idx=16 max=4 nC=0 TC=3 T1=0 zeros=1
+OHCAV start=921 used=41 prop=4 idx=20 max=4 nC=0 TC=3 T1=0 zeros=0
+OHCAV start=962 used=74 prop=5 idx=16 max=15 nC=0 TC=13 T1=2 zeros=2
+OHCAV start=1036 used=62 prop=5 idx=17 max=15 nC=13 TC=11 T1=1 zeros=3
+OHCAV start=1098 used=57 prop=5 idx=18 max=15 nC=13 TC=13 T1=0 zeros=2
+OHCAV start=1155 used=63 prop=5 idx=19 max=15 nC=12 TC=8 T1=0 zeros=6
+OHCAV start=1218 used=44 prop=5 idx=20 max=15 nC=0 TC=10 T1=2 zeros=4
+OHCAV start=1262 used=75 prop=5 idx=21 max=15 nC=10 TC=14 T1=0 zeros=1
+OHCAV start=1337 used=69 prop=5 idx=22 max=15 nC=10 TC=13 T1=0 zeros=2
+OHCAV start=1406 used=68 prop=5 idx=23 max=15 nC=14 TC=11 T1=0 zeros=3
+-------------------------------------------------------
+iWidth:		16
+height:		16
+Frames:		1
+decode time:	0.000369 sec
+FPS:		2710.027100 fps
+-------------------------------------------------------
+------------------------------------------------------

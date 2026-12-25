@@ -1,0 +1,6 @@
+[metrics ssim] $ ffmpeg -hide_banner -nostats -v error -f rawvideo -pix_fmt yuv420p -video_size 1920x1080 -framerate 30 -i outputs/g3/work/uvg_bosphorus_1080p__p64-30b__cover.yuv -f rawvideo -pix_fmt yuv420p -video_size 1920x1080 -framerate 30 -i outputs/g3/work/uvg_bosphorus_1080p__p64-30b__stego.yuv -lavfi [0:v][1:v]ssim=stats_file=outputs/g3/evidence/logs/metrics_uvg_bosphorus_1080p_p64-30b_ssim.log:shortest=1 -f null -
+[exit code: 0]
+[elapsed seconds: 0.739]
+[stdout]
+
+[stderr]

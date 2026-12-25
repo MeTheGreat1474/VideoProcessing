@@ -1,0 +1,35 @@
+# Local agent skills and tooling
+.agents/
+.tools/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Compiled helpers, debug artifacts, and downloaded dependencies
+*.exe
+*.dll
+*.pyd
+*.obj
+tools/bin/
+tools/build/
+level_tab_dump.obj
+
+# Downloaded source archives and regenerated media. Keep text evidence in Git.
+outputs/**/*.7z
+outputs/**/*.webm
+outputs/**/*.h264
+outputs/**/*.mp4
+outputs/**/*.yuv
+outputs/**/*.tmp
+
+# I2 generated media and reconstruction will regenerate; keep small reports,
+# scripts, source, evidence JSON and audit logs reviewable in Git.
+outputs/i2_adaptive/stego/
+outputs/i2_adaptive/holdout/
+outputs/i2_adaptive/work/
+outputs/i2_adaptive/native/work/
+outputs/i2_adaptive/confirmation/stego/
+outputs/i2_adaptive/confirmation/work/
+outputs/i2_adaptive/confirmation/evidence/logs/
+outputs/i2_adaptive/confirmation/visual/evidence/logs/

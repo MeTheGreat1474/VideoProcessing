@@ -1,0 +1,14 @@
+I2 legacy manifest: 12 files mode=local-consistency; protocol acff2b8e0d79
+features 1/12 cover uvg_bosphorus_1080p: 210334 sites
+features 2/12 stego uvg_bosphorus_1080p: 210334 sites
+features 3/12 cover uvg_honeybee_1080p: 5222 sites
+features 4/12 stego uvg_honeybee_1080p: 5222 sites
+features 5/12 cover uvg_jockey_720p: 73199 sites
+features 6/12 stego uvg_jockey_720p: 73199 sites
+features 7/12 cover uvg_yacht_ride_720p: 650215 sites
+features 8/12 stego uvg_yacht_ride_720p: 650215 sites
+features 9/12 cover cctv_retail_720p: 298 sites
+features 10/12 stego cctv_retail_720p: 298 sites
+features 11/12 cover cctv_residential_720p: 29230 sites
+features 12/12 stego cctv_residential_720p: 29230 sites
+I2 legacy suite (local-consistency) complete: 57 configs; best signal detector=single_threshold::prefix_class_sign[luma_ac] AUC=0.6111 CI95=[0.5000,0.8056]; verdict=PASS; aim_met=False; evidence=outputs/i2_adaptive/detector_legacy/local-consistency/evidence/i2_legacy_detector_results.json

@@ -1,0 +1,76 @@
+{
+  "schema": "scss264.g6.auth_integrity.v1",
+  "gate": "G6",
+  "protocol": "docs/g6_auth_integrity_protocol.md",
+  "protocol_sha256": "2217f7c6ad598e83371052cca70d94da01ede1bd84d6b7ff66c9bf7be27aee6c",
+  "started_at_utc": "2026-12-24T16:22:44.054641+00:00",
+  "completed_at_utc": "2026-12-24T16:45:53.994143+00:00",
+  "status": "PASS",
+  "summary": {
+    "packet_stage": {
+      "vectors": 4,
+      "profiles": [
+        "BITS_64",
+        "BITS_128"
+      ],
+      "plaintext_lengths": [
+        16,
+        64
+      ],
+      "adversarial_mutations": 3007,
+      "mutations_passed": 3007,
+      "mutations_returned_plaintext": 0,
+      "mutations_by_category": {
+        "bit_flip": 1856,
+        "byte_substitution": 447,
+        "insertion": 472,
+        "truncation": 232
+      },
+      "mutations_by_exception": {
+        "AuthenticationError": 2223,
+        "PacketFormatError": 780,
+        "TagProfileMismatchError": 4
+      },
+      "all_vectors_passed": true,
+      "status": "PASS"
+    },
+    "carrier_stage": {
+      "clips": 6,
+      "clips_passed": 6,
+      "carrier_mutations": 18,
+      "carrier_mutations_passed": 18,
+      "returned_plaintext_for_mutants": 0,
+      "mutant_exceptions": {
+        "AuthenticationError": 12,
+        "PacketFormatError": 6
+      },
+      "status": "PASS"
+    },
+    "reencoding_stage": {
+      "encode_conditions": 20,
+      "artifacts": 40,
+      "valid_decoded_and_parsed_artifacts": 40,
+      "artifacts_with_240_bit_extraction_attempted": 30,
+      "artifacts_rejected_by_framing_policy": 30,
+      "artifacts_rejected_by_authentication": 0,
+      "artifacts_capacity_limited": 10,
+      "artifacts_returning_plaintext": 0,
+      "outcomes": {
+        "capacity_limited": 10,
+        "rejected_framing_or_policy": 30
+      },
+      "receiver_exception_classes": {
+        "PacketFormatError": 30
+      },
+      "status": "PASS"
+    },
+    "overall_integrity_status": "PASS",
+    "scope": "software authentication and tested robustness only; does not override G4 performance FAIL or G5 detectability FAIL"
+  },
+  "evidence_sha256": {
+    "docs/g6_auth_integrity_protocol.md": "2217f7c6ad598e83371052cca70d94da01ede1bd84d6b7ff66c9bf7be27aee6c",
+    "outputs/g6/evidence/g6_packet_integrity.json": "e13d1795ad25ad0d74298f589d163fcf13df72e71f16dc624b88d211cd391533",
+    "outputs/g6/evidence/g6_carrier_tampering.json": "aa07c959a128ebb60929cb02704461a72161d7a3ddbed222bc07888633044b86",
+    "outputs/g6/evidence/g6_reencoding.json": "9d9ce56db4b107c4e53812d2351d7df79c5192c0f30c77b5c62e9b4a742ff27e"
+  }
+}

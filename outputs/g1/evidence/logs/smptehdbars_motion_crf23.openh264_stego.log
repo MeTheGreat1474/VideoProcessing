@@ -1,0 +1,5 @@
+command: C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\stego\smptehdbars_motion_crf23.h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\validation\smptehdbars_motion_crf23\openh264_stego.yuv
+exit_code: 0
+--- stdout ---
+{"decoder":"OpenH264","frames":24,"bytes":608256,"input_nals":31}
+--- stderr ---

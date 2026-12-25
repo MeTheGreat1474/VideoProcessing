@@ -1,0 +1,4 @@
+$ ffmpeg -hide_banner -y -loglevel warning -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\raw\uvg_bosphorus_1080p__native_crf18.h264 -map 0:v:0 -an -sn -dn -c:v copy -movflags +faststart C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\mp4\uvg_bosphorus_1080p__native_crf18.mp4
+[mp4 @ 000002323ebb9680] Timestamps are unset in a packet for stream 0. This is deprecated and will stop working in the future. Fix your code to set the timestamps properly
+[mp4 @ 000002323ebb9680] pts has no value
+    Last message repeated 149 times

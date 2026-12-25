@@ -1,0 +1,135 @@
+The Meson build system
+Version: 1.13.1
+Source dir: C:\Users\ahmad\AppData\Local\Temp\scss264_tools\openh264-2.5.0
+Build dir: C:\Users\ahmad\AppData\Local\Temp\scss264_tools\openh264-2.5.0\buildtrace
+Build type: native build
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update gtest`
+Project name: openh264
+Project version: 2.5.0
+C compiler for the host machine: cl (msvc 19.51.36243 "Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36243 for x64")
+C linker for the host machine: link link 14.51.36243.0
+C++ compiler for the host machine: cl (msvc 19.51.36243 "Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36243 for x64")
+C++ linker for the host machine: link link 14.51.36243.0
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C++ supports arguments -Wno-non-virtual-dtor: NO 
+Compiler for C++ supports arguments -Wno-class-memaccess: NO 
+Compiler for C++ supports arguments -Werror: NO 
+Compiler for C++ supports arguments -Wunused-but-set-variable: NO 
+Compiler for C++ supports arguments -Wno-strict-aliasing: NO 
+Run-time dependency threads found: YES
+Library m found: NO
+Did not find pkg-config by name 'pkg-config'
+Found pkg-config: NO
+Build targets in project: 8
+
+openh264 2.5.0
+
+  User defined options
+    backend        : ninja
+    default_library: shared
+    tests          : disabled
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at C:\Users\ahmad\AppData\Roaming\Python\Python314\Scripts\ninja.exe
+Generating targets:   0%|          | 0/8 eta ?                                              Writing build.ninja:   0%|          | 0/125 eta ?                                                 ninja: Entering directory `C:/Users/ahmad/AppData/Local/Temp/scss264_tools/openh264-2.5.0/buildtrace'
+[1/98] Compiling C++ object codec/common/libcommon.a.p/src_common_tables.cpp.obj
+[2/98] Compiling C++ object codec/common/libcommon.a.p/src_intra_pred_common.cpp.obj
+[3/98] Compiling C++ object codec/common/libcommon.a.p/src_copy_mb.cpp.obj
+[4/98] Compiling C++ object codec/common/libcommon.a.p/src_cpu.cpp.obj
+[5/98] Compiling C++ object codec/common/libcommon.a.p/src_mc.cpp.obj
+[6/98] Compiling C++ object codec/common/libcommon.a.p/src_sad_common.cpp.obj
+[7/98] Compiling C++ object codec/common/libcommon.a.p/src_memory_align.cpp.obj
+[8/98] Compiling C++ object codec/common/libcommon.a.p/src_deblocking_common.cpp.obj
+[9/98] Compiling C++ object codec/common/libcommon.a.p/src_expand_pic.cpp.obj
+[10/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_decode_mb_aux.cpp.obj
+[11/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_bit_stream.cpp.obj
+[12/98] Compiling C++ object codec/common/libcommon.a.p/src_WelsTaskThread.cpp.obj
+[13/98] Compiling C++ object codec/common/libcommon.a.p/src_utils.cpp.obj
+[14/98] Compiling C++ object codec/common/libcommon.a.p/src_WelsThread.cpp.obj
+[15/98] Compiling C++ object codec/common/libcommon.a.p/src_crt_util_safe_x.cpp.obj
+[16/98] Compiling C++ object codec/common/libcommon.a.p/src_welsCodecTrace.cpp.obj
+[17/98] Compiling C++ object codec/common/libcommon.a.p/src_WelsThreadLib.cpp.obj
+[18/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_decoder_data_tables.cpp.obj
+[19/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_fmo.cpp.obj
+[20/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_cabac_decoder.cpp.obj
+[21/98] Compiling C++ object codec/common/libcommon.a.p/src_WelsThreadPool.cpp.obj
+[22/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_get_intra_predictor.cpp.obj
+[23/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_decode_slice.cpp.obj
+[24/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_au_parser.cpp.obj
+[25/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_memmgr_nal_unit.cpp.obj
+[26/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_error_concealment.cpp.obj
+[27/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_decoder.cpp.obj
+[28/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_manage_dec_ref.cpp.obj
+[29/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_decoder_core.cpp.obj
+[30/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_encode_mb_aux.cpp.obj
+[31/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_au_set.cpp.obj
+[32/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_parse_mb_syn_cabac.cpp.obj
+[33/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_mv_pred.cpp.obj
+[34/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_decode_mb_aux.cpp.obj
+[35/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_pic_queue.cpp.obj
+[36/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_get_intra_predictor.cpp.obj
+[37/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_wels_decoder_thread.cpp.obj
+[38/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_mv_pred.cpp.obj
+[39/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_nal_encap.cpp.obj
+[40/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_parse_mb_syn_cavlc.cpp.obj
+[41/98] Compiling C++ object codec/decoder/libdecoder.a.p/plus_src_welsDecoderExt.cpp.obj
+[42/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_encoder_data_tables.cpp.obj
+[43/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_encoder.cpp.obj
+[44/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_sample.cpp.obj
+[45/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_deblocking.cpp.obj
+[46/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_md.cpp.obj
+[47/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_enc_slice_segment.cpp.obj
+[48/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_paraset_strategy.cpp.obj
+[49/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_encoder_ext.cpp.obj
+[50/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_ratectl.cpp.obj
+[51/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_set_mb_syn_cabac.cpp.obj
+[52/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_ref_list_mgr_svc.cpp.obj
+[53/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_set_mb_syn_cavlc.cpp.obj
+[54/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_picture_handle.cpp.obj
+[55/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_wels_task_base.cpp.obj
+[56/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_base_layer_md.cpp.obj
+[57/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_slice_multi_threading.cpp.obj
+[58/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_encode_mb.cpp.obj
+[59/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_set_mb_syn_cavlc.cpp.obj
+[60/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_encode_slice.cpp.obj
+[61/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_motion_estimate.cpp.obj
+[62/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_set_mb_syn_cabac.cpp.obj
+[63/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_wels_preprocess.cpp.obj
+[64/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_wels_task_encoder.cpp.obj
+[65/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_svc_mode_decision.cpp.obj
+[66/98] Compiling C++ object codec/processing/libprocessing.a.p/src_common_memory.cpp.obj
+[67/98] Compiling C++ object codec/processing/libprocessing.a.p/src_adaptivequantization_AdaptiveQuantization.cpp.obj
+[68/98] Compiling C++ object codec/encoder/libencoder.a.p/core_src_wels_task_management.cpp.obj
+[69/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_rec_mb.cpp.obj
+[70/98] Compiling C++ object codec/encoder/libencoder.a.p/plus_src_welsEncoderExt.cpp.obj
+[71/98] Compiling C++ object codec/processing/libprocessing.a.p/src_backgrounddetection_BackgroundDetection.cpp.obj
+[72/98] Compiling C++ object codec/processing/libprocessing.a.p/src_denoise_denoise.cpp.obj
+[73/98] Compiling C++ object codec/processing/libprocessing.a.p/src_common_WelsFrameWorkEx.cpp.obj
+[74/98] Compiling C++ object codec/processing/libprocessing.a.p/src_common_WelsFrameWork.cpp.obj
+[75/98] Compiling C++ object codec/processing/libprocessing.a.p/src_denoise_denoise_filter.cpp.obj
+[76/98] Compiling C++ object codec/processing/libprocessing.a.p/src_complexityanalysis_ComplexityAnalysis.cpp.obj
+[77/98] Compiling C++ object codec/processing/libprocessing.a.p/src_downsample_downsample.cpp.obj
+[78/98] Compiling C++ object codec/processing/libprocessing.a.p/src_imagerotate_imagerotatefuncs.cpp.obj
+[79/98] Compiling C++ object codec/processing/libprocessing.a.p/src_scenechangedetection_SceneChangeDetection.cpp.obj
+[80/98] Linking static target codec/common/libcommon.a
+[81/98] Compiling C++ object codec/processing/libprocessing.a.p/src_downsample_downsamplefuncs.cpp.obj
+[82/98] Compiling C++ object codec/processing/libprocessing.a.p/src_imagerotate_imagerotate.cpp.obj
+[83/98] Linking static target codec/encoder/libencoder.a
+[84/98] Compiling C++ object codec/processing/libprocessing.a.p/src_scrolldetection_ScrollDetection.cpp.obj
+[85/98] Compiling C++ object codec/processing/libprocessing.a.p/src_vaacalc_vaacalcfuncs.cpp.obj
+[86/98] Compiling C++ object codec/console/common/libconsole_common.a.p/src_read_config.cpp.obj
+[87/98] Linking static target codec/console/common/libconsole_common.a
+[88/98] Compiling C++ object codec/processing/libprocessing.a.p/src_scrolldetection_ScrollDetectionFuncs.cpp.obj
+[89/98] Compiling C++ object codec/processing/libprocessing.a.p/src_vaacalc_vaacalculation.cpp.obj
+[90/98] Linking static target codec/processing/libprocessing.a
+[91/98] Compiling C++ object codec/console/dec/h264dec.exe.p/src_d3d9_utils.cpp.obj
+[92/98] Compiling C++ object codec/decoder/libdecoder.a.p/core_src_deblocking.cpp.obj
+[93/98] Linking static target codec/decoder/libdecoder.a
+[94/98] Linking target openh264-7.dll
+   Creating library openh264.lib and object openh264.exp
+[95/98] Compiling C++ object codec/console/dec/h264dec.exe.p/src_h264dec.cpp.obj
+[96/98] Linking target codec/console/dec/h264dec.exe
+[97/98] Compiling C++ object codec/console/enc/h264enc.exe.p/src_welsenc.cpp.obj
+[98/98] Linking target codec/console/enc/h264enc.exe
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: C:\Users\ahmad\AppData\Roaming\Python\Python314\Scripts\ninja.exe -C C:/Users/ahmad/AppData/Local/Temp/scss264_tools/openh264-2.5.0/buildtrace

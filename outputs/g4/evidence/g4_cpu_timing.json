@@ -1,0 +1,1101 @@
+{
+  "schema": "scss264.g4.cpu_timing.v1",
+  "gate": {
+    "gate_deciding_metrics": "per-clip median fps of sender and receiver",
+    "threshold_fps": 30.0,
+    "required_values_fps": [
+      6.669843765,
+      13.583826336,
+      2.821883668,
+      5.763621436,
+      14.352413963,
+      28.838316387,
+      18.131034217,
+      36.405018352
+    ],
+    "slowest_required_median_fps": 2.821883668,
+    "all_clips_sender_and_receiver_at_least_30fps": false,
+    "verdict": "FAIL",
+    "classification": "BELOW_10_FPS_REJECTS_LIGHTWEIGHT_CLAIM"
+  },
+  "protocol": "docs/g4_cpu_protocol.md",
+  "protocol_sha256": "3b969ac35a6f647ea1b8883e890ea3c45428e4e903717fcb783d11bef086a40c",
+  "script": "scripts/benchmark_g4.py",
+  "script_sha256": "55831638c0695c41a4473b2c3b21fcc3b317560468353b371087f7a1e5519398",
+  "started_at_utc": "2026-12-24T15:03:48+00:00",
+  "rounds_per_clip": 3,
+  "warmup_policy": "one untimed baseline parse per clip before any timed round",
+  "threshold_fps": 30.0,
+  "payload": {
+    "plaintext_ascii": "SCSS-264 G4 P64!",
+    "plaintext_bytes": 16,
+    "packet_bytes": 30,
+    "packet_bits": 240,
+    "tag_bits": 64
+  },
+  "environment": {
+    "os_platform": "Windows-11-10.0.26300-SP0",
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "python_implementation": "CPython",
+    "logical_cpus": 12,
+    "cpu_model_recorded_from_windows": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "cpu_cores_recorded_from_windows": 6,
+    "logical_cpus_recorded_from_windows": 12,
+    "psutil_version": "7.2.2",
+    "psutil_cpu_freq_mhz": 2688.0,
+    "process_pid": 3620,
+    "process_peak_working_set_bytes_start": 31379456,
+    "process_peak_working_set_bytes_end": 1123282944,
+    "process_rss_bytes_end": 186105856
+  },
+  "clips": [
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "cover_path": "outputs/g2_v2/streams/uvg_jockey_720p.h264",
+      "cover_bytes": 2507864,
+      "cover_sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf",
+      "key": {
+        "domain": "SCSS-264/G4/v1/uvg_jockey_720p/p64-30b",
+        "master_key_sha256": "db8c0d7e8c1394d2490e432b8465234baa1e5490cde019dd99749c6bf9011995",
+        "master_key_bytes": 16,
+        "epoch": 12356920137242620934,
+        "key_id": "b73032ea170d7b091270777ab6ed4e22",
+        "tag_profile_name": "BITS_64",
+        "tag_bits": 64
+      },
+      "untimed_warmup_parse_seconds": 11.469891,
+      "warmup_parsed_slices": 150
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "cover_path": "outputs/g2_v2/streams/uvg_yacht_ride_720p.h264",
+      "cover_bytes": 5352864,
+      "cover_sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e",
+      "key": {
+        "domain": "SCSS-264/G4/v1/uvg_yacht_ride_720p/p64-30b",
+        "master_key_sha256": "a6a209708ee02494ad8f0087b99e9da037869cf59ae2b72ad0573e4b7c784360",
+        "master_key_bytes": 16,
+        "epoch": 14409532403874107359,
+        "key_id": "d6c8efc150e4ec828360245a2923141b",
+        "tag_profile_name": "BITS_64",
+        "tag_bits": 64
+      },
+      "untimed_warmup_parse_seconds": 25.9702382,
+      "warmup_parsed_slices": 150
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "cover_path": "outputs/g2_v2/streams/cctv_retail_720p.h264",
+      "cover_bytes": 6869081,
+      "cover_sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d",
+      "key": {
+        "domain": "SCSS-264/G4/v1/cctv_retail_720p/p64-30b",
+        "master_key_sha256": "8b831f1a664ffde9c788d8d1984f711d1de7fdb92f3afc3ee5fe4e73dee908cd",
+        "master_key_bytes": 16,
+        "epoch": 17506456093235643053,
+        "key_id": "09d432c0a2ad7c54fd0d4af413927e5f",
+        "tag_profile_name": "BITS_64",
+        "tag_bits": 64
+      },
+      "untimed_warmup_parse_seconds": 31.5062247,
+      "warmup_parsed_slices": 900
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "cover_path": "outputs/g2_v2/streams/cctv_residential_720p.h264",
+      "cover_bytes": 5180150,
+      "cover_sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520",
+      "key": {
+        "domain": "SCSS-264/G4/v1/cctv_residential_720p/p64-30b",
+        "master_key_sha256": "e5fcdb9d0679532a76df24e561593216b035bf5806b769602ef97425448f6712",
+        "master_key_bytes": 16,
+        "epoch": 13526879325519129338,
+        "key_id": "5e492f78b5f29af1bd69f441823e3e7c",
+        "tag_profile_name": "BITS_64",
+        "tag_bits": 64
+      },
+      "untimed_warmup_parse_seconds": 24.8020958,
+      "warmup_parsed_slices": 900
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 10.7219284,
+      "sender_seconds": 22.0303082,
+      "receiver_seconds": 10.8309793,
+      "combined_seconds": 32.8612875,
+      "baseline_parse_fps": 13.990020676,
+      "sender_fps": 6.808801703,
+      "receiver_fps": 13.849163205,
+      "combined_fps": 4.564641601,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 49078272,
+          "rss_after_bytes": 55664640,
+          "peak_rss_sampled_bytes": 177496064,
+          "peak_rss_increase_bytes": 128417792,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 54616064,
+          "rss_after_bytes": 61640704,
+          "peak_rss_sampled_bytes": 322895872,
+          "peak_rss_increase_bytes": 268279808,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 60592128,
+          "rss_after_bytes": 64139264,
+          "peak_rss_sampled_bytes": 179720192,
+          "peak_rss_increase_bytes": 119128064,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 322895872,
+          "peak_rss_increase_bytes": 268279808,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 73199,
+        "flipped_sites": 122,
+        "cover_bytes": 2507864,
+        "stego_bytes": 2507864,
+        "stego_sha256": "e19116812d665ef77f97fa6c77f67288f8dec648ce97248923890b3bad251058",
+        "packet_sha256": "d73cc2ceab5a1945e3b9144bdf2fec2b332563e374de368321fa3943724b7644"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 1,
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 24.7267085,
+      "sender_seconds": 52.0447595,
+      "receiver_seconds": 25.6276806,
+      "combined_seconds": 77.6724401,
+      "baseline_parse_fps": 6.066314892,
+      "sender_fps": 2.88213456,
+      "receiver_fps": 5.853046257,
+      "combined_fps": 1.931186915,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 64163840,
+          "rss_after_bytes": 72482816,
+          "peak_rss_sampled_bytes": 569987072,
+          "peak_rss_increase_bytes": 505823232,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 72482816,
+          "rss_after_bytes": 84533248,
+          "peak_rss_sampled_bytes": 1112092672,
+          "peak_rss_increase_bytes": 1039609856,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 84533248,
+          "rss_after_bytes": 88383488,
+          "peak_rss_sampled_bytes": 576524288,
+          "peak_rss_increase_bytes": 491991040,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 1112092672,
+          "peak_rss_increase_bytes": 1039609856,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 650215,
+        "flipped_sites": 108,
+        "cover_bytes": 5352864,
+        "stego_bytes": 5352864,
+        "stego_sha256": "2134737f4784408e586d98c5fc0375834e3fffcb2d85319e95896c5273063a18",
+        "packet_sha256": "b444764d8ead946a1f650c261c2623f9e46f73fafcca92826528ae63e65186f0"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 1,
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 31.4418853,
+      "sender_seconds": 61.5300531,
+      "receiver_seconds": 30.9549808,
+      "combined_seconds": 92.4850339,
+      "baseline_parse_fps": 28.624237746,
+      "sender_fps": 14.626998591,
+      "receiver_fps": 29.074480964,
+      "combined_fps": 9.731304213,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 87355392,
+          "rss_after_bytes": 76730368,
+          "peak_rss_sampled_bytes": 330067968,
+          "peak_rss_increase_bytes": 242712576,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 76730368,
+          "rss_after_bytes": 80908288,
+          "peak_rss_sampled_bytes": 620290048,
+          "peak_rss_increase_bytes": 543559680,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 78811136,
+          "rss_after_bytes": 79384576,
+          "peak_rss_sampled_bytes": 330215424,
+          "peak_rss_increase_bytes": 251404288,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 620290048,
+          "peak_rss_increase_bytes": 543559680,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 298,
+        "flipped_sites": 120,
+        "cover_bytes": 6869081,
+        "stego_bytes": 6869081,
+        "stego_sha256": "c046620aaa612e91efeb7b16ae350124886317a8bcbbc395e9dfead28dab3980",
+        "packet_sha256": "4b9f244da5ee82873540008ee4f5343a2520dddb8c93831ad67bd15ff98a8217"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 1,
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 25.3485734,
+      "sender_seconds": 49.0859438,
+      "receiver_seconds": 25.0606945,
+      "combined_seconds": 74.1466383,
+      "baseline_parse_fps": 35.504956662,
+      "sender_fps": 18.335187843,
+      "receiver_fps": 35.912811594,
+      "combined_fps": 12.138109301,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 78352384,
+          "rss_after_bytes": 83988480,
+          "peak_rss_sampled_bytes": 271958016,
+          "peak_rss_increase_bytes": 193605632,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 83988480,
+          "rss_after_bytes": 96260096,
+          "peak_rss_sampled_bytes": 504471552,
+          "peak_rss_increase_bytes": 420483072,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 96260096,
+          "rss_after_bytes": 93155328,
+          "peak_rss_sampled_bytes": 271020032,
+          "peak_rss_increase_bytes": 174759936,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 504471552,
+          "peak_rss_increase_bytes": 420483072,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 29230,
+        "flipped_sites": 127,
+        "cover_bytes": 5180150,
+        "stego_bytes": 5180150,
+        "stego_sha256": "7452d3fcb6a0dbaecce3a8057acb4c3b6f70c4300dbdc0384584cdbef3891b55",
+        "packet_sha256": "a1af9a94215fabef0f437f5188908378ba31361ee8d66d987dfcc0ce891e628e"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 2,
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 11.0876674,
+      "sender_seconds": 22.4892824,
+      "receiver_seconds": 11.042544,
+      "combined_seconds": 33.5318264,
+      "baseline_parse_fps": 13.528544336,
+      "sender_fps": 6.669843765,
+      "receiver_fps": 13.583826336,
+      "combined_fps": 4.473362059,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 93192192,
+          "rss_after_bytes": 98865152,
+          "peak_rss_sampled_bytes": 181788672,
+          "peak_rss_increase_bytes": 88596480,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 97816576,
+          "rss_after_bytes": 106106880,
+          "peak_rss_sampled_bytes": 322899968,
+          "peak_rss_increase_bytes": 225083392,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 104009728,
+          "rss_after_bytes": 104525824,
+          "peak_rss_sampled_bytes": 179290112,
+          "peak_rss_increase_bytes": 75280384,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 322899968,
+          "peak_rss_increase_bytes": 225083392,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 73199,
+        "flipped_sites": 122,
+        "cover_bytes": 2507864,
+        "stego_bytes": 2507864,
+        "stego_sha256": "e19116812d665ef77f97fa6c77f67288f8dec648ce97248923890b3bad251058",
+        "packet_sha256": "d73cc2ceab5a1945e3b9144bdf2fec2b332563e374de368321fa3943724b7644"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 2,
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 25.2068601,
+      "sender_seconds": 53.1559829,
+      "receiver_seconds": 26.025304,
+      "combined_seconds": 79.1812869,
+      "baseline_parse_fps": 5.950760999,
+      "sender_fps": 2.821883668,
+      "receiver_fps": 5.763621436,
+      "combined_fps": 1.894386993,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 103514112,
+          "rss_after_bytes": 110301184,
+          "peak_rss_sampled_bytes": 569810944,
+          "peak_rss_increase_bytes": 466296832,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 110301184,
+          "rss_after_bytes": 120156160,
+          "peak_rss_sampled_bytes": 1112068096,
+          "peak_rss_increase_bytes": 1001766912,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 120156160,
+          "rss_after_bytes": 125063168,
+          "peak_rss_sampled_bytes": 575766528,
+          "peak_rss_increase_bytes": 455610368,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 1112068096,
+          "peak_rss_increase_bytes": 1001766912,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 650215,
+        "flipped_sites": 108,
+        "cover_bytes": 5352864,
+        "stego_bytes": 5352864,
+        "stego_sha256": "2134737f4784408e586d98c5fc0375834e3fffcb2d85319e95896c5273063a18",
+        "packet_sha256": "b444764d8ead946a1f650c261c2623f9e46f73fafcca92826528ae63e65186f0"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 2,
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 30.9040646,
+      "sender_seconds": 62.7072214,
+      "receiver_seconds": 31.2084793,
+      "combined_seconds": 93.9157007,
+      "baseline_parse_fps": 29.122382821,
+      "sender_fps": 14.352413963,
+      "receiver_fps": 28.838316387,
+      "combined_fps": 9.583062185,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 123035648,
+          "rss_after_bytes": 115179520,
+          "peak_rss_sampled_bytes": 330600448,
+          "peak_rss_increase_bytes": 207564800,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 115179520,
+          "rss_after_bytes": 118833152,
+          "peak_rss_sampled_bytes": 620896256,
+          "peak_rss_increase_bytes": 505716736,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 118833152,
+          "rss_after_bytes": 119537664,
+          "peak_rss_sampled_bytes": 330399744,
+          "peak_rss_increase_bytes": 211566592,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 620896256,
+          "peak_rss_increase_bytes": 505716736,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 298,
+        "flipped_sites": 120,
+        "cover_bytes": 6869081,
+        "stego_bytes": 6869081,
+        "stego_sha256": "c046620aaa612e91efeb7b16ae350124886317a8bcbbc395e9dfead28dab3980",
+        "packet_sha256": "4b9f244da5ee82873540008ee4f5343a2520dddb8c93831ad67bd15ff98a8217"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 2,
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 24.8577232,
+      "sender_seconds": 49.6386466,
+      "receiver_seconds": 24.7218664,
+      "combined_seconds": 74.360513,
+      "baseline_parse_fps": 36.206051244,
+      "sender_fps": 18.131034217,
+      "receiver_fps": 36.405018352,
+      "combined_fps": 12.103197836,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 117510144,
+          "rss_after_bytes": 121794560,
+          "peak_rss_sampled_bytes": 271822848,
+          "peak_rss_increase_bytes": 154312704,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 121794560,
+          "rss_after_bytes": 132251648,
+          "peak_rss_sampled_bytes": 504492032,
+          "peak_rss_increase_bytes": 382697472,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 132251648,
+          "rss_after_bytes": 131989504,
+          "peak_rss_sampled_bytes": 271728640,
+          "peak_rss_increase_bytes": 139476992,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 504492032,
+          "peak_rss_increase_bytes": 382697472,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 29230,
+        "flipped_sites": 127,
+        "cover_bytes": 5180150,
+        "stego_bytes": 5180150,
+        "stego_sha256": "7452d3fcb6a0dbaecce3a8057acb4c3b6f70c4300dbdc0384584cdbef3891b55",
+        "packet_sha256": "a1af9a94215fabef0f437f5188908378ba31361ee8d66d987dfcc0ce891e628e"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 3,
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 11.4358053,
+      "sender_seconds": 22.8463324,
+      "receiver_seconds": 11.0852466,
+      "combined_seconds": 33.931579,
+      "baseline_parse_fps": 13.116697606,
+      "sender_fps": 6.565605252,
+      "receiver_fps": 13.531498704,
+      "combined_fps": 4.420660766,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 131051520,
+          "rss_after_bytes": 156704768,
+          "peak_rss_sampled_bytes": 179048448,
+          "peak_rss_increase_bytes": 47996928,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 155656192,
+          "rss_after_bytes": 166608896,
+          "peak_rss_sampled_bytes": 323047424,
+          "peak_rss_increase_bytes": 167391232,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 164511744,
+          "rss_after_bytes": 131518464,
+          "peak_rss_sampled_bytes": 182607872,
+          "peak_rss_increase_bytes": 18096128,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 323047424,
+          "peak_rss_increase_bytes": 167391232,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 73199,
+        "flipped_sites": 122,
+        "cover_bytes": 2507864,
+        "stego_bytes": 2507864,
+        "stego_sha256": "e19116812d665ef77f97fa6c77f67288f8dec648ce97248923890b3bad251058",
+        "packet_sha256": "d73cc2ceab5a1945e3b9144bdf2fec2b332563e374de368321fa3943724b7644"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 3,
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "baseline_parse_seconds": 25.3105422,
+      "sender_seconds": 53.7181529,
+      "receiver_seconds": 26.5440453,
+      "combined_seconds": 80.2621982,
+      "baseline_parse_fps": 5.926384303,
+      "sender_fps": 2.792352155,
+      "receiver_fps": 5.650984931,
+      "combined_fps": 1.868874805,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 130555904,
+          "rss_after_bytes": 174374912,
+          "peak_rss_sampled_bytes": 571555840,
+          "peak_rss_increase_bytes": 440999936,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 174374912,
+          "rss_after_bytes": 148353024,
+          "peak_rss_sampled_bytes": 1112576000,
+          "peak_rss_increase_bytes": 938201088,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 147304448,
+          "rss_after_bytes": 182353920,
+          "peak_rss_sampled_bytes": 575733760,
+          "peak_rss_increase_bytes": 428429312,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 1112576000,
+          "peak_rss_increase_bytes": 938201088,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 650215,
+        "flipped_sites": 108,
+        "cover_bytes": 5352864,
+        "stego_bytes": 5352864,
+        "stego_sha256": "2134737f4784408e586d98c5fc0375834e3fffcb2d85319e95896c5273063a18",
+        "packet_sha256": "b444764d8ead946a1f650c261c2623f9e46f73fafcca92826528ae63e65186f0"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 3,
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 31.0889733,
+      "sender_seconds": 63.216203,
+      "receiver_seconds": 31.5903239,
+      "combined_seconds": 94.8065269,
+      "baseline_parse_fps": 28.949170862,
+      "sender_fps": 14.236856333,
+      "receiver_fps": 28.489736378,
+      "combined_fps": 9.4930173,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 181313536,
+          "rss_after_bytes": 139120640,
+          "peak_rss_sampled_bytes": 330256384,
+          "peak_rss_increase_bytes": 148942848,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 139120640,
+          "rss_after_bytes": 143831040,
+          "peak_rss_sampled_bytes": 624603136,
+          "peak_rss_increase_bytes": 485482496,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 143831040,
+          "rss_after_bytes": 177328128,
+          "peak_rss_sampled_bytes": 330612736,
+          "peak_rss_increase_bytes": 186781696,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 624603136,
+          "peak_rss_increase_bytes": 485482496,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 298,
+        "flipped_sites": 120,
+        "cover_bytes": 6869081,
+        "stego_bytes": 6869081,
+        "stego_sha256": "c046620aaa612e91efeb7b16ae350124886317a8bcbbc395e9dfead28dab3980",
+        "packet_sha256": "4b9f244da5ee82873540008ee4f5343a2520dddb8c93831ad67bd15ff98a8217"
+      },
+      "receiver_verified_exact_plaintext": true
+    },
+    {
+      "round": 3,
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "baseline_parse_seconds": 24.6360434,
+      "sender_seconds": 50.0212469,
+      "receiver_seconds": 24.6687945,
+      "combined_seconds": 74.6900414,
+      "baseline_parse_fps": 36.531840174,
+      "sender_fps": 17.992354365,
+      "receiver_fps": 36.483339305,
+      "combined_fps": 12.049799185,
+      "memory": {
+        "baseline_parse": {
+          "rss_before_bytes": 175230976,
+          "rss_after_bytes": 145752064,
+          "peak_rss_sampled_bytes": 271077376,
+          "peak_rss_increase_bytes": 95846400,
+          "sample_interval_ms": 20.0
+        },
+        "sender": {
+          "rss_before_bytes": 145752064,
+          "rss_after_bytes": 156127232,
+          "peak_rss_sampled_bytes": 516599808,
+          "peak_rss_increase_bytes": 370847744,
+          "sample_interval_ms": 20.0
+        },
+        "receiver": {
+          "rss_before_bytes": 156127232,
+          "rss_after_bytes": 186101760,
+          "peak_rss_sampled_bytes": 272519168,
+          "peak_rss_increase_bytes": 116391936,
+          "sample_interval_ms": 20.0
+        },
+        "combined": {
+          "derived_from_adjacent_stages": true,
+          "peak_rss_sampled_bytes": 516599808,
+          "peak_rss_increase_bytes": 370847744,
+          "note": "Combined is not a third execution; its peak is the larger of the immediately adjacent sender and receiver samples."
+        }
+      },
+      "sender_evidence": {
+        "eligible_sites": 29230,
+        "flipped_sites": 127,
+        "cover_bytes": 5180150,
+        "stego_bytes": 5180150,
+        "stego_sha256": "7452d3fcb6a0dbaecce3a8057acb4c3b6f70c4300dbdc0384584cdbef3891b55",
+        "packet_sha256": "a1af9a94215fabef0f437f5188908378ba31361ee8d66d987dfcc0ce891e628e"
+      },
+      "receiver_verified_exact_plaintext": true
+    }
+  ],
+  "status": "complete",
+  "partial": false,
+  "summary": [
+    {
+      "clip": "uvg_jockey_720p",
+      "frames": 150,
+      "cases": {
+        "baseline_parse": {
+          "seconds": {
+            "n": 3,
+            "min": 10.7219284,
+            "median": 11.0876674,
+            "max": 11.4358053,
+            "mean": 11.081800367,
+            "stdev": 0.29146855
+          },
+          "fps": {
+            "n": 3,
+            "min": 13.116697606,
+            "median": 13.528544336,
+            "max": 13.990020676,
+            "mean": 13.545087539,
+            "stdev": 0.356724501
+          },
+          "sampled_peak_rss_bytes_max": 181788672,
+          "sampled_rss_increase_bytes_max": 128417792
+        },
+        "sender": {
+          "seconds": {
+            "n": 3,
+            "min": 22.0303082,
+            "median": 22.4892824,
+            "max": 22.8463324,
+            "mean": 22.455307667,
+            "stdev": 0.334005574
+          },
+          "fps": {
+            "n": 3,
+            "min": 6.565605252,
+            "median": 6.669843765,
+            "max": 6.808801703,
+            "mean": 6.681416907,
+            "stdev": 0.099621222
+          },
+          "sampled_peak_rss_bytes_max": 323047424,
+          "sampled_rss_increase_bytes_max": 268279808
+        },
+        "receiver": {
+          "seconds": {
+            "n": 3,
+            "min": 10.8309793,
+            "median": 11.042544,
+            "max": 11.0852466,
+            "mean": 10.986256633,
+            "stdev": 0.111173035
+          },
+          "fps": {
+            "n": 3,
+            "min": 13.531498704,
+            "median": 13.583826336,
+            "max": 13.849163205,
+            "mean": 13.654829415,
+            "stdev": 0.139065361
+          },
+          "sampled_peak_rss_bytes_max": 182607872,
+          "sampled_rss_increase_bytes_max": 119128064
+        },
+        "combined": {
+          "seconds": {
+            "n": 3,
+            "min": 32.8612875,
+            "median": 33.5318264,
+            "max": 33.931579,
+            "mean": 33.4415643,
+            "stdev": 0.441581558
+          },
+          "fps": {
+            "n": 3,
+            "min": 4.420660766,
+            "median": 4.473362059,
+            "max": 4.564641601,
+            "mean": 4.486221475,
+            "stdev": 0.059479093
+          },
+          "sampled_peak_rss_bytes_max": 323047424,
+          "sampled_rss_increase_bytes_max": 268279808
+        }
+      },
+      "meets_30fps_sender": false,
+      "meets_30fps_receiver": false
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "frames": 150,
+      "cases": {
+        "baseline_parse": {
+          "seconds": {
+            "n": 3,
+            "min": 24.7267085,
+            "median": 25.2068601,
+            "max": 25.3105422,
+            "mean": 25.081370267,
+            "stdev": 0.254330783
+          },
+          "fps": {
+            "n": 3,
+            "min": 5.926384303,
+            "median": 5.950760999,
+            "max": 6.066314892,
+            "mean": 5.981153398,
+            "stdev": 0.061035049
+          },
+          "sampled_peak_rss_bytes_max": 571555840,
+          "sampled_rss_increase_bytes_max": 505823232
+        },
+        "sender": {
+          "seconds": {
+            "n": 3,
+            "min": 52.0447595,
+            "median": 53.1559829,
+            "max": 53.7181529,
+            "mean": 52.9729651,
+            "stdev": 0.695309525
+          },
+          "fps": {
+            "n": 3,
+            "min": 2.792352155,
+            "median": 2.821883668,
+            "max": 2.88213456,
+            "mean": 2.832123461,
+            "stdev": 0.037361835
+          },
+          "sampled_peak_rss_bytes_max": 1112576000,
+          "sampled_rss_increase_bytes_max": 1039609856
+        },
+        "receiver": {
+          "seconds": {
+            "n": 3,
+            "min": 25.6276806,
+            "median": 26.025304,
+            "max": 26.5440453,
+            "mean": 26.065676633,
+            "stdev": 0.375191976
+          },
+          "fps": {
+            "n": 3,
+            "min": 5.650984931,
+            "median": 5.763621436,
+            "max": 5.853046257,
+            "mean": 5.755884208,
+            "stdev": 0.082672419
+          },
+          "sampled_peak_rss_bytes_max": 576524288,
+          "sampled_rss_increase_bytes_max": 491991040
+        },
+        "combined": {
+          "seconds": {
+            "n": 3,
+            "min": 77.6724401,
+            "median": 79.1812869,
+            "max": 80.2621982,
+            "mean": 79.038641733,
+            "stdev": 1.062064809
+          },
+          "fps": {
+            "n": 3,
+            "min": 1.868874805,
+            "median": 1.894386993,
+            "max": 1.931186915,
+            "mean": 1.898149571,
+            "stdev": 0.025577562
+          },
+          "sampled_peak_rss_bytes_max": 1112576000,
+          "sampled_rss_increase_bytes_max": 1039609856
+        }
+      },
+      "meets_30fps_sender": false,
+      "meets_30fps_receiver": false
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "frames": 900,
+      "cases": {
+        "baseline_parse": {
+          "seconds": {
+            "n": 3,
+            "min": 30.9040646,
+            "median": 31.0889733,
+            "max": 31.4418853,
+            "mean": 31.1449744,
+            "stdev": 0.223106654
+          },
+          "fps": {
+            "n": 3,
+            "min": 28.624237746,
+            "median": 28.949170862,
+            "max": 29.122382821,
+            "mean": 28.898597143,
+            "stdev": 0.206487134
+          },
+          "sampled_peak_rss_bytes_max": 330600448,
+          "sampled_rss_increase_bytes_max": 242712576
+        },
+        "sender": {
+          "seconds": {
+            "n": 3,
+            "min": 61.5300531,
+            "median": 62.7072214,
+            "max": 63.216203,
+            "mean": 62.4844925,
+            "stdev": 0.706154607
+          },
+          "fps": {
+            "n": 3,
+            "min": 14.236856333,
+            "median": 14.352413963,
+            "max": 14.626998591,
+            "mean": 14.405422962,
+            "stdev": 0.163626019
+          },
+          "sampled_peak_rss_bytes_max": 624603136,
+          "sampled_rss_increase_bytes_max": 543559680
+        },
+        "receiver": {
+          "seconds": {
+            "n": 3,
+            "min": 30.9549808,
+            "median": 31.2084793,
+            "max": 31.5903239,
+            "mean": 31.251261333,
+            "stdev": 0.261135904
+          },
+          "fps": {
+            "n": 3,
+            "min": 28.489736378,
+            "median": 28.838316387,
+            "max": 29.074480964,
+            "mean": 28.800844576,
+            "stdev": 0.240186955
+          },
+          "sampled_peak_rss_bytes_max": 330612736,
+          "sampled_rss_increase_bytes_max": 251404288
+        },
+        "combined": {
+          "seconds": {
+            "n": 3,
+            "min": 92.4850339,
+            "median": 93.9157007,
+            "max": 94.8065269,
+            "mean": 93.735753833,
+            "stdev": 0.956248954
+          },
+          "fps": {
+            "n": 3,
+            "min": 9.4930173,
+            "median": 9.583062185,
+            "max": 9.731304213,
+            "mean": 9.602461233,
+            "stdev": 0.098242576
+          },
+          "sampled_peak_rss_bytes_max": 624603136,
+          "sampled_rss_increase_bytes_max": 543559680
+        }
+      },
+      "meets_30fps_sender": false,
+      "meets_30fps_receiver": false
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "frames": 900,
+      "cases": {
+        "baseline_parse": {
+          "seconds": {
+            "n": 3,
+            "min": 24.6360434,
+            "median": 24.8577232,
+            "max": 25.3485734,
+            "mean": 24.947446667,
+            "stdev": 0.297727477
+          },
+          "fps": {
+            "n": 3,
+            "min": 35.504956662,
+            "median": 36.206051244,
+            "max": 36.531840174,
+            "mean": 36.08094936,
+            "stdev": 0.428454819
+          },
+          "sampled_peak_rss_bytes_max": 271958016,
+          "sampled_rss_increase_bytes_max": 193605632
+        },
+        "sender": {
+          "seconds": {
+            "n": 3,
+            "min": 49.0859438,
+            "median": 49.6386466,
+            "max": 50.0212469,
+            "mean": 49.581945767,
+            "stdev": 0.383935073
+          },
+          "fps": {
+            "n": 3,
+            "min": 17.992354365,
+            "median": 18.131034217,
+            "max": 18.335187843,
+            "mean": 18.152858808,
+            "stdev": 0.140809405
+          },
+          "sampled_peak_rss_bytes_max": 516599808,
+          "sampled_rss_increase_bytes_max": 420483072
+        },
+        "receiver": {
+          "seconds": {
+            "n": 3,
+            "min": 24.6687945,
+            "median": 24.7218664,
+            "max": 25.0606945,
+            "mean": 24.817118467,
+            "stdev": 0.173591704
+          },
+          "fps": {
+            "n": 3,
+            "min": 35.912811594,
+            "median": 36.405018352,
+            "max": 36.483339305,
+            "mean": 36.267056417,
+            "stdev": 0.252521404
+          },
+          "sampled_peak_rss_bytes_max": 272519168,
+          "sampled_rss_increase_bytes_max": 174759936
+        },
+        "combined": {
+          "seconds": {
+            "n": 3,
+            "min": 74.1466383,
+            "median": 74.360513,
+            "max": 74.6900414,
+            "mean": 74.399064233,
+            "stdev": 0.223511939
+          },
+          "fps": {
+            "n": 3,
+            "min": 12.049799185,
+            "median": 12.103197836,
+            "max": 12.138109301,
+            "mean": 12.097035441,
+            "stdev": 0.036314832
+          },
+          "sampled_peak_rss_bytes_max": 516599808,
+          "sampled_rss_increase_bytes_max": 420483072
+        }
+      },
+      "meets_30fps_sender": false,
+      "meets_30fps_receiver": true
+    }
+  ],
+  "completed_at_utc": "2026-12-24T15:24:01+00:00",
+  "attempt_note": "An earlier execution of this frozen protocol completed all 12 timed rows but the reporting step raised KeyError('combined') because derived combined memory had not been recorded. No JSON was persisted from that attempt. The reporting-only bug was fixed from the formula already in the protocol (combined = sender + receiver) and all rounds were rerun from scratch; this file contains only the rerun's rows."
+}

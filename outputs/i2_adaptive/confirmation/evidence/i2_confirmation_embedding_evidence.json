@@ -1,0 +1,1935 @@
+{
+  "schema": "scss264.i2.adaptive_embedding_evidence.v1",
+  "status": "partial",
+  "started_at_utc": "2026-12-25T05:45:04+00:00",
+  "updated_at_utc": "2026-12-25T05:57:07+00:00",
+  "protocol": "docs/i2_holdout_protocol.md",
+  "protocol_sha256": "597d4df708d7f1b73f43b394576819a5643c582c6149fdaa3ed2cfd8e5fa93da",
+  "method_freeze": "docs/i2_method_freeze.md",
+  "method_freeze_sha256": "426c67817cfc5f2f9a735a5f6ccf0ee52efd96b19601bd280310301dcb64e66c",
+  "holdout_manifest": "outputs/i2_adaptive/holdout/evidence/holdout_build_manifest.json",
+  "holdout_manifest_sha256": "aba34dd9654d42d0d286d5fdff7cf4f9df9017839e035b2d63905fb94e55ded9",
+  "design_b_protocol": "docs/i2_design_b_protocol.md",
+  "design_b_protocol_sha256": "079cc3e7e4d8925888514d4739906807c48a237f40006f3456e01492955595d2",
+  "generator": "scripts/generate_i2_confirmation.py",
+  "generator_sha256": "c9cac153a912b2d2bf089e8e269685b79d04b70563fd541e8344dfdafdaaa236",
+  "module_sha256": "9e5e66cd5cfdbb9ba56c3ccc17d4e1163d290074f0403058bc5faa68c2bad4af",
+  "development_only": false,
+  "confirmation_only": true,
+  "warning": "One-shot frozen design B confirmation; no method or threshold substitution.",
+  "records": [
+    {
+      "clip": "park_joy_420_720p50",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/park_joy_420_720p50.h264",
+        "bytes": 19394058,
+        "sha256": "4e154724da1839e58a15d936a88ae2669220ab0d7733b6de66a051b390627121"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/park_joy_420_720p50__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 19394058,
+        "sha256": "2e619166b7c559ffcf20a1659f78ee8a5aac27654e5f7848939045383d78bff6"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/park_joy_420_720p50/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "2ed0337dcb0206e5586a43727aabc07f",
+        "epoch": 15127788091260171376,
+        "key_id": "f582963278cf2a2afa6ee273828f23d2",
+        "scheduling_key_sha256": "80f710aac7edeab99d758fe968d2c2d008adf009185bac97992d794456aa6c74",
+        "encryption_key_sha256": "6c295b81e00b1e8bb3fb073eea82e59dfd443bb346d9a64d8ab4dcdc01bf979a"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000a1b000bf33da692b9a18153e4aae412e4b9976b6aa3ddd8c",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 794294,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "2ce43c0d268800b2a674f5bc9d7ef4e6cd05a39754c039b6d523fa677a6b3bd9",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 37,
+      "flipped_candidate_indices_sha256": "02ddb2413b4c2f6c2bda65a28b1feb1c45940d05fd1ddf1f635cd409cfdd4cd5",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 1865,
+          "delta_syndrome": 4033,
+          "chosen_positions": [
+            59,
+            67
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1224,
+          "delta_syndrome": 1224,
+          "chosen_positions": [
+            75,
+            126
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 614,
+          "delta_syndrome": 614,
+          "chosen_positions": [
+            108
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 4071,
+          "delta_syndrome": 4071,
+          "chosen_positions": [
+            4,
+            74
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 3461,
+          "cover_syndrome": 1576,
+          "delta_syndrome": 2989,
+          "chosen_positions": [
+            72,
+            122
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3461
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 0,
+          "cover_syndrome": 2360,
+          "delta_syndrome": 2360,
+          "chosen_positions": [
+            147
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 3325,
+          "cover_syndrome": 3790,
+          "delta_syndrome": 563,
+          "chosen_positions": [
+            194,
+            216
+          ],
+          "total_weight_quarters": 36,
+          "syndrome_recovered": 3325
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 1468,
+          "cover_syndrome": 3209,
+          "delta_syndrome": 2357,
+          "chosen_positions": [
+            28,
+            142
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1468
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 1174,
+          "cover_syndrome": 2233,
+          "delta_syndrome": 3119,
+          "chosen_positions": [
+            24,
+            83
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1174
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 1437,
+          "cover_syndrome": 1872,
+          "delta_syndrome": 717,
+          "chosen_positions": [
+            135,
+            154
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1437
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 2072,
+          "cover_syndrome": 3821,
+          "delta_syndrome": 1781,
+          "chosen_positions": [
+            78,
+            140
+          ],
+          "total_weight_quarters": 36,
+          "syndrome_recovered": 2072
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 1994,
+          "cover_syndrome": 319,
+          "delta_syndrome": 1781,
+          "chosen_positions": [
+            49,
+            82
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 1994
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 1362,
+          "cover_syndrome": 1319,
+          "delta_syndrome": 117,
+          "chosen_positions": [
+            140,
+            174
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1362
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 2087,
+          "cover_syndrome": 3434,
+          "delta_syndrome": 1357,
+          "chosen_positions": [
+            39,
+            244
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2087
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 628,
+          "cover_syndrome": 908,
+          "delta_syndrome": 504,
+          "chosen_positions": [
+            63,
+            132
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 628
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 2461,
+          "cover_syndrome": 1006,
+          "delta_syndrome": 2675,
+          "chosen_positions": [
+            144,
+            193
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2461
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3438,
+          "cover_syndrome": 1953,
+          "delta_syndrome": 2767,
+          "chosen_positions": [
+            64
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 3438
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 1366,
+          "cover_syndrome": 147,
+          "delta_syndrome": 1477,
+          "chosen_positions": [
+            109,
+            110
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1366
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 3004,
+          "cover_syndrome": 2488,
+          "delta_syndrome": 516,
+          "chosen_positions": [
+            120,
+            170
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3004
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 795,
+          "cover_syndrome": 384,
+          "delta_syndrome": 667,
+          "chosen_positions": [
+            149,
+            223
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 795
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 295188,
+        "21": 198,
+        "20": 197972,
+        "24": 198982,
+        "18": 50693,
+        "26": 50963,
+        "19": 60,
+        "23": 180,
+        "25": 58
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 37,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/park_joy_420_720p50__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 500,
+          "reported_bytes": 691200000,
+          "output_bytes": 691200000,
+          "expected_frames": 500,
+          "expected_bytes": 691200000,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/park_joy_420_720p50__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 191.062
+    },
+    {
+      "clip": "720p50_mobcal_ter",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/720p50_mobcal_ter.h264",
+        "bytes": 4072234,
+        "sha256": "55320bdb948f6cfce3ecf0d6fe3eb4eef24f4cc7018611ca6bff7520164652c5"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/720p50_mobcal_ter__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 4072234,
+        "sha256": "070a264d1455c5c4ea0c715a4e24fe623db8a2bb18f7c7f50e54949b737e1c7a"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/720p50_mobcal_ter/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "5d33c90ceaacef8d2d1d29fce68a33cc",
+        "epoch": 8256841629617437000,
+        "key_id": "c57c73a627a0542eb1fb68ec4eab9c2d",
+        "scheduling_key_sha256": "9033cef863481055883699354f627e0edc93f0de3364999ae29608dd78d0842d",
+        "encryption_key_sha256": "c03d20feb89aaf8ce96469525a8015c1a5a6b7e900412262524f1a6d0e0066f6"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000bbc2bda7d78eadfa91ebce2d7fa67ad9af0389ce9b8da2fd",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 19063,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "7f01adfb143f1c6ea88b6634cb06a8355f2b0bf6ec9fa9ae8e072c3f6539b558",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 39,
+      "flipped_candidate_indices_sha256": "c622646a21b3a9646c8f08f3cf6cf5136be2eab29f36981ddee03ce012d1ea8b",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 3043,
+          "delta_syndrome": 875,
+          "chosen_positions": [
+            185,
+            220
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 2467,
+          "delta_syndrome": 2467,
+          "chosen_positions": [
+            22
+          ],
+          "total_weight_quarters": 20,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 1326,
+          "delta_syndrome": 1326,
+          "chosen_positions": [
+            191,
+            229
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 2808,
+          "delta_syndrome": 2808,
+          "chosen_positions": [
+            46,
+            129
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 989,
+          "cover_syndrome": 346,
+          "delta_syndrome": 647,
+          "chosen_positions": [
+            39,
+            169
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 989
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 3028,
+          "cover_syndrome": 2431,
+          "delta_syndrome": 683,
+          "chosen_positions": [
+            237,
+            251
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3028
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 3045,
+          "cover_syndrome": 3132,
+          "delta_syndrome": 2009,
+          "chosen_positions": [
+            159,
+            193
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3045
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 1822,
+          "cover_syndrome": 2276,
+          "delta_syndrome": 4090,
+          "chosen_positions": [
+            38,
+            49
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 1822
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 4021,
+          "cover_syndrome": 838,
+          "delta_syndrome": 3315,
+          "chosen_positions": [
+            131,
+            219
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 4021
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2197,
+          "cover_syndrome": 1882,
+          "delta_syndrome": 4047,
+          "chosen_positions": [
+            70,
+            116
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2197
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 983,
+          "cover_syndrome": 1562,
+          "delta_syndrome": 1485,
+          "chosen_positions": [
+            53,
+            105
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 983
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 2887,
+          "cover_syndrome": 2717,
+          "delta_syndrome": 474,
+          "chosen_positions": [
+            105,
+            217
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2887
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 1534,
+          "cover_syndrome": 1682,
+          "delta_syndrome": 876,
+          "chosen_positions": [
+            158,
+            165
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1534
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 1510,
+          "cover_syndrome": 83,
+          "delta_syndrome": 1461,
+          "chosen_positions": [
+            18,
+            221
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 1510
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 1435,
+          "cover_syndrome": 3729,
+          "delta_syndrome": 2826,
+          "chosen_positions": [
+            128,
+            213
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1435
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 3087,
+          "cover_syndrome": 820,
+          "delta_syndrome": 3899,
+          "chosen_positions": [
+            154,
+            217
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3087
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 913,
+          "cover_syndrome": 1243,
+          "delta_syndrome": 1866,
+          "chosen_positions": [
+            53,
+            66
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 913
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 3479,
+          "cover_syndrome": 677,
+          "delta_syndrome": 3890,
+          "chosen_positions": [
+            9,
+            107
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3479
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 1457,
+          "cover_syndrome": 1635,
+          "delta_syndrome": 978,
+          "chosen_positions": [
+            10,
+            121
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1457
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 3060,
+          "cover_syndrome": 158,
+          "delta_syndrome": 2922,
+          "chosen_positions": [
+            74,
+            165
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3060
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 6355,
+        "20": 4167,
+        "21": 147,
+        "19": 49,
+        "23": 152,
+        "24": 4976,
+        "25": 108,
+        "18": 1123,
+        "26": 1986
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 39,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_mobcal_ter__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 504,
+          "reported_bytes": 696729600,
+          "output_bytes": 696729600,
+          "expected_frames": 504,
+          "expected_bytes": 696729600,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_mobcal_ter__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 37.225
+    },
+    {
+      "clip": "720p50_parkrun_ter",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/720p50_parkrun_ter.h264",
+        "bytes": 16039217,
+        "sha256": "e3a8cf171b5ff03bd4fa141dc97149ea9732c6dd41486204f4bf95e00cbfb719"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/720p50_parkrun_ter__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 16039217,
+        "sha256": "d1b4ec5ecc563a5f9122c82ca914b3d114d00c23a92e8000f6b3ddc4c00dad2a"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/720p50_parkrun_ter/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "17758e2f687b1cb610a9f12807f0e219",
+        "epoch": 15811296275899297611,
+        "key_id": "712c58bf9103f18ad68664b758484277",
+        "scheduling_key_sha256": "41986707fa8c7d68d4bc6af5da7b5414cad9ce3d337a533b9ed7c38b4fb04a28",
+        "encryption_key_sha256": "c1424ed77053825981e85452f1dd8e22e81063a7c77af304ee0b3e76f8e0a6f0"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000c47cabb0d619d720492903c7cd1b5ffe8e5ce5afe18b818d",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 610598,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "2b29c9b4b6b9ba092c70378602cfc43a4fc778d0eff7065d32d45ca81cd66242",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 37,
+      "flipped_candidate_indices_sha256": "399c5c867d1f6f730ff1dd8d06e6bc7f234df55189f9804499c4e66169c36c8a",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 3882,
+          "delta_syndrome": 1954,
+          "chosen_positions": [
+            34,
+            105
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 1091,
+          "delta_syndrome": 1091,
+          "chosen_positions": [
+            125
+          ],
+          "total_weight_quarters": 22,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 416,
+          "delta_syndrome": 416,
+          "chosen_positions": [
+            78,
+            204
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 1481,
+          "delta_syndrome": 1481,
+          "chosen_positions": [
+            48,
+            150
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 3619,
+          "cover_syndrome": 219,
+          "delta_syndrome": 3832,
+          "chosen_positions": [
+            0,
+            154
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 3619
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 3411,
+          "cover_syndrome": 1874,
+          "delta_syndrome": 2561,
+          "chosen_positions": [
+            88,
+            194
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3411
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 2829,
+          "cover_syndrome": 341,
+          "delta_syndrome": 2648,
+          "chosen_positions": [
+            27,
+            158
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2829
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 2438,
+          "cover_syndrome": 782,
+          "delta_syndrome": 2696,
+          "chosen_positions": [
+            11,
+            192
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2438
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 1259,
+          "cover_syndrome": 2172,
+          "delta_syndrome": 3223,
+          "chosen_positions": [
+            174
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 1259
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2336,
+          "cover_syndrome": 2929,
+          "delta_syndrome": 593,
+          "chosen_positions": [
+            77,
+            96
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2336
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 148,
+          "cover_syndrome": 1461,
+          "delta_syndrome": 1313,
+          "chosen_positions": [
+            74,
+            81
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 148
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 3644,
+          "cover_syndrome": 3524,
+          "delta_syndrome": 1016,
+          "chosen_positions": [
+            88,
+            204
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3644
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 2227,
+          "cover_syndrome": 3123,
+          "delta_syndrome": 1152,
+          "chosen_positions": [
+            141,
+            232
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2227
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 4013,
+          "cover_syndrome": 2154,
+          "delta_syndrome": 1991,
+          "chosen_positions": [
+            180,
+            254
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 4013
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 383,
+          "cover_syndrome": 2170,
+          "delta_syndrome": 2309,
+          "chosen_positions": [
+            169,
+            223
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 383
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 935,
+          "cover_syndrome": 2573,
+          "delta_syndrome": 2474,
+          "chosen_positions": [
+            212
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 935
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 1447,
+          "cover_syndrome": 88,
+          "delta_syndrome": 1535,
+          "chosen_positions": [
+            70,
+            114
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1447
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 2175,
+          "cover_syndrome": 1465,
+          "delta_syndrome": 3526,
+          "chosen_positions": [
+            226,
+            245
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2175
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 465,
+          "cover_syndrome": 1036,
+          "delta_syndrome": 1501,
+          "chosen_positions": [
+            8,
+            72
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 465
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 2840,
+          "cover_syndrome": 778,
+          "delta_syndrome": 2066,
+          "chosen_positions": [
+            121,
+            201
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2840
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 227265,
+        "21": 191,
+        "20": 152722,
+        "24": 152642,
+        "18": 38831,
+        "26": 38650,
+        "19": 68,
+        "23": 172,
+        "25": 57
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 37,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_parkrun_ter__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 504,
+          "reported_bytes": 696729600,
+          "output_bytes": 696729600,
+          "expected_frames": 504,
+          "expected_bytes": 696729600,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_parkrun_ter__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 139.444
+    },
+    {
+      "clip": "720p50_shields_ter",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/720p50_shields_ter.h264",
+        "bytes": 4654463,
+        "sha256": "d0848cca5131de69b7328caddf1be7b73bb3399a7bbfad5d39309a0527c107db"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/720p50_shields_ter__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 4654463,
+        "sha256": "15298a4228ff9829bcd3de29c03918402a6e018b1b5e8c7783229a5dedb51422"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/720p50_shields_ter/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "263ff37370d3ba08c9b8698f5ddbb0d9",
+        "epoch": 3332370762509934565,
+        "key_id": "163ffff5d893c807e612bd1c0a184284",
+        "scheduling_key_sha256": "e72f858e78f5524d87ba1f74c9520b9f556a11c22064c83ae5b0f6399201f132",
+        "encryption_key_sha256": "d6009a3352ef6d96f0d9bcf8ffea367d5aae19082f6c6e1599fa466d947d4be3"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "111000000000bc324bcd325b575cb5f028cbb44bfc368d355fbeb40ce638",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 24676,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "0158e3c9ec25c748f2d136578f9ed4af53b0665a98b31b67ec80e9e166f1f7d5",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 37,
+      "flipped_candidate_indices_sha256": "f265e97b1605d44efc86c5df23d6dfc54a41bbcd81056ce95bd5ecd6b8b162bd",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 4002,
+          "delta_syndrome": 1834,
+          "chosen_positions": [
+            49,
+            130
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 833,
+          "delta_syndrome": 833,
+          "chosen_positions": [
+            47,
+            52
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 578,
+          "delta_syndrome": 578,
+          "chosen_positions": [
+            52,
+            126
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 3026,
+          "delta_syndrome": 3026,
+          "chosen_positions": [
+            26,
+            181
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 3133,
+          "cover_syndrome": 1170,
+          "delta_syndrome": 2223,
+          "chosen_positions": [
+            159
+          ],
+          "total_weight_quarters": 20,
+          "syndrome_recovered": 3133
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 3364,
+          "cover_syndrome": 1158,
+          "delta_syndrome": 2466,
+          "chosen_positions": [
+            80,
+            119
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 3364
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 3251,
+          "cover_syndrome": 3500,
+          "delta_syndrome": 287,
+          "chosen_positions": [
+            62,
+            155
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3251
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 3492,
+          "cover_syndrome": 1528,
+          "delta_syndrome": 2140,
+          "chosen_positions": [
+            107,
+            120
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 3492
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 2794,
+          "cover_syndrome": 2293,
+          "delta_syndrome": 543,
+          "chosen_positions": [
+            206,
+            231
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2794
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2771,
+          "cover_syndrome": 3063,
+          "delta_syndrome": 292,
+          "chosen_positions": [
+            119,
+            174
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2771
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 1039,
+          "cover_syndrome": 2777,
+          "delta_syndrome": 3798,
+          "chosen_positions": [
+            92
+          ],
+          "total_weight_quarters": 24,
+          "syndrome_recovered": 1039
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 3377,
+          "cover_syndrome": 1466,
+          "delta_syndrome": 2187,
+          "chosen_positions": [
+            18,
+            203
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3377
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 557,
+          "cover_syndrome": 3414,
+          "delta_syndrome": 3963,
+          "chosen_positions": [
+            190,
+            222
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 557
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 1021,
+          "cover_syndrome": 19,
+          "delta_syndrome": 1006,
+          "chosen_positions": [
+            116,
+            189
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1021
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 364,
+          "cover_syndrome": 2095,
+          "delta_syndrome": 2371,
+          "chosen_positions": [
+            167,
+            207
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 364
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 2763,
+          "cover_syndrome": 1023,
+          "delta_syndrome": 2356,
+          "chosen_positions": [
+            64,
+            250
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2763
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3578,
+          "cover_syndrome": 4029,
+          "delta_syndrome": 583,
+          "chosen_positions": [
+            121,
+            137
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3578
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 727,
+          "cover_syndrome": 1705,
+          "delta_syndrome": 1150,
+          "chosen_positions": [
+            59,
+            205
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 727
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 1840,
+          "cover_syndrome": 1766,
+          "delta_syndrome": 470,
+          "chosen_positions": [
+            39
+          ],
+          "total_weight_quarters": 22,
+          "syndrome_recovered": 1840
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 454,
+          "cover_syndrome": 1408,
+          "delta_syndrome": 1094,
+          "chosen_positions": [
+            10,
+            98
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 454
+        }
+      ],
+      "weight_quarters_histogram": {
+        "24": 6656,
+        "23": 175,
+        "20": 5457,
+        "22": 8164,
+        "18": 1583,
+        "26": 2330,
+        "21": 142,
+        "25": 108,
+        "19": 61
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 37,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_shields_ter__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 504,
+          "reported_bytes": 696729600,
+          "output_bytes": 696729600,
+          "expected_frames": 504,
+          "expected_bytes": 696729600,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p50_shields_ter__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 42.209
+    },
+    {
+      "clip": "720p5994_stockholm_ter",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/720p5994_stockholm_ter.h264",
+        "bytes": 4010284,
+        "sha256": "b0894f9ee58071a975dca6db5b3efbc4ff867cb7e88bda5cb4913e353acaea55"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/720p5994_stockholm_ter__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 4010284,
+        "sha256": "1d71f96bcc2a3be19e7f7c764ab0b51187cbf0154f3eee4bb135ca925054053f"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/720p5994_stockholm_ter/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "2f3b5b1ca5d8d4e31acf9db2828feadb",
+        "epoch": 15965554287380270981,
+        "key_id": "7e614f805bb57ad046023ff22aaab96b",
+        "scheduling_key_sha256": "b993838720eb5d6acb5b29f948773afa3d176b288956debd2e92ca68456165a6",
+        "encryption_key_sha256": "8460988b98cabe076fa552610122003088408398565c426463d618997683d255"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "1110000000009b9cbff2c0a9e43a25b9ba6eb0d189e45b03167b4227e3c8",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 11596,
+      "sites_per_block": 256,
+      "selected_sites": 5120,
+      "selected_sha256": "12944be573e231096294ab6e8c081064343ef607a31539816693327d8f4c1bb0",
+      "parity_columns_sha256": "9b82bf0cc73c5ccdbbc3de48262d06e730ccd0603394b6a3326aa21e8048d129",
+      "flipped_sites": 40,
+      "flipped_candidate_indices_sha256": "e24a1655b3b6614b321d82ae6bb26c6de9ac9cdf31861b316606fa85b0adb622",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 3712,
+          "delta_syndrome": 1544,
+          "chosen_positions": [
+            130,
+            207
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 3640,
+          "delta_syndrome": 3640,
+          "chosen_positions": [
+            169,
+            219
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 1995,
+          "delta_syndrome": 1995,
+          "chosen_positions": [
+            8,
+            109
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 1129,
+          "delta_syndrome": 1129,
+          "chosen_positions": [
+            30,
+            84
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 2521,
+          "cover_syndrome": 240,
+          "delta_syndrome": 2345,
+          "chosen_positions": [
+            80,
+            158
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 2521
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 4051,
+          "cover_syndrome": 154,
+          "delta_syndrome": 3913,
+          "chosen_positions": [
+            54,
+            254
+          ],
+          "total_weight_quarters": 36,
+          "syndrome_recovered": 4051
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 847,
+          "cover_syndrome": 3874,
+          "delta_syndrome": 3181,
+          "chosen_positions": [
+            7,
+            39
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 847
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 2384,
+          "cover_syndrome": 4024,
+          "delta_syndrome": 1768,
+          "chosen_positions": [
+            129,
+            165
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2384
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 3111,
+          "cover_syndrome": 2872,
+          "delta_syndrome": 1823,
+          "chosen_positions": [
+            105,
+            122
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3111
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 2629,
+          "cover_syndrome": 571,
+          "delta_syndrome": 2174,
+          "chosen_positions": [
+            50,
+            227
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 2629
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 3485,
+          "cover_syndrome": 3657,
+          "delta_syndrome": 980,
+          "chosen_positions": [
+            24,
+            57
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 3485
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 1893,
+          "cover_syndrome": 920,
+          "delta_syndrome": 1277,
+          "chosen_positions": [
+            109,
+            146
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1893
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 2829,
+          "cover_syndrome": 2815,
+          "delta_syndrome": 498,
+          "chosen_positions": [
+            148,
+            167
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 2829
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 2328,
+          "cover_syndrome": 4076,
+          "delta_syndrome": 1780,
+          "chosen_positions": [
+            35,
+            154
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 2328
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 2599,
+          "cover_syndrome": 473,
+          "delta_syndrome": 3070,
+          "chosen_positions": [
+            27,
+            186
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2599
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 3085,
+          "cover_syndrome": 2005,
+          "delta_syndrome": 3032,
+          "chosen_positions": [
+            19,
+            218
+          ],
+          "total_weight_quarters": 43,
+          "syndrome_recovered": 3085
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3688,
+          "cover_syndrome": 903,
+          "delta_syndrome": 3567,
+          "chosen_positions": [
+            222,
+            226
+          ],
+          "total_weight_quarters": 41,
+          "syndrome_recovered": 3688
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 1069,
+          "cover_syndrome": 526,
+          "delta_syndrome": 1571,
+          "chosen_positions": [
+            63,
+            166
+          ],
+          "total_weight_quarters": 38,
+          "syndrome_recovered": 1069
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 2020,
+          "cover_syndrome": 576,
+          "delta_syndrome": 1444,
+          "chosen_positions": [
+            45,
+            139
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2020
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 316,
+          "cover_syndrome": 2018,
+          "delta_syndrome": 1758,
+          "chosen_positions": [
+            26,
+            68
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 316
+        }
+      ],
+      "weight_quarters_histogram": {
+        "20": 2482,
+        "23": 237,
+        "24": 3009,
+        "26": 1016,
+        "22": 3814,
+        "18": 679,
+        "25": 92,
+        "21": 210,
+        "19": 57
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 40,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p5994_stockholm_ter__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 604,
+          "reported_bytes": 834969600,
+          "output_bytes": 834969600,
+          "expected_frames": 604,
+          "expected_bytes": 834969600,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/720p5994_stockholm_ter__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 36.569
+    },
+    {
+      "clip": "old_town_cross_420_720p50",
+      "mode": "local-penalized",
+      "design": "B",
+      "profile": "p64-30b",
+      "cover": {
+        "path": "outputs/i2_adaptive/holdout/streams/old_town_cross_420_720p50.h264",
+        "bytes": 3166355,
+        "sha256": "9390ee559590cf6db1ca6f4b9c8a2c07ac38f3caa2dccbf514b6c5f7f58f23ad"
+      },
+      "stego": {
+        "path": "outputs/i2_adaptive/confirmation/stego/old_town_cross_420_720p50__p64-30b-adaptive-B-local-penalized.h264",
+        "bytes": 3166355,
+        "sha256": "b4222e02e860845ecef128732aed7de2e5747022168d4434596f321dfe43c625"
+      },
+      "key_material": {
+        "domain": "SCSS-264/I2-confirmation/v1/old_town_cross_420_720p50/p64-30b",
+        "fresh_random_key": true,
+        "random_source": "Python secrets.token_bytes (operating-system CSPRNG)",
+        "master_key_hex": "cee5532fcfc1809c156cc4d539d29a50",
+        "epoch": 15850738612040865442,
+        "key_id": "982abead39e1aac67959692bf9ad3b0a",
+        "scheduling_key_sha256": "5a01846013d91258e26e3d2472657bbd4eefd9274935c92eb195c792ed3a6f70",
+        "encryption_key_sha256": "9ff2f3e436420a732277ff14d6aa89d5d8b2bc897b8eb13cc0d1fd155474d4cd"
+      },
+      "plaintext_hex": "493220616461707469766520706b7421",
+      "packet_hex": "1110000000000db43a82a85eaab12386b88e341b3943e2657e7c9a7b55e7",
+      "packet_bytes": 30,
+      "packet_bits": 240,
+      "eligible_sites": 2259,
+      "sites_per_block": 112,
+      "selected_sites": 2240,
+      "selected_sha256": "950b8837aa6747ba73ce9600f288540c17b6b4f119a0f45b1a2add5a335a6716",
+      "parity_columns_sha256": "4e84ddd09075bf7fb14a63314f653b4956857ff114464c3f33bad88e8e978f0d",
+      "flipped_sites": 43,
+      "flipped_candidate_indices_sha256": "4476ef68b169a0acc7605debb69a3a2c24633ab04a6f25f30e2a7e22b106e979",
+      "block_trace": [
+        {
+          "block_index": 0,
+          "target_syndrome": 2184,
+          "cover_syndrome": 754,
+          "delta_syndrome": 2682,
+          "chosen_positions": [
+            39,
+            61
+          ],
+          "total_weight_quarters": 45,
+          "syndrome_recovered": 2184
+        },
+        {
+          "block_index": 1,
+          "target_syndrome": 0,
+          "cover_syndrome": 3794,
+          "delta_syndrome": 3794,
+          "chosen_positions": [
+            67,
+            83
+          ],
+          "total_weight_quarters": 46,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 2,
+          "target_syndrome": 0,
+          "cover_syndrome": 2426,
+          "delta_syndrome": 2426,
+          "chosen_positions": [
+            50,
+            96
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 3,
+          "target_syndrome": 0,
+          "cover_syndrome": 2372,
+          "delta_syndrome": 2372,
+          "chosen_positions": [
+            8,
+            45
+          ],
+          "total_weight_quarters": 39,
+          "syndrome_recovered": 0
+        },
+        {
+          "block_index": 4,
+          "target_syndrome": 3504,
+          "cover_syndrome": 2328,
+          "delta_syndrome": 1192,
+          "chosen_positions": [
+            2,
+            34
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3504
+        },
+        {
+          "block_index": 5,
+          "target_syndrome": 1474,
+          "cover_syndrome": 2365,
+          "delta_syndrome": 3327,
+          "chosen_positions": [
+            65,
+            67,
+            80
+          ],
+          "total_weight_quarters": 59,
+          "syndrome_recovered": 1474
+        },
+        {
+          "block_index": 6,
+          "target_syndrome": 1345,
+          "cover_syndrome": 558,
+          "delta_syndrome": 1903,
+          "chosen_positions": [
+            22,
+            74
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 1345
+        },
+        {
+          "block_index": 7,
+          "target_syndrome": 1953,
+          "cover_syndrome": 4086,
+          "delta_syndrome": 2135,
+          "chosen_positions": [
+            43,
+            57
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 1953
+        },
+        {
+          "block_index": 8,
+          "target_syndrome": 3413,
+          "cover_syndrome": 786,
+          "delta_syndrome": 3655,
+          "chosen_positions": [
+            15,
+            21
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 3413
+        },
+        {
+          "block_index": 9,
+          "target_syndrome": 3144,
+          "cover_syndrome": 2939,
+          "delta_syndrome": 1843,
+          "chosen_positions": [
+            59,
+            68
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3144
+        },
+        {
+          "block_index": 10,
+          "target_syndrome": 3425,
+          "cover_syndrome": 825,
+          "delta_syndrome": 3672,
+          "chosen_positions": [
+            40,
+            84
+          ],
+          "total_weight_quarters": 45,
+          "syndrome_recovered": 3425
+        },
+        {
+          "block_index": 11,
+          "target_syndrome": 1809,
+          "cover_syndrome": 2735,
+          "delta_syndrome": 3518,
+          "chosen_positions": [
+            18,
+            19
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 1809
+        },
+        {
+          "block_index": 12,
+          "target_syndrome": 2092,
+          "cover_syndrome": 3046,
+          "delta_syndrome": 970,
+          "chosen_positions": [
+            4,
+            85
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 2092
+        },
+        {
+          "block_index": 13,
+          "target_syndrome": 2509,
+          "cover_syndrome": 1579,
+          "delta_syndrome": 4070,
+          "chosen_positions": [
+            56,
+            61
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 2509
+        },
+        {
+          "block_index": 14,
+          "target_syndrome": 1986,
+          "cover_syndrome": 2708,
+          "delta_syndrome": 3414,
+          "chosen_positions": [
+            0,
+            54
+          ],
+          "total_weight_quarters": 42,
+          "syndrome_recovered": 1986
+        },
+        {
+          "block_index": 15,
+          "target_syndrome": 2660,
+          "cover_syndrome": 207,
+          "delta_syndrome": 2731,
+          "chosen_positions": [
+            48,
+            69
+          ],
+          "total_weight_quarters": 44,
+          "syndrome_recovered": 2660
+        },
+        {
+          "block_index": 16,
+          "target_syndrome": 3710,
+          "cover_syndrome": 3527,
+          "delta_syndrome": 953,
+          "chosen_positions": [
+            48,
+            58,
+            61
+          ],
+          "total_weight_quarters": 61,
+          "syndrome_recovered": 3710
+        },
+        {
+          "block_index": 17,
+          "target_syndrome": 1427,
+          "cover_syndrome": 2845,
+          "delta_syndrome": 3726,
+          "chosen_positions": [
+            13,
+            55
+          ],
+          "total_weight_quarters": 49,
+          "syndrome_recovered": 1427
+        },
+        {
+          "block_index": 18,
+          "target_syndrome": 2782,
+          "cover_syndrome": 939,
+          "delta_syndrome": 2421,
+          "chosen_positions": [
+            16,
+            17,
+            66
+          ],
+          "total_weight_quarters": 61,
+          "syndrome_recovered": 2782
+        },
+        {
+          "block_index": 19,
+          "target_syndrome": 3706,
+          "cover_syndrome": 2041,
+          "delta_syndrome": 2435,
+          "chosen_positions": [
+            68,
+            75
+          ],
+          "total_weight_quarters": 40,
+          "syndrome_recovered": 3706
+        }
+      ],
+      "weight_quarters_histogram": {
+        "22": 597,
+        "20": 369,
+        "24": 537,
+        "25": 94,
+        "26": 203,
+        "19": 32,
+        "21": 156,
+        "18": 95,
+        "23": 176
+      },
+      "cost_mode": "local-penalized",
+      "checks": {
+        "exact_packet_bits_recovered": true,
+        "exact_plaintext_authenticated": true,
+        "immediate_replay_rejected": true,
+        "file_byte_length_unchanged": true,
+        "changed_bytes": 43,
+        "changed_bytes_not_more_than_flips": true,
+        "eligible_sites_unchanged": true,
+        "ffmpeg_decode": {
+          "decoder": "ffmpeg",
+          "returncode": 0,
+          "stderr_empty": true,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/old_town_cross_420_720p50__local-penalized.ffmpeg.log"
+        },
+        "openh264_decode": {
+          "decoder": "openh264",
+          "returncode": 0,
+          "stderr_empty": true,
+          "decoded_frames": 500,
+          "reported_bytes": 691200000,
+          "output_bytes": 691200000,
+          "expected_frames": 500,
+          "expected_bytes": 691200000,
+          "clean": true,
+          "log": "outputs/i2_adaptive/confirmation/evidence/logs/old_town_cross_420_720p50__local-penalized.openh264.log"
+        }
+      },
+      "prototype_embed_and_check_seconds": 28.977
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+bbb_scene1_ref2_crf18          frames=13 eligible=  253 changed_frames= 4  PASS
+bbb_scene2_ref2_crf17          frames=17 eligible=  785 changed_frames= 7  PASS
+bbb_scene3_ref2_crf17          frames=20 eligible=  609 changed_frames= 7  PASS
+bbb_scene4_ref3_crf17          frames=17 eligible=  487 changed_frames= 5  PASS
+bbb_scene5_ref2_crf16          frames=17 eligible=  195 changed_frames= 7  PASS
+bbb_scene6_ref3_crf19          frames=11 eligible=  352 changed_frames= 3  PASS
+testsrc2_moving_crf22          frames=24 eligible=  298 changed_frames=10  PASS
+smptebars_noise_crf26          frames=20 eligible= 4289 changed_frames= 6  PASS
+testsrc_noise_crf20            frames=20 eligible=  833 changed_frames= 9  PASS
+mandelbrot_crf23               frames=18 eligible=  442 changed_frames= 7  PASS
+testsrc2_hue_blur_crf21        frames=18 eligible=  346 changed_frames= 7  PASS
+testsrc2_vignette_crf22        frames=24 eligible=  532 changed_frames= 6  PASS
+life_moving_crf22              frames=18 eligible=  286 changed_frames= 6  PASS
+rgbtestsrc_rotating_crf27      frames=20 eligible=  345 changed_frames= 6  PASS
+yuvtestsrc_noise_crf21         frames=20 eligible= 9426 changed_frames= 8  PASS
+geq_waves_crf14                frames=24 eligible=  297 changed_frames= 8  PASS
+testsrc2_blurred_crf21         frames=28 eligible=  358 changed_frames=10  PASS
+testsrc2_edges_crf17           frames=20 eligible=  214 changed_frames= 6  PASS
+smptehdbars_motion_crf23       frames=24 eligible=10815 changed_frames=11  PASS
+testsrc2_fast_crf19            frames=28 eligible=  240 changed_frames= 8  PASS
+
+{
+  "verdict": "PASS",
+  "aggregate": {
+    "streams_total": 20,
+    "streams_passed": 20,
+    "streams_failed": 0,
+    "cover_bytes_total": 1038469,
+    "stego_bytes_total": 1038469,
+    "decoded_frames_per_decoder": 401,
+    "nonref_b_frames_total": 142,
+    "raw_carrier_sites_total": 64539,
+    "eligible_sites_total": 31402,
+    "eligible_categories_total": {
+      "luma_ac": 30946,
+      "luma_dc": 456
+    },
+    "payload_bits_embedded_total": 31402,
+    "payload_bits_recovered_total": 31402,
+    "flipped_signs_total": 15809,
+    "changed_bytes_total": 12096,
+    "changed_display_frames_ffmpeg_total": 141,
+    "changed_display_frames_openh264_total": 141,
+    "min_eligible_sites_per_stream": 195,
+    "max_eligible_sites_per_stream": 10815,
+    "all_streams_have_20": true
+  },
+  "errors": []
+}
+wrote C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\evidence\g1_validation.json

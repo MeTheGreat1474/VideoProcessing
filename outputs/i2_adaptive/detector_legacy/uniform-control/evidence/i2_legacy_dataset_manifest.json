@@ -1,0 +1,110 @@
+{
+  "schema": "scss264.i2.legacy_dataset_manifest.v1",
+  "created_at_utc": "2026-12-25T05:19:43+00:00",
+  "protocol": "docs/i2_adaptive_detection_protocol.md",
+  "protocol_sha256": "acff2b8e0d797d90b73c9c5612d11db03655e8cc6aea4d64a3232ac137a98d37",
+  "mode": "uniform-control",
+  "development_only": true,
+  "embedding_evidence": "outputs/i2_adaptive/evidence/i2_adaptive_embedding_evidence.json",
+  "embedding_evidence_sha256": "4d8193934d478c189fe5e1d71c2e9663565ba94a679a57c7391bfec3963fe356",
+  "n_sources": 6,
+  "n_rows": 12,
+  "files": [
+    {
+      "clip": "uvg_bosphorus_1080p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_bosphorus_1080p.h264",
+      "bytes": 4177570,
+      "sha256": "0c6291d37f9cf4e6afddfa68c5f6765040cb844f14578222a586aea28e11e455"
+    },
+    {
+      "clip": "uvg_bosphorus_1080p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/uvg_bosphorus_1080p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 4177570,
+      "sha256": "685b14b0263c132bd054705697c58f68b12af69cd3a37b4c3346b54524ceb0bc"
+    },
+    {
+      "clip": "uvg_honeybee_1080p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_honeybee_1080p.h264",
+      "bytes": 961330,
+      "sha256": "1a44c12a9df05009d7942eca009e3f3bd75ba70f672f1c31bbc6aadeed2d82c9"
+    },
+    {
+      "clip": "uvg_honeybee_1080p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/uvg_honeybee_1080p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 961330,
+      "sha256": "fa82a9643d00e40b4617b7d702b79deb3610a0b40cdb8d84a1b7794e43cac10c"
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_jockey_720p.h264",
+      "bytes": 2507864,
+      "sha256": "3fa97580debc1e62d8f27ec2155804a29a66b7df3e772206328d08230f22a3cf"
+    },
+    {
+      "clip": "uvg_jockey_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/uvg_jockey_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 2507864,
+      "sha256": "a719a228cc060a606032d53dc36dcf37ecd0fefad953d95914df33edb53405b7"
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/uvg_yacht_ride_720p.h264",
+      "bytes": 5352864,
+      "sha256": "00387622139c1170b6ab900a72d0262f4fdadbcc56c1939bd976f78ac012536e"
+    },
+    {
+      "clip": "uvg_yacht_ride_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/uvg_yacht_ride_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 5352864,
+      "sha256": "3cebb72bf4eabaac0cff5544fa09a6ad26c4dd19cc1945e51aa21873f50cadaf"
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/cctv_retail_720p.h264",
+      "bytes": 6869081,
+      "sha256": "e5e5ff5ab16395c3045d4de11aee33ce23988bdea047ebc5bdb33f259941da4d"
+    },
+    {
+      "clip": "cctv_retail_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/cctv_retail_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 6869081,
+      "sha256": "263a11fe154d2be505a66faa1f44525d45ca2b0ecadd3dcabc60307467c6d366"
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "label": 0,
+      "kind": "cover",
+      "path": "outputs/g2_v2/streams/cctv_residential_720p.h264",
+      "bytes": 5180150,
+      "sha256": "aaf506b80eb264f32d7e016f4dcbd734987693b3e90929b2121f7c2c71c1e520"
+    },
+    {
+      "clip": "cctv_residential_720p",
+      "label": 1,
+      "kind": "stego",
+      "path": "outputs/i2_adaptive/stego/cctv_residential_720p__p64-30b-adaptive-A-uniform-control.h264",
+      "bytes": 5180150,
+      "sha256": "f91d8ec8101d2dc142e6fefbdcab461e96fad261abde0061ef7bafd82e71cf44"
+    }
+  ]
+}

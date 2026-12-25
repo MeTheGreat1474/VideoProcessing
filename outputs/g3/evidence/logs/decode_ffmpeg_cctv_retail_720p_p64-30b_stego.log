@@ -1,0 +1,6 @@
+[stego] $ ffmpeg -hide_banner -nostats -v error -xerror -err_detect explode -i outputs/g3/stego/cctv_retail_720p__p64-30b.h264 -map 0:v:0 -an -pix_fmt yuv420p -fps_mode passthrough -f rawvideo -y outputs/g3/work/cctv_retail_720p__p64-30b__stego.yuv
+[exit code: 0]
+[elapsed seconds: 2.097]
+[stdout]
+
+[stderr]

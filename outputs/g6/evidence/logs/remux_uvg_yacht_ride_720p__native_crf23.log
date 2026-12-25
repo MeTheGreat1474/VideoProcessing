@@ -1,0 +1,6 @@
+$ ffmpeg -hide_banner -y -loglevel warning -i C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\raw\uvg_yacht_ride_720p__native_crf23.h264 -map 0:v:0 -an -sn -dn -c:v copy -movflags +faststart C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g6\reencoded\mp4\uvg_yacht_ride_720p__native_crf23.mp4
+[mp4 @ 000002392b213040] Timestamps are unset in a packet for stream 0. This is deprecated and will stop working in the future. Fix your code to set the timestamps properly
+[mp4 @ 000002392b213040] pts has no value
+    Last message repeated 145 times
+[mp4 @ 000002392b213040] pts has no value
+    Last message repeated 3 times

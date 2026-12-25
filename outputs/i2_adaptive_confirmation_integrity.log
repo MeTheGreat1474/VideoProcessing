@@ -1,0 +1,26 @@
+park_joy_420_720p50: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 37/37
+720p50_mobcal_ter: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 39/39
+720p50_parkrun_ter: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 37/37
+720p50_shields_ter: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 37/37
+720p5994_stockholm_ter: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 40/40
+old_town_cross_420_720p50: chained/replay/forgery/tamper pass; packet bit mutations 240/240; carrier site mutations 43/43
+{
+  "clips": 6,
+  "chained_all_pass": true,
+  "single_bit_packet_mutations": 1440,
+  "single_bit_packet_rejected": 1440,
+  "single_bit_packet_returned_plaintext": 0,
+  "single_bit_packet_by_exception": {
+    "AuthenticationError": 1344,
+    "PacketFormatError": 90,
+    "TagProfileMismatchError": 6
+  },
+  "carrier_site_mutations": 233,
+  "carrier_site_rejected": 233,
+  "carrier_site_returned_plaintext": 0,
+  "carrier_site_by_exception": {
+    "AuthenticationError": 207,
+    "PacketFormatError": 26
+  },
+  "all_pass": true
+}

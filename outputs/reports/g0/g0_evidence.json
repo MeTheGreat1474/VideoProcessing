@@ -1,0 +1,78 @@
+{
+  "gate": "G0",
+  "verdict": "PASS",
+  "generated_at_utc": "2026-12-24T11:54:32Z",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.5",
+    "third_party_dependencies": []
+  },
+  "primitive": {
+    "specification": "NIST SP 800-232 (August 2025), Ascon-AEAD128",
+    "implementation": "pure Python, standard library only",
+    "key_bytes": 16,
+    "nonce_bytes": 16,
+    "full_tag_bytes": 16,
+    "kat_file": "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\tests\\data\\asconaead128\\LWC_AEAD_KAT_128_128.txt",
+    "kat_sha256": "bbbc34692fe05e5fda0a3b025585622ab3e3747495e5e3655b29aae8c2a4bd33",
+    "kat_vector_count": 1089,
+    "kat_passed_test_count": 4,
+    "kat_tests": [
+      "test_all_1089_official_vectors_accept_leftmost_64_bit_tag",
+      "test_all_1089_official_vectors_decrypt",
+      "test_all_1089_official_vectors_encrypt",
+      "test_official_kat_provenance_and_count"
+    ]
+  },
+  "unit_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -m unittest discover -s tests/unit -t . -v",
+    "tests_run": 52,
+    "passed_tests_observed": 52,
+    "failures_observed": 0,
+    "errors_observed": 0,
+    "result": "OK",
+    "duration_seconds": 0.468,
+    "log_file": "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\reports\\g0\\g0_unittest.log",
+    "log_sha256": "78e5c38d5260a50a049a22ffc653c0aff14392d57b239f081798ef34b656fe54"
+  },
+  "nonce_audit": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python scripts/g0_nonce_audit.py",
+    "file": "C:\\Users\\ahmad\\Documents\\Programming\\VideoProcessing\\outputs\\reports\\g0\\g0_nonce_uniqueness.json",
+    "file_sha256": "eecfd0d2e5da8143fac256c244c5a3e65197f2fcc8ba0d23a6c055ad1caec948",
+    "generated_at_utc": "2026-12-24T11:53:40Z",
+    "packets_per_profile": 100000,
+    "profiles_tested": 2,
+    "total_packets": 200000,
+    "total_unique_nonces": 200000,
+    "total_duplicates": 0,
+    "all_packets_round_trip_verified": true,
+    "every_nonce_recorded_in_source_json": true,
+    "profile_summaries": [
+      {
+        "profile": "BITS_128",
+        "tag_bits": 128,
+        "packets": 100000,
+        "unique_nonces": 100000,
+        "duplicate_nonces": 0,
+        "counter_first": 0,
+        "counter_last": 99999,
+        "round_trip_verified_packets": 100000,
+        "nonce_sha256_concat_hex": "cb7b72e5b589557a90aff52cb4eaf7fa59382bb7c15012faf8bde684db864db9",
+        "elapsed_seconds": 31.857
+      },
+      {
+        "profile": "BITS_64",
+        "tag_bits": 64,
+        "packets": 100000,
+        "unique_nonces": 100000,
+        "duplicate_nonces": 0,
+        "counter_first": 0,
+        "counter_last": 99999,
+        "round_trip_verified_packets": 100000,
+        "nonce_sha256_concat_hex": "76e27adedca55a152028de1ff0b342cc369a00e48f1c46b51fafcbf7c0302414",
+        "elapsed_seconds": 31.973
+      }
+    ]
+  },
+  "criteria_met": true
+}

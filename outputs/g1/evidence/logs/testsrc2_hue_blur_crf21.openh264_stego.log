@@ -1,0 +1,5 @@
+command: C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264_decode.exe C:\Users\ahmad\Documents\Programming\VideoProcessing\tools\bin\openh264-2.5.0-win64.dll C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\stego\testsrc2_hue_blur_crf21.h264 C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\validation\testsrc2_hue_blur_crf21\openh264_stego.yuv
+exit_code: 0
+--- stdout ---
+{"decoder":"OpenH264","frames":18,"bytes":559872,"input_nals":23}
+--- stderr ---

@@ -1,0 +1,21 @@
+bbb_scene1_ref2_crf18            77156 B  frames=13  {'B': 7, 'I': 2, 'P': 4}  nonrefB= 4  eligible= 253
+bbb_scene2_ref2_crf17            98957 B  frames=17  {'B': 10, 'I': 2, 'P': 5}  nonrefB= 7  eligible= 785
+bbb_scene3_ref2_crf17           115646 B  frames=20  {'B': 12, 'I': 3, 'P': 5}  nonrefB= 7  eligible= 609
+bbb_scene4_ref3_crf17           104242 B  frames=17  {'B': 9, 'I': 2, 'P': 6}  nonrefB= 5  eligible= 487
+bbb_scene5_ref2_crf16            66362 B  frames=17  {'B': 10, 'I': 2, 'P': 5}  nonrefB= 7  eligible= 195
+bbb_scene6_ref3_crf19            42662 B  frames=11  {'B': 6, 'I': 1, 'P': 4}  nonrefB= 3  eligible= 352
+testsrc2_moving_crf22            22597 B  frames=24  {'B': 16, 'I': 2, 'P': 6}  nonrefB=10  eligible= 298
+smptebars_noise_crf26            64653 B  frames=20  {'B': 12, 'I': 2, 'P': 6}  nonrefB= 6  eligible=4289
+testsrc_noise_crf20              13360 B  frames=20  {'B': 12, 'I': 3, 'P': 5}  nonrefB= 9  eligible= 833
+mandelbrot_crf23                 20144 B  frames=18  {'B': 12, 'I': 2, 'P': 4}  nonrefB= 8  eligible= 442
+testsrc2_hue_blur_crf21          21416 B  frames=18  {'B': 11, 'I': 2, 'P': 5}  nonrefB= 7  eligible= 346
+testsrc2_vignette_crf22          41596 B  frames=24  {'B': 12, 'I': 3, 'P': 9}  nonrefB= 6  eligible= 532
+life_moving_crf22                39483 B  frames=18  {'B': 10, 'I': 3, 'P': 5}  nonrefB= 6  eligible= 286
+rgbtestsrc_rotating_crf27        19283 B  frames=20  {'B': 12, 'I': 2, 'P': 6}  nonrefB= 6  eligible= 345
+yuvtestsrc_noise_crf21           73658 B  frames=20  {'B': 13, 'I': 2, 'P': 5}  nonrefB= 8  eligible=9426
+geq_waves_crf14                  23341 B  frames=24  {'B': 13, 'I': 3, 'P': 8}  nonrefB= 8  eligible= 297
+testsrc2_blurred_crf21           19402 B  frames=28  {'B': 17, 'I': 4, 'P': 7}  nonrefB=10  eligible= 358
+testsrc2_edges_crf17             30727 B  frames=20  {'B': 12, 'I': 2, 'P': 6}  nonrefB= 6  eligible= 214
+smptehdbars_motion_crf23        116357 B  frames=24  {'B': 16, 'I': 3, 'P': 5}  nonrefB=11  eligible=10815
+testsrc2_fast_crf19              27427 B  frames=28  {'B': 16, 'I': 2, 'P': 10}  nonrefB= 8  eligible= 240
+wrote C:\Users\ahmad\Documents\Programming\VideoProcessing\outputs\g1\corpus\manifest.json with 20 frozen streams

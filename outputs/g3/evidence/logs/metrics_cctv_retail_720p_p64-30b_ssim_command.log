@@ -1,0 +1,6 @@
+[metrics ssim] $ ffmpeg -hide_banner -nostats -v error -f rawvideo -pix_fmt yuv420p -video_size 1280x720 -framerate 30 -i outputs/g3/work/cctv_retail_720p__p64-30b__cover.yuv -f rawvideo -pix_fmt yuv420p -video_size 1280x720 -framerate 30 -i outputs/g3/work/cctv_retail_720p__p64-30b__stego.yuv -lavfi [0:v][1:v]ssim=stats_file=outputs/g3/evidence/logs/metrics_cctv_retail_720p_p64-30b_ssim.log:shortest=1 -f null -
+[exit code: 0]
+[elapsed seconds: 1.631]
+[stdout]
+
+[stderr]
