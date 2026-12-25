@@ -9,10 +9,13 @@ from videoprocessing.syndrome import (
     BLOCK_COUNT,
     D_BITS,
     PAYLOAD_BITS,
+    SELECTOR_MODE_HMAC,
+    SELECTOR_MODE_SLICE_STRATIFIED,
     SyndromeError,
     bits_from_bytes,
     bytes_from_bits,
     parity_columns,
+    select_candidate_indices,
     sites_per_block_for,
     solve_min_weight,
 )
@@ -75,6 +78,53 @@ class SyndromeTests(unittest.TestCase):
     def test_dp_rejects_nonpositive_cost(self) -> None:
         with self.assertRaises(SyndromeError):
             solve_min_weight([1], [0], 1, 1)
+
+    def test_slice_stratified_selector_is_balanced_and_deterministic(self) -> None:
+        count = 3000
+        slice_indices = tuple(index // 500 for index in range(count))
+        sites_per_block = 14
+        first = select_candidate_indices(
+            bytes(range(16)), 0, count, sites_per_block,
+            selector_mode=SELECTOR_MODE_SLICE_STRATIFIED,
+            slice_indices=slice_indices,
+        )
+        second = select_candidate_indices(
+            bytes(range(16)), 0, count, sites_per_block,
+            selector_mode=SELECTOR_MODE_SLICE_STRATIFIED,
+            slice_indices=slice_indices,
+        )
+        self.assertEqual(first, second)
+        self.assertEqual(len(first), BLOCK_COUNT * sites_per_block)
+        self.assertEqual(len(set(first)), len(first))
+        per_slice = {slice_index: 0 for slice_index in range(6)}
+        for index in first:
+            per_slice[slice_indices[index]] += 1
+        self.assertLessEqual(max(per_slice.values()) - min(per_slice.values()), 1)
+
+    def test_slice_stratified_selector_requires_slice_metadata(self) -> None:
+        with self.assertRaises(SyndromeError):
+            select_candidate_indices(
+                bytes(range(16)), 0, 3000, 14,
+                selector_mode=SELECTOR_MODE_SLICE_STRATIFIED,
+            )
+        self.assertEqual(SELECTOR_MODE_HMAC, "hmac-global")
+
+    def test_slice_stratified_selector_honours_short_slices(self) -> None:
+        # Regression: FourPeople has many slices shorter than the nominal
+        # per-slice quota.  Capped slices must drop out instead of returning
+        # too few unique sites.
+        slice_indices = (0,) + (1,) * 3 + (2,) * 236
+        selected = select_candidate_indices(
+            bytes(range(16)), 0, 240, 12,
+            selector_mode=SELECTOR_MODE_SLICE_STRATIFIED,
+            slice_indices=slice_indices,
+        )
+        self.assertEqual(len(selected), 240)
+        self.assertEqual(len(set(selected)), 240)
+        counts = {0: 0, 1: 0, 2: 0}
+        for index in selected:
+            counts[slice_indices[index]] += 1
+        self.assertEqual(counts, {0: 1, 1: 3, 2: 236})
 
 
 if __name__ == "__main__":

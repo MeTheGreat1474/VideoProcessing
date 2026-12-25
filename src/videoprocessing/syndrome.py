@@ -34,6 +34,9 @@ COST_MODE_LOCAL = "local-consistency"
 COST_MODE_UNIFORM = "uniform-control"
 COST_MODE_PENALIZED = "local-penalized"
 COST_MODES = (COST_MODE_LOCAL, COST_MODE_UNIFORM, COST_MODE_PENALIZED)
+SELECTOR_MODE_HMAC = "hmac-global"
+SELECTOR_MODE_SLICE_STRATIFIED = "hmac-slice-stratified"
+SELECTOR_MODES = (SELECTOR_MODE_HMAC, SELECTOR_MODE_SLICE_STRATIFIED)
 # Design B was declared after design A and before any B results: same
 # additive local term, plus a fixed 16-quarter penalty for every flip.
 PENALIZED_BASE_QUARTERS = 16
@@ -121,8 +124,18 @@ def select_candidate_indices(
     interval_index: int,
     candidate_count: int,
     sites_per_block: int,
+    *,
+    selector_mode: str = SELECTOR_MODE_HMAC,
+    slice_indices: Sequence[int] | None = None,
 ) -> tuple[int, ...]:
-    """HMAC-rank all candidates and return the frozen prefix of 20 blocks."""
+    """Select sites by global HMAC rank or an exploratory slice-stratified rank.
+
+    The global mode is the frozen I2 selection rule.  The slice-stratified
+    mode is used only by the pre-registered broad-pool follow-up ablation:
+    it spreads the same number of sites over the parsed slices and ranks
+    within each slice by the same HMAC.  Slice membership is observable by
+    the receiver and is unchanged by embedding.
+    """
 
     needed = BLOCK_COUNT * sites_per_block
     if sites_per_block < MIN_SITES_PER_BLOCK:
@@ -132,6 +145,8 @@ def select_candidate_indices(
         )
     if needed > candidate_count:
         raise SyndromeError("selected site count exceeds candidate capacity")
+    if selector_mode not in SELECTOR_MODES:
+        raise SyndromeError(f"unknown selector mode {selector_mode!r}")
     interval_bytes = interval_index.to_bytes(4, "big")
 
     def rank_key(candidate_index: int) -> tuple[bytes, int]:
@@ -141,6 +156,51 @@ def select_candidate_indices(
             hashlib.sha256,
         ).digest()
         return digest, candidate_index
+
+    if selector_mode == SELECTOR_MODE_SLICE_STRATIFIED:
+        if slice_indices is None or len(slice_indices) != candidate_count:
+            raise SyndromeError("slice-stratified selection needs one slice index per candidate")
+        by_slice: dict[int, list[int]] = {}
+        for candidate_index, slice_index in enumerate(slice_indices):
+            by_slice.setdefault(slice_index, []).append(candidate_index)
+        ordered_slices = sorted(by_slice)
+        if not ordered_slices:
+            raise SyndromeError("slice-stratified selection needs at least one slice")
+        # Allocate seats one balanced round at a time in HMAC order.  A slice
+        # whose candidate list is shorter than its turn's quota drops out when
+        # full, and its unused quotas flow to the other slices.  The earlier
+        # ``base + remainder`` formula silently asked short slices for more
+        # indices than they contained (for example, FourPeople has 52 slices
+        # shorter than its 17-site base quota).
+        slice_order = sorted(ordered_slices, key=lambda slice_index: (
+            hmac.new(
+                scheduling_key,
+                b"SCSS-264/I2-slice-stratified/v1/order" + interval_bytes
+                + slice_index.to_bytes(4, "big"),
+                hashlib.sha256,
+            ).digest(),
+            slice_index,
+        ))
+        quotas = {slice_index: 0 for slice_index in ordered_slices}
+        remaining = needed
+        while remaining:
+            allocated_this_round = 0
+            for slice_index in slice_order:
+                if remaining == 0:
+                    break
+                if quotas[slice_index] < len(by_slice[slice_index]):
+                    quotas[slice_index] += 1
+                    remaining -= 1
+                    allocated_this_round += 1
+            if allocated_this_round == 0:
+                raise SyndromeError("slice-stratified selector ran out of capacity")
+        selected: list[int] = []
+        for slice_index in ordered_slices:
+            ranked = sorted(by_slice[slice_index], key=rank_key)
+            selected.extend(ranked[:quotas[slice_index]])
+        if len(selected) != needed or len(set(selected)) != needed:
+            raise SyndromeError("slice-stratified selector did not return unique sites")
+        return tuple(selected)
 
     ranked = sorted(range(candidate_count), key=rank_key)
     return tuple(ranked[:needed])
@@ -316,6 +376,7 @@ def embed_adaptive(
     scheduling_key: bytes,
     *,
     cost_mode: str = COST_MODE_LOCAL,
+    selector_mode: str = SELECTOR_MODE_HMAC,
     interval_index: int = 0,
 ) -> AdaptiveEmbedding:
     """Embed exactly 240 payload bits as 20 block syndromes.
@@ -329,6 +390,8 @@ def embed_adaptive(
         raise SyndromeError(f"adaptive design A requires exactly {PAYLOAD_BITS} bits")
     if cost_mode not in COST_MODES:
         raise SyndromeError(f"unknown fixed cost mode {cost_mode!r}")
+    if selector_mode not in SELECTOR_MODES:
+        raise SyndromeError(f"unknown selector mode {selector_mode!r}")
     if not scheduling_key:
         raise SyndromeError("scheduling key must not be empty")
     parser = CavlcParser.parse(cover)
@@ -336,7 +399,9 @@ def embed_adaptive(
     count = len(candidates)
     sites_per_block = sites_per_block_for(count)
     selected = select_candidate_indices(
-        scheduling_key, interval_index, count, sites_per_block
+        scheduling_key, interval_index, count, sites_per_block,
+        selector_mode=selector_mode,
+        slice_indices=tuple(site.slice_index for site in candidates),
     )
     signs = _candidate_signs(parser, candidates)
     if cost_mode == COST_MODE_LOCAL:
@@ -426,18 +491,23 @@ def recover_adaptive(
     scheduling_key: bytes,
     *,
     cost_mode: str = COST_MODE_LOCAL,
+    selector_mode: str = SELECTOR_MODE_HMAC,
     interval_index: int = 0,
 ) -> AdaptiveRecovery:
     """Recover 240 syndrome bits from a stego stream using the schedule key."""
 
     if cost_mode not in COST_MODES:
         raise SyndromeError(f"unknown fixed cost mode {cost_mode!r}")
+    if selector_mode not in SELECTOR_MODES:
+        raise SyndromeError(f"unknown selector mode {selector_mode!r}")
     parser = CavlcParser.parse(stego)
     candidates = eligible_sites(parser)
     count = len(candidates)
     sites_per_block = sites_per_block_for(count)
     selected = select_candidate_indices(
-        scheduling_key, interval_index, count, sites_per_block
+        scheduling_key, interval_index, count, sites_per_block,
+        selector_mode=selector_mode,
+        slice_indices=tuple(site.slice_index for site in candidates),
     )
     signs = _candidate_signs(parser, candidates)
     bits: list[int] = []
