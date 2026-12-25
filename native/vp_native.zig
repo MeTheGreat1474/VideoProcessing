@@ -25,6 +25,7 @@ const Options = struct {
     master_key_hex: ?[]const u8 = null,
     epoch: ?u64 = null,
     mode: syndrome.CostMode = .local,
+    selector: syndrome.SelectorMode = .global,
     plaintext: []const u8 = DEFAULT_PLAINTEXT,
     plaintext_hex: ?[]const u8 = null,
     interval: u32 = 0,
@@ -55,7 +56,8 @@ fn usage(w: anytype) void {
     w.writeAll(
         \\usage: vp_native <embed|recover|inspect> --cover <file> [options]
         \\  embed   --cover <h264> --out <stego.h264> --key <clip> [--profile p64-30b]
-        \\          [--mode local-consistency|uniform-control|local-penalized] [--plaintext TEXT | --plaintext-hex HEX]
+        \\          [--mode local-consistency|uniform-control|local-penalized|local-penalized-slice-stratified]
+        \\          [--selector global|slice-stratified] [--plaintext TEXT | --plaintext-hex HEX]
         \\          [--interval N] [--master-key-hex HEX] [--epoch N] [--tag-bits 64|128]
         \\          [--trace FILE] [--trace-weights] [--quiet]
         \\  recover --cover <stego.h264> [--out <plaintext.bin>] --key <clip> [...]
@@ -105,6 +107,16 @@ fn parseArgs(args: []const [:0]u8, opts: *Options) CliError!void {
                 opts.mode = .uniform;
             } else if (std.mem.eql(u8, m, "local-penalized")) {
                 opts.mode = .penalized;
+            } else if (std.mem.eql(u8, m, "local-penalized-slice-stratified")) {
+                opts.mode = .penalized;
+                opts.selector = .slice_stratified;
+            } else return error.InvalidMode;
+        } else if (std.mem.eql(u8, arg, "--selector")) {
+            const s = try next(args, &i);
+            if (std.mem.eql(u8, s, "global") or std.mem.eql(u8, s, "hmac-global")) {
+                opts.selector = .global;
+            } else if (std.mem.eql(u8, s, "slice-stratified") or std.mem.eql(u8, s, "hmac-slice-stratified")) {
+                opts.selector = .slice_stratified;
             } else return error.InvalidMode;
         } else if (std.mem.eql(u8, arg, "--plaintext")) {
             opts.plaintext = try next(args, &i);
@@ -415,7 +427,7 @@ fn runEmbed(allocator: std.mem.Allocator, opts: Options, cover: []const u8, stdo
         return 65;
     };
 
-    var plan = syndrome.planEmbedding(allocator, &parser, cover, &packet_buf, &keys.subkeys.sched, opts.mode, opts.interval) catch |err| {
+    var plan = syndrome.planEmbedding(allocator, &parser, cover, &packet_buf, &keys.subkeys.sched, opts.mode, opts.selector, opts.interval) catch |err| {
         try stderr.print("vp_native: embedding failed: {s}\n", .{@errorName(err)});
         return 65;
     };
@@ -457,7 +469,7 @@ fn runRecover(allocator: std.mem.Allocator, opts: Options, stego: []const u8, st
         return 65;
     };
     var syndromes: [syndrome.BLOCK_COUNT]u16 = undefined;
-    const info = syndrome.recoverSyndromes(allocator, &parser, stego, &keys.subkeys.sched, opts.interval, &syndromes) catch |err| {
+    const info = syndrome.recoverSyndromes(allocator, &parser, stego, &keys.subkeys.sched, opts.selector, opts.interval, &syndromes) catch |err| {
         try stderr.print("vp_native: syndrome recovery failed: {s}\n", .{@errorName(err)});
         return 65;
     };
@@ -637,6 +649,49 @@ test "penalized weights are local weights plus sixteen" {
         const penalized: u8 = weight + 16;
         try std.testing.expect(penalized >= 18 and penalized <= 26);
     }
+}
+
+test "slice-stratified selection matches the Python golden trace" {
+    var sites: [300]cavlc.Site = undefined;
+    const shape = [_]struct { count: usize, slice_index: u32 }{
+        .{ .count = 50, .slice_index = 0 },
+        .{ .count = 5, .slice_index = 1 },
+        .{ .count = 100, .slice_index = 2 },
+        .{ .count = 60, .slice_index = 3 },
+        .{ .count = 85, .slice_index = 7 },
+    };
+    var cursor: usize = 0;
+    for (shape) |part| {
+        for (0..part.count) |_| {
+            sites[cursor] = .{
+                .file_offset = @intCast(cursor),
+                .slice_index = part.slice_index,
+                .mask = 1,
+            };
+            cursor += 1;
+        }
+    }
+    var key: [16]u8 = undefined;
+    for (&key, 0..) |*byte, i| byte.* = @intCast(i);
+    const expected = [_]u32{
+        33, 31, 7, 12, 29, 2, 27, 6, 45, 15, 47, 20, 18, 13, 32, 41, 4, 19, 28, 24, 1, 34, 11, 44, 40, 23, 25, 14, 17, 36, 38, 9, 21, 35, 10, 3, 22, 46, 39, 0, 43, 8, 5, 26, 42, 48, 30, 49, 37, 16,
+        54, 53, 50, 52, 51,
+        133, 121, 86, 137, 130, 71, 123, 78, 146, 91, 128, 68, 110, 88, 65, 64, 67, 87, 148, 58, 66, 84, 63, 82, 111, 142, 141, 103, 83, 112, 60, 90, 69, 100, 109, 113, 56, 104, 120, 124, 118, 143, 94, 154, 117, 116, 75, 125, 145, 73, 140, 107, 85, 147, 70, 77, 76, 119, 126, 149, 136, 144,
+        179, 211, 185, 163, 188, 159, 161, 180, 165, 196, 207, 155, 214, 206, 170, 184, 199, 183, 192, 210, 193, 176, 191, 198, 212, 186, 189, 177, 157, 168, 156, 172, 178, 158, 194, 201, 187, 175, 209, 167, 160, 197, 162, 182, 203, 204, 213, 171, 208, 205, 173, 166, 190, 174, 202, 195, 200, 181, 169, 164,
+        238, 255, 286, 279, 226, 299, 297, 228, 234, 289, 216, 253, 288, 233, 266, 246, 258, 247, 295, 287, 274, 239, 265, 283, 269, 221, 224, 263, 220, 298, 292, 296, 257, 241, 215, 242, 232, 290, 284, 291, 271, 259, 225, 261, 281, 240, 267, 272, 270, 235, 264, 251, 230, 252, 229, 223, 237, 219, 262, 250, 277, 268, 275,
+    };
+    var out: [240]u32 = undefined;
+    try syndrome.selectCandidates(
+        std.testing.allocator,
+        &key,
+        7,
+        &sites,
+        .slice_stratified,
+        syndrome.BLOCK_COUNT,
+        syndrome.MIN_SITES_PER_BLOCK,
+        &out,
+    );
+    try std.testing.expectEqualSlices(u32, &expected, &out);
 }
 
 test "syndrome bit packing and packet targets" {

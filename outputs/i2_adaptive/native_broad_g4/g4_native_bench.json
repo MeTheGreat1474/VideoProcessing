@@ -1,0 +1,3777 @@
+{
+  "schema": "scss264.i2.g4_native_benchmark.v1",
+  "status": "complete",
+  "timestamp_utc": "2026-12-25T17:04:28.824327+00:00",
+  "binary": "native\\zig-out\\bin\\vp_native.exe",
+  "binary_sha256": "4e2038810d54453452fff4915bcd13f6c8283b5615334929be6d9ca1c10b9173",
+  "binary_bytes": 1242112,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.5",
+  "cpu_count": 12,
+  "warmup": 1,
+  "rounds": 5,
+  "sample_interval_ms": 5.0,
+  "target_fps": 30.0,
+  "max_rss_mib": 256.0,
+  "conditions": [
+    {
+      "arm": "local-penalized",
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-global",
+      "evidence_path": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "evidence_sha256": "a00fd4787996ce237c75106471583c6e9ac9982970a6365ad7433712bc249f12",
+      "record_count": 6
+    },
+    {
+      "arm": "uniform-control",
+      "cost_mode": "uniform-control",
+      "selector_mode": "hmac-global",
+      "evidence_path": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "evidence_sha256": "1b997c75f449e564ae963a647982b08c9ce72ed5d0281d193c7a145b12a2ca21",
+      "record_count": 6
+    },
+    {
+      "arm": "local-consistency",
+      "cost_mode": "local-consistency",
+      "selector_mode": "hmac-global",
+      "evidence_path": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "evidence_sha256": "ca9118b07ef1f2929343d3ec2cfbd7963b8bf23f91055d8660ec914a1b4e721e",
+      "record_count": 6
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "cost_mode": "local-penalized",
+      "selector_mode": "hmac-slice-stratified",
+      "evidence_path": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "evidence_sha256": "85b30d112a0c21deccf7707506b0277979d5463dd01c57807a92d2072a0d0305",
+      "record_count": 6
+    }
+  ],
+  "evidence_sources": [
+    {
+      "arm": "local-penalized",
+      "path": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sha256": "a00fd4787996ce237c75106471583c6e9ac9982970a6365ad7433712bc249f12"
+    },
+    {
+      "arm": "uniform-control",
+      "path": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sha256": "1b997c75f449e564ae963a647982b08c9ce72ed5d0281d193c7a145b12a2ca21"
+    },
+    {
+      "arm": "local-consistency",
+      "path": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sha256": "ca9118b07ef1f2929343d3ec2cfbd7963b8bf23f91055d8660ec914a1b4e721e"
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "path": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sha256": "85b30d112a0c21deccf7707506b0277979d5463dd01c57807a92d2072a0d0305"
+    }
+  ],
+  "clips": [
+    {
+      "clip": "ducks",
+      "frames": 500,
+      "cover": "outputs/i2_broad_followup/holdout/streams/ducks.h264",
+      "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    },
+    {
+      "clip": "fourpeople",
+      "frames": 601,
+      "cover": "outputs/i2_broad_followup/holdout/streams/fourpeople.h264",
+      "cover_sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    },
+    {
+      "clip": "in_to_tree",
+      "frames": 500,
+      "cover": "outputs/i2_broad_followup/holdout/streams/in_to_tree.h264",
+      "cover_sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    },
+    {
+      "clip": "johnny",
+      "frames": 601,
+      "cover": "outputs/i2_broad_followup/holdout/streams/johnny.h264",
+      "cover_sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    },
+    {
+      "clip": "sintel",
+      "frames": 1253,
+      "cover": "outputs/i2_broad_followup/holdout/streams/sintel.h264",
+      "cover_sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    },
+    {
+      "clip": "vidyo1",
+      "frames": 601,
+      "cover": "outputs/i2_broad_followup/holdout/streams/vidyo1.h264",
+      "cover_sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "source_manifest": "outputs\\i2_broad_followup\\holdout\\evidence\\holdout_build_manifest.json",
+      "source_manifest_sha256": "e30dedd637c5ad3068a5a2a95ab308ae79665bd085fa582416822b1102669111"
+    }
+  ],
+  "results": [
+    {
+      "arm": "local-penalized",
+      "clip": "ducks",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\ducks.h264",
+      "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "expected_packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\ducks__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "e4252e961ed168634d5f36ab72417ace31c14073bc73ea1465757dd1e001cedf",
+      "key_material": {
+        "master_key_hex": "f9538802a9acef29e2147ad4a149f7aa",
+        "epoch": 16094041115634027318,
+        "key_id": "f1533b1fb0ba782a6b0abea715548845"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 1.5355609999969602,
+        "fps": 325.6138961597682,
+        "peak_rss_bytes": 89894912,
+        "rss_samples": 273,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "flipped_sites": 40,
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+          "stego_bytes": 22881649
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 1.4357947000098648,
+        "fps": 348.2392016049124,
+        "peak_rss_bytes": 89911296,
+        "rss_samples": 260,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          1.456331900000805,
+          1.4550442000036128,
+          1.4665452000044752,
+          1.4802934999897843,
+          1.4603726000059396
+        ],
+        "fps_values": [
+          343.3283305815959,
+          343.6321728224878,
+          340.93732671756334,
+          337.770854228199,
+          342.37837658551416
+        ],
+        "median_seconds": 1.4603726000059396,
+        "median_fps": 342.37837658551416,
+        "min_fps": 337.770854228199,
+        "max_seconds": 1.4802934999897843,
+        "peak_rss_bytes_values": [
+          89894912,
+          89845760,
+          89907200,
+          89894912,
+          89845760
+        ],
+        "peak_rss_bytes": 89907200,
+        "peak_rss_mib": 85.7421875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.73046875,
+          85.68359375,
+          85.7421875,
+          85.73046875,
+          85.68359375
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          1.4179702999972505,
+          1.4304815999930725,
+          1.400823699994362,
+          1.4070407999970485,
+          1.3985477999958675
+        ],
+        "fps_values": [
+          352.61669444061664,
+          349.5326329275549,
+          356.93285315062303,
+          355.35572245030056,
+          357.5137009986197
+        ],
+        "median_seconds": 1.4070407999970485,
+        "median_fps": 355.35572245030056,
+        "min_fps": 349.5326329275549,
+        "max_seconds": 1.4304815999930725,
+        "peak_rss_bytes_values": [
+          89907200,
+          89690112,
+          89726976,
+          89726976,
+          89759744
+        ],
+        "peak_rss_bytes": 89907200,
+        "peak_rss_mib": 85.7421875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.7421875,
+          85.53515625,
+          85.5703125,
+          85.5703125,
+          85.6015625
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "e4252e961ed168634d5f36ab72417ace31c14073bc73ea1465757dd1e001cedf",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized",
+      "clip": "fourpeople",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\fourpeople.h264",
+      "cover_sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "expected_packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\fourpeople__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "7f0154d380a420ae0ab4eaae90ccebe7e9300522be9cd0f94406bd9e08151bfd",
+      "key_material": {
+        "master_key_hex": "c748809914d433e92b55c4f60d87a78e",
+        "epoch": 13978897824899748974,
+        "key_id": "8ed99256834d136c8d86afd5eed57682"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.11097760000848211,
+        "fps": 5415.507273125973,
+        "peak_rss_bytes": 8347648,
+        "rss_samples": 19,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "flipped_sites": 38,
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+          "stego_bytes": 1631522
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.10063430000445805,
+        "fps": 5972.118849869041,
+        "peak_rss_bytes": 7151616,
+        "rss_samples": 17,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10549279999395367,
+          0.1084203000064008,
+          0.10698640000191517,
+          0.10996640000666957,
+          0.1083068000007188
+        ],
+        "fps_values": [
+          5697.071269645382,
+          5543.242362957111,
+          5617.536434436914,
+          5465.305765793449,
+          5549.05139839799
+        ],
+        "median_seconds": 0.1083068000007188,
+        "median_fps": 5549.05139839799,
+        "min_fps": 5465.305765793449,
+        "max_seconds": 0.10996640000666957,
+        "peak_rss_bytes_values": [
+          9007104,
+          7626752,
+          7626752,
+          7626752,
+          9003008
+        ],
+        "peak_rss_bytes": 9007104,
+        "peak_rss_mib": 8.58984375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          8.58984375,
+          7.2734375,
+          7.2734375,
+          7.2734375,
+          8.5859375
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.09671850000449922,
+          0.09097489999840036,
+          0.09244209999451414,
+          0.0913008999923477,
+          0.09024449999560602
+        ],
+        "fps_values": [
+          6213.909437925963,
+          6606.217759080445,
+          6501.366801875613,
+          6582.629525561876,
+          6659.685632135615
+        ],
+        "median_seconds": 0.0913008999923477,
+        "median_fps": 6582.629525561876,
+        "min_fps": 6213.909437925963,
+        "max_seconds": 0.09671850000449922,
+        "peak_rss_bytes_values": [
+          7770112,
+          7589888,
+          7577600,
+          7577600,
+          7663616
+        ],
+        "peak_rss_bytes": 7770112,
+        "peak_rss_mib": 7.41015625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          7.41015625,
+          7.23828125,
+          7.2265625,
+          7.2265625,
+          7.30859375
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "7f0154d380a420ae0ab4eaae90ccebe7e9300522be9cd0f94406bd9e08151bfd",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized",
+      "clip": "in_to_tree",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\in_to_tree.h264",
+      "cover_sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "expected_packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\in_to_tree__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "9a2fbb40768062033cea54be2a2ea8146e5b15266102d2d242da842a29c06cce",
+      "key_material": {
+        "master_key_hex": "141e3f088aa0d86f60a21d5626c3747c",
+        "epoch": 3399627036574594134,
+        "key_id": "a23d4dd0596617ee773833db08d44200"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.32003840000834316,
+        "fps": 1562.312522456572,
+        "peak_rss_bytes": 20942848,
+        "rss_samples": 57,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "flipped_sites": 37,
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+          "stego_bytes": 6555256
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.3074357000004966,
+        "fps": 1626.3563405264658,
+        "peak_rss_bytes": 14176256,
+        "rss_samples": 55,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.32201860001077875,
+          0.3179667999938829,
+          0.3188703999912832,
+          0.3175383000052534,
+          0.31841520000307355
+        ],
+        "fps_values": [
+          1552.7053405712086,
+          1572.491216094319,
+          1568.0351641722414,
+          1574.6132041134185,
+          1570.2767958161974
+        ],
+        "median_seconds": 0.31841520000307355,
+        "median_fps": 1570.2767958161974,
+        "min_fps": 1552.7053405712086,
+        "max_seconds": 0.32201860001077875,
+        "peak_rss_bytes_values": [
+          20942848,
+          20942848,
+          14336000,
+          20942848,
+          20942848
+        ],
+        "peak_rss_bytes": 20942848,
+        "peak_rss_mib": 19.97265625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          19.97265625,
+          19.97265625,
+          13.671875,
+          19.97265625,
+          19.97265625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.30525740000302903,
+          0.3071483999956399,
+          0.3054768000001786,
+          0.30056319999857806,
+          0.41318630000751
+        ],
+        "fps_values": [
+          1637.9619298173886,
+          1627.877599255271,
+          1636.785510388048,
+          1663.5436407463237,
+          1210.10788593647
+        ],
+        "median_seconds": 0.3054768000001786,
+        "median_fps": 1636.785510388048,
+        "min_fps": 1210.10788593647,
+        "max_seconds": 0.41318630000751,
+        "peak_rss_bytes_values": [
+          14331904,
+          14176256,
+          14176256,
+          14176256,
+          14176256
+        ],
+        "peak_rss_bytes": 14331904,
+        "peak_rss_mib": 13.66796875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          13.66796875,
+          13.51953125,
+          13.51953125,
+          13.51953125,
+          13.51953125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "9a2fbb40768062033cea54be2a2ea8146e5b15266102d2d242da842a29c06cce",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized",
+      "clip": "johnny",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\johnny.h264",
+      "cover_sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "expected_packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\johnny__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "8b53be89b26d23c28f5186cc8c95f6294052d68278ad30135e433da63da2d4c6",
+      "key_material": {
+        "master_key_hex": "6a0ef1d69f457eeb385ba5010666262c",
+        "epoch": 10537010270559094846,
+        "key_id": "f96d2844d24127ee37ed57750f1ad7b2"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.06705240000155754,
+        "fps": 8963.139275940004,
+        "peak_rss_bytes": 7180288,
+        "rss_samples": 11,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "flipped_sites": 53,
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+          "stego_bytes": 1000792
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.06757630000356585,
+        "fps": 8893.65058412915,
+        "peak_rss_bytes": 5799936,
+        "rss_samples": 11,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.06601340000634082,
+          0.05940559999726247,
+          0.07026870000117924,
+          0.06302000000141561,
+          0.0624120000138646
+        ],
+        "fps_values": [
+          9104.212174229351,
+          10116.891337309871,
+          8552.883431597767,
+          9536.655029934938,
+          9629.558416113729
+        ],
+        "median_seconds": 0.06302000000141561,
+        "median_fps": 9536.655029934938,
+        "min_fps": 8552.883431597767,
+        "max_seconds": 0.07026870000117924,
+        "peak_rss_bytes_values": [
+          7176192,
+          6033408,
+          6033408,
+          6385664,
+          6033408
+        ],
+        "peak_rss_bytes": 7176192,
+        "peak_rss_mib": 6.84375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.84375,
+          5.75390625,
+          5.75390625,
+          6.08984375,
+          5.75390625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.05938000000605825,
+          0.05886230000760406,
+          0.053734700006316416,
+          0.05913569999393076,
+          0.05939949999446981
+        ],
+        "fps_values": [
+          10121.25294608762,
+          10210.270409453256,
+          11184.579050955035,
+          10163.065628067006,
+          10117.930286550461
+        ],
+        "median_seconds": 0.05913569999393076,
+        "median_fps": 10163.065628067006,
+        "min_fps": 10117.930286550461,
+        "max_seconds": 0.05939949999446981,
+        "peak_rss_bytes_values": [
+          5844992,
+          5799936,
+          5799936,
+          5799936,
+          5795840
+        ],
+        "peak_rss_bytes": 5844992,
+        "peak_rss_mib": 5.57421875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.57421875,
+          5.53125,
+          5.53125,
+          5.53125,
+          5.52734375
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "8b53be89b26d23c28f5186cc8c95f6294052d68278ad30135e433da63da2d4c6",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized",
+      "clip": "sintel",
+      "frames": 1253,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\sintel.h264",
+      "cover_sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "expected_packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\sintel__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "9e82b1edaf8abed850f30fcc284ea9340359158b09be1a57b65fba5d22fb8496",
+      "key_material": {
+        "master_key_hex": "c206d0ce83f2a755701b28e19a5b325e",
+        "epoch": 3283516942736562542,
+        "key_id": "9753eb941cd3e0a97bb15b25781f7e99"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.3653818000020692,
+        "fps": 3429.289581453986,
+        "peak_rss_bytes": 21807104,
+        "rss_samples": 65,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "flipped_sites": 40,
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+          "stego_bytes": 6578177
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.34732050000457093,
+        "fps": 3607.618899499194,
+        "peak_rss_bytes": 21774336,
+        "rss_samples": 62,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.36486419998982456,
+          0.3559285999945132,
+          0.3614413000032073,
+          0.3577742999914335,
+          0.37542030001350213
+        ],
+        "fps_values": [
+          3434.154406036394,
+          3520.3689729325365,
+          3466.676331644672,
+          3502.2079563288967,
+          3337.5925594725045
+        ],
+        "median_seconds": 0.3614413000032073,
+        "median_fps": 3466.676331644672,
+        "min_fps": 3337.5925594725045,
+        "max_seconds": 0.37542030001350213,
+        "peak_rss_bytes_values": [
+          21807104,
+          21807104,
+          23384064,
+          23384064,
+          21807104
+        ],
+        "peak_rss_bytes": 23384064,
+        "peak_rss_mib": 22.30078125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.796875,
+          20.796875,
+          22.30078125,
+          22.30078125,
+          20.796875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.33922249999886844,
+          0.361540400001104,
+          0.3438614000042435,
+          0.3454441000067163,
+          0.3348071000073105
+        ],
+        "fps_values": [
+          3693.740833830833,
+          3465.726098649484,
+          3643.9100171887194,
+          3627.2149386127553,
+          3742.453490301253
+        ],
+        "median_seconds": 0.3438614000042435,
+        "median_fps": 3643.9100171887194,
+        "min_fps": 3465.726098649484,
+        "max_seconds": 0.361540400001104,
+        "peak_rss_bytes_values": [
+          21774336,
+          21770240,
+          21950464,
+          21774336,
+          21774336
+        ],
+        "peak_rss_bytes": 21950464,
+        "peak_rss_mib": 20.93359375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.765625,
+          20.76171875,
+          20.93359375,
+          20.765625,
+          20.765625
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "9e82b1edaf8abed850f30fcc284ea9340359158b09be1a57b65fba5d22fb8496",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized",
+      "clip": "vidyo1",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\vidyo1.h264",
+      "cover_sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "expected_packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized\\stego\\vidyo1__p64-30b-local-penalized.h264",
+      "reference_stego_sha256": "20ff4004916acc9b76dbf19f88aea6bf9fef585af47e8982c6e82e6cc55fbd60",
+      "key_material": {
+        "master_key_hex": "93db45e485e706675dad4d3201944a04",
+        "epoch": 13600943558536445795,
+        "key_id": "e8f37c6b676a0922563f433aac4266c4"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.10561280000547413,
+        "fps": 5690.598109025127,
+        "peak_rss_bytes": 8527872,
+        "rss_samples": 18,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "flipped_sites": 37,
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+          "stego_bytes": 1602693
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.08819119998952374,
+        "fps": 6814.738886321912,
+        "peak_rss_bytes": 6901760,
+        "rss_samples": 15,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10305479999806266,
+          0.1033680000109598,
+          0.10420349999913014,
+          0.10836040000140201,
+          0.10423310000624042
+        ],
+        "fps_values": [
+          5831.8486864396245,
+          5814.178468542274,
+          5767.560590623319,
+          5546.306584252402,
+          5765.922724777621
+        ],
+        "median_seconds": 0.10420349999913014,
+        "median_fps": 5767.560590623319,
+        "min_fps": 5546.306584252402,
+        "max_seconds": 0.10836040000140201,
+        "peak_rss_bytes_values": [
+          8527872,
+          8527872,
+          6758400,
+          6758400,
+          6754304
+        ],
+        "peak_rss_bytes": 8527872,
+        "peak_rss_mib": 8.1328125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          8.1328125,
+          8.1328125,
+          6.4453125,
+          6.4453125,
+          6.44140625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.07957320001150947,
+          0.08202270000765566,
+          0.08681259999866597,
+          0.08500459999777377,
+          0.08623100000841077
+        ],
+        "fps_values": [
+          7552.794155734234,
+          7327.239897539403,
+          6922.958188203503,
+          7070.205612587318,
+          6969.65128482077
+        ],
+        "median_seconds": 0.08500459999777377,
+        "median_fps": 7070.205612587318,
+        "min_fps": 6922.958188203503,
+        "max_seconds": 0.08681259999866597,
+        "peak_rss_bytes_values": [
+          6692864,
+          6692864,
+          6901760,
+          6696960,
+          6901760
+        ],
+        "peak_rss_bytes": 6901760,
+        "peak_rss_mib": 6.58203125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.3828125,
+          6.3828125,
+          6.58203125,
+          6.38671875,
+          6.58203125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "20ff4004916acc9b76dbf19f88aea6bf9fef585af47e8982c6e82e6cc55fbd60",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "ducks",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\ducks.h264",
+      "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "expected_packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\ducks__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "7d28008dc8fed814c00b4ce6b1e6ae75e3cf926ed0a9af76d98cdbbd54fa3267",
+      "key_material": {
+        "master_key_hex": "f9538802a9acef29e2147ad4a149f7aa",
+        "epoch": 16094041115634027318,
+        "key_id": "f1533b1fb0ba782a6b0abea715548845"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 1.494820299994899,
+        "fps": 334.488366261621,
+        "peak_rss_bytes": 89894912,
+        "rss_samples": 270,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "flipped_sites": 40,
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+          "stego_bytes": 22881649
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 1.4291279000026407,
+        "fps": 349.8637175854422,
+        "peak_rss_bytes": 89903104,
+        "rss_samples": 258,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          1.4506574999977602,
+          1.4494968999933917,
+          1.4442447000037646,
+          1.4534164999931818,
+          1.4469905000005383
+        ],
+        "fps_values": [
+          344.67129560269876,
+          344.94727101677796,
+          346.20172052471213,
+          344.0170109547715,
+          345.5447703352676
+        ],
+        "median_seconds": 1.4494968999933917,
+        "median_fps": 344.94727101677796,
+        "min_fps": 344.0170109547715,
+        "max_seconds": 1.4534164999931818,
+        "peak_rss_bytes_values": [
+          89894912,
+          89894912,
+          89894912,
+          89894912,
+          89894912
+        ],
+        "peak_rss_bytes": 89894912,
+        "peak_rss_mib": 85.73046875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.73046875,
+          85.73046875,
+          85.73046875,
+          85.73046875,
+          85.73046875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          1.4666066000063438,
+          1.4301219000044512,
+          1.4094520999933593,
+          1.4008306000032462,
+          1.4279439999954775
+        ],
+        "fps_values": [
+          340.9230532562974,
+          349.62054633136086,
+          354.7477775245826,
+          356.93109502236837,
+          350.15378754459806
+        ],
+        "median_seconds": 1.4279439999954775,
+        "median_fps": 350.15378754459806,
+        "min_fps": 340.9230532562974,
+        "max_seconds": 1.4666066000063438,
+        "peak_rss_bytes_values": [
+          89726976,
+          89726976,
+          89903104,
+          89726976,
+          89907200
+        ],
+        "peak_rss_bytes": 89907200,
+        "peak_rss_mib": 85.7421875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.5703125,
+          85.5703125,
+          85.73828125,
+          85.5703125,
+          85.7421875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "7d28008dc8fed814c00b4ce6b1e6ae75e3cf926ed0a9af76d98cdbbd54fa3267",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "fourpeople",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\fourpeople.h264",
+      "cover_sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "expected_packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\fourpeople__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "c445782b307665d3e23039e1d8b5a93d80dc3bb19c127be20e2e5ae35b9e76ea",
+      "key_material": {
+        "master_key_hex": "c748809914d433e92b55c4f60d87a78e",
+        "epoch": 13978897824899748974,
+        "key_id": "8ed99256834d136c8d86afd5eed57682"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.11490309999499004,
+        "fps": 5230.49421665912,
+        "peak_rss_bytes": 9007104,
+        "rss_samples": 20,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "flipped_sites": 38,
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+          "stego_bytes": 1631522
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.0932944999949541,
+        "fps": 6441.966032643999,
+        "peak_rss_bytes": 7413760,
+        "rss_samples": 17,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10442649999458808,
+          0.10253580000426155,
+          0.10329189999902155,
+          0.10326619999250397,
+          0.10837090000859462
+        ],
+        "fps_values": [
+          5755.24411936766,
+          5861.36744410266,
+          5818.462047902043,
+          5819.910096852855,
+          5545.769205131048
+        ],
+        "median_seconds": 0.10329189999902155,
+        "median_fps": 5818.462047902043,
+        "min_fps": 5545.769205131048,
+        "max_seconds": 0.10837090000859462,
+        "peak_rss_bytes_values": [
+          8675328,
+          7626752,
+          7692288,
+          7626752,
+          7626752
+        ],
+        "peak_rss_bytes": 8675328,
+        "peak_rss_mib": 8.2734375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          8.2734375,
+          7.2734375,
+          7.3359375,
+          7.2734375,
+          7.2734375
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.09170030000677798,
+          0.09291019999363925,
+          0.09005729999626055,
+          0.08802280000236351,
+          0.09235710000211839
+        ],
+        "fps_values": [
+          6553.958928766617,
+          6468.611627583895,
+          6673.528964614255,
+          6827.776439557279,
+          6507.350273949864
+        ],
+        "median_seconds": 0.09170030000677798,
+        "median_fps": 6553.958928766617,
+        "min_fps": 6468.611627583895,
+        "max_seconds": 0.09291019999363925,
+        "peak_rss_bytes_values": [
+          7151616,
+          7593984,
+          7593984,
+          7614464,
+          7593984
+        ],
+        "peak_rss_bytes": 7614464,
+        "peak_rss_mib": 7.26171875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.8203125,
+          7.2421875,
+          7.2421875,
+          7.26171875,
+          7.2421875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "c445782b307665d3e23039e1d8b5a93d80dc3bb19c127be20e2e5ae35b9e76ea",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "in_to_tree",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\in_to_tree.h264",
+      "cover_sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "expected_packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\in_to_tree__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "c57fac2ffb5b4935a46f7040186cda16460c9dec205da0d3269b7ef22f16e96e",
+      "key_material": {
+        "master_key_hex": "141e3f088aa0d86f60a21d5626c3747c",
+        "epoch": 3399627036574594134,
+        "key_id": "a23d4dd0596617ee773833db08d44200"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.33680059999460354,
+        "fps": 1484.5579253956535,
+        "peak_rss_bytes": 20881408,
+        "rss_samples": 60,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "flipped_sites": 37,
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+          "stego_bytes": 6555256
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.3009645999991335,
+        "fps": 1661.3249531720326,
+        "peak_rss_bytes": 14176256,
+        "rss_samples": 54,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.3168417000124464,
+          0.3275655000034021,
+          0.3166390999977011,
+          0.3220846999902278,
+          0.3221707999909995
+        ],
+        "fps_values": [
+          1578.0751081071674,
+          1526.4122747810957,
+          1579.0848319226213,
+          1552.3866859095456,
+          1551.971811268956
+        ],
+        "median_seconds": 0.3220846999902278,
+        "median_fps": 1552.3866859095456,
+        "min_fps": 1526.4122747810957,
+        "max_seconds": 0.3275655000034021,
+        "peak_rss_bytes_values": [
+          20942848,
+          20934656,
+          20942848,
+          20938752,
+          20942848
+        ],
+        "peak_rss_bytes": 20942848,
+        "peak_rss_mib": 19.97265625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          19.97265625,
+          19.96484375,
+          19.97265625,
+          19.96875,
+          19.97265625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.29977000001235865,
+          0.30080219999945257,
+          0.3169742000027327,
+          0.2958007999986876,
+          0.2992240000021411
+        ],
+        "fps_values": [
+          1667.9454247569352,
+          1662.2218853482786,
+          1577.4154489409214,
+          1690.3267334037582,
+          1670.988958093008
+        ],
+        "median_seconds": 0.29977000001235865,
+        "median_fps": 1667.9454247569352,
+        "min_fps": 1577.4154489409214,
+        "max_seconds": 0.3169742000027327,
+        "peak_rss_bytes_values": [
+          14331904,
+          14176256,
+          14176256,
+          14155776,
+          14176256
+        ],
+        "peak_rss_bytes": 14331904,
+        "peak_rss_mib": 13.66796875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          13.66796875,
+          13.51953125,
+          13.51953125,
+          13.5,
+          13.51953125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "c57fac2ffb5b4935a46f7040186cda16460c9dec205da0d3269b7ef22f16e96e",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "johnny",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\johnny.h264",
+      "cover_sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "expected_packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\johnny__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "bcd8948081a9f3ef6dc9d955291561d512bf831e4aa5ce9b79069ea90ad4f5b7",
+      "key_material": {
+        "master_key_hex": "6a0ef1d69f457eeb385ba5010666262c",
+        "epoch": 10537010270559094846,
+        "key_id": "f96d2844d24127ee37ed57750f1ad7b2"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.060921500000404194,
+        "fps": 9865.154337894053,
+        "peak_rss_bytes": 6029312,
+        "rss_samples": 10,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "flipped_sites": 53,
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+          "stego_bytes": 1000792
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.062286100001074374,
+        "fps": 9649.022815517963,
+        "peak_rss_bytes": 5799936,
+        "rss_samples": 10,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.06482270000560675,
+          0.06982790000620298,
+          0.08183830000052694,
+          0.06461490000947379,
+          0.06573120001121424
+        ],
+        "fps_values": [
+          9271.443490444202,
+          8606.87490167414,
+          7343.749809027439,
+          9301.2602342785,
+          9143.298766757109
+        ],
+        "median_seconds": 0.06573120001121424,
+        "median_fps": 9143.298766757109,
+        "min_fps": 7343.749809027439,
+        "max_seconds": 0.08183830000052694,
+        "peak_rss_bytes_values": [
+          6033408,
+          7180288,
+          7180288,
+          7176192,
+          6033408
+        ],
+        "peak_rss_bytes": 7180288,
+        "peak_rss_mib": 6.84765625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.75390625,
+          6.84765625,
+          6.84765625,
+          6.84375,
+          5.75390625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.08345769999141339,
+          0.07756019999214914,
+          0.0824399999983143,
+          0.08330620000197086,
+          0.06099280000489671
+        ],
+        "fps_values": [
+          7201.252850987199,
+          7748.819627345403,
+          7290.15041257022,
+          7214.348991861128,
+          9853.622066075826
+        ],
+        "median_seconds": 0.0824399999983143,
+        "median_fps": 7290.15041257022,
+        "min_fps": 7201.252850987199,
+        "max_seconds": 0.08345769999141339,
+        "peak_rss_bytes_values": [
+          5799936,
+          5795840,
+          5799936,
+          6053888,
+          5799936
+        ],
+        "peak_rss_bytes": 6053888,
+        "peak_rss_mib": 5.7734375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.53125,
+          5.52734375,
+          5.53125,
+          5.7734375,
+          5.53125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "bcd8948081a9f3ef6dc9d955291561d512bf831e4aa5ce9b79069ea90ad4f5b7",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "sintel",
+      "frames": 1253,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\sintel.h264",
+      "cover_sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "expected_packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\sintel__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "3d63f4804be0cb50b23e3c724504b83c6c215d24d44b56ab325572a9c9f0e55f",
+      "key_material": {
+        "master_key_hex": "c206d0ce83f2a755701b28e19a5b325e",
+        "epoch": 3283516942736562542,
+        "key_id": "9753eb941cd3e0a97bb15b25781f7e99"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.368262500007404,
+        "fps": 3402.4642747355706,
+        "peak_rss_bytes": 23384064,
+        "rss_samples": 66,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "flipped_sites": 40,
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+          "stego_bytes": 6578177
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.3420157999935327,
+        "fps": 3663.5734373198356,
+        "peak_rss_bytes": 21729280,
+        "rss_samples": 61,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.3655972999986261,
+          0.3614114999945741,
+          0.36140720000548754,
+          0.3685371000028681,
+          0.360016499995254
+        ],
+        "fps_values": [
+          3427.2681992036282,
+          3466.962174747653,
+          3467.0034243395667,
+          3399.929070886618,
+          3480.3960374497224
+        ],
+        "median_seconds": 0.3614114999945741,
+        "median_fps": 3466.962174747653,
+        "min_fps": 3399.929070886618,
+        "max_seconds": 0.3685371000028681,
+        "peak_rss_bytes_values": [
+          21807104,
+          22069248,
+          21807104,
+          21807104,
+          22458368
+        ],
+        "peak_rss_bytes": 22458368,
+        "peak_rss_mib": 21.41796875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.796875,
+          21.046875,
+          20.796875,
+          20.796875,
+          21.41796875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.34477979999792296,
+          0.3448969000019133,
+          0.3498438999959035,
+          0.33898830000543967,
+          0.3508678000071086
+        ],
+        "fps_values": [
+          3634.203627960653,
+          3632.9697367330614,
+          3581.597392478966,
+          3696.292762847253,
+          3571.145599495349
+        ],
+        "median_seconds": 0.3448969000019133,
+        "median_fps": 3632.9697367330614,
+        "min_fps": 3571.145599495349,
+        "max_seconds": 0.3508678000071086,
+        "peak_rss_bytes_values": [
+          21774336,
+          21774336,
+          21774336,
+          21774336,
+          21770240
+        ],
+        "peak_rss_bytes": 21774336,
+        "peak_rss_mib": 20.765625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.765625,
+          20.765625,
+          20.765625,
+          20.765625,
+          20.76171875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "3d63f4804be0cb50b23e3c724504b83c6c215d24d44b56ab325572a9c9f0e55f",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "uniform-control",
+      "clip": "vidyo1",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\vidyo1.h264",
+      "cover_sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "expected_packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\uniform-control\\stego\\vidyo1__p64-30b-uniform-control.h264",
+      "reference_stego_sha256": "80111e24dcdef293e989a575038a59f95a669cfaa9bcaaa3a1bc4b805ff3cb60",
+      "key_material": {
+        "master_key_hex": "93db45e485e706675dad4d3201944a04",
+        "epoch": 13600943558536445795,
+        "key_id": "e8f37c6b676a0922563f433aac4266c4"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\uniform-control\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.10096870000415947,
+        "fps": 5952.339685221672,
+        "peak_rss_bytes": 6758400,
+        "rss_samples": 17,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "flipped_sites": 37,
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+          "stego_bytes": 1602693
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.08865520000108518,
+        "fps": 6779.072180680248,
+        "peak_rss_bytes": 6746112,
+        "rss_samples": 15,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.09363840000878554,
+          0.10347940000065137,
+          0.10253970000485424,
+          0.09722170000895858,
+          0.09707800000614952
+        ],
+        "fps_values": [
+          6418.3070187403,
+          5807.919257322877,
+          5861.144512530743,
+          6181.7474899597555,
+          6190.8980403585665
+        ],
+        "median_seconds": 0.09722170000895858,
+        "median_fps": 6181.7474899597555,
+        "min_fps": 5807.919257322877,
+        "max_seconds": 0.10347940000065137,
+        "peak_rss_bytes_values": [
+          6758400,
+          8531968,
+          6754304,
+          6758400,
+          6758400
+        ],
+        "peak_rss_bytes": 8531968,
+        "peak_rss_mib": 8.13671875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.4453125,
+          8.13671875,
+          6.44140625,
+          6.4453125,
+          6.4453125
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.09150109998881817,
+          0.0875748999969801,
+          0.08446030000050087,
+          0.08461420000821818,
+          0.08746160000737291
+        ],
+        "fps_values": [
+          6568.22704943924,
+          6862.696960210343,
+          7115.769183822885,
+          7102.826711611381,
+          6871.587073062195
+        ],
+        "median_seconds": 0.08746160000737291,
+        "median_fps": 6871.587073062195,
+        "min_fps": 6568.22704943924,
+        "max_seconds": 0.09150109998881817,
+        "peak_rss_bytes_values": [
+          6746112,
+          6901760,
+          6746112,
+          6746112,
+          6692864
+        ],
+        "peak_rss_bytes": 6901760,
+        "peak_rss_mib": 6.58203125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.43359375,
+          6.58203125,
+          6.43359375,
+          6.43359375,
+          6.3828125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "80111e24dcdef293e989a575038a59f95a669cfaa9bcaaa3a1bc4b805ff3cb60",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "ducks",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\ducks.h264",
+      "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "expected_packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\ducks__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "9386ec5d995286e2c6bba376b1dd193b3925f1d5961d77fee66018dd9d5acd25",
+      "key_material": {
+        "master_key_hex": "f9538802a9acef29e2147ad4a149f7aa",
+        "epoch": 16094041115634027318,
+        "key_id": "f1533b1fb0ba782a6b0abea715548845"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 1.4512991000083275,
+        "fps": 344.5189210116171,
+        "peak_rss_bytes": 89894912,
+        "rss_samples": 263,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "flipped_sites": 52,
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+          "stego_bytes": 22881649
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 1.4166181999898981,
+        "fps": 352.9532516267019,
+        "peak_rss_bytes": 89903104,
+        "rss_samples": 256,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          1.4823227000015322,
+          1.4594692000100622,
+          1.4597631000069669,
+          1.4756357000005664,
+          1.5758720000012545
+        ],
+        "fps_values": [
+          337.30846866170447,
+          342.59030611715053,
+          342.52133102803714,
+          338.83701783564067,
+          317.2846525603615
+        ],
+        "median_seconds": 1.4756357000005664,
+        "median_fps": 338.83701783564067,
+        "min_fps": 317.2846525603615,
+        "max_seconds": 1.5758720000012545,
+        "peak_rss_bytes_values": [
+          89894912,
+          89894912,
+          89894912,
+          89894912,
+          89894912
+        ],
+        "peak_rss_bytes": 89894912,
+        "peak_rss_mib": 85.73046875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.73046875,
+          85.73046875,
+          85.73046875,
+          85.73046875,
+          85.73046875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          1.4143189000023995,
+          1.4086170999944443,
+          1.4421569999976782,
+          1.3964698999916436,
+          1.410698500010767
+        ],
+        "fps_values": [
+          353.52705814731866,
+          354.95806490065473,
+          346.70289018519134,
+          358.04566930013453,
+          354.4343458195949
+        ],
+        "median_seconds": 1.410698500010767,
+        "median_fps": 354.4343458195949,
+        "min_fps": 346.70289018519134,
+        "max_seconds": 1.4421569999976782,
+        "peak_rss_bytes_values": [
+          89726976,
+          89726976,
+          89726976,
+          89690112,
+          89726976
+        ],
+        "peak_rss_bytes": 89726976,
+        "peak_rss_mib": 85.5703125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          85.5703125,
+          85.5703125,
+          85.5703125,
+          85.53515625,
+          85.5703125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "9386ec5d995286e2c6bba376b1dd193b3925f1d5961d77fee66018dd9d5acd25",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "fourpeople",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\fourpeople.h264",
+      "cover_sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "expected_packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\fourpeople__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "21a6ea0aa66a6fc337862a164164f3f9fdd5270f1caca8a8f9cd972a376a6f62",
+      "key_material": {
+        "master_key_hex": "c748809914d433e92b55c4f60d87a78e",
+        "epoch": 13978897824899748974,
+        "key_id": "8ed99256834d136c8d86afd5eed57682"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.10892769999918528,
+        "fps": 5517.421188591104,
+        "peak_rss_bytes": 7626752,
+        "rss_samples": 19,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "flipped_sites": 50,
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+          "stego_bytes": 1631522
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.09192360000452027,
+        "fps": 6538.038109587161,
+        "peak_rss_bytes": 7593984,
+        "rss_samples": 16,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10774739999033045,
+          0.121452200008207,
+          0.10306879998825025,
+          0.11341130000073463,
+          0.10362219999660738
+        ],
+        "fps_values": [
+          5577.860811991151,
+          4948.448854441403,
+          5831.056537657501,
+          5299.295572805417,
+          5799.915462320592
+        ],
+        "median_seconds": 0.10774739999033045,
+        "median_fps": 5577.860811991151,
+        "min_fps": 4948.448854441403,
+        "max_seconds": 0.121452200008207,
+        "peak_rss_bytes_values": [
+          7626752,
+          7622656,
+          7626752,
+          9007104,
+          7626752
+        ],
+        "peak_rss_bytes": 9007104,
+        "peak_rss_mib": 8.58984375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          7.2734375,
+          7.26953125,
+          7.2734375,
+          8.58984375,
+          7.2734375
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.08732220000820234,
+          0.09086090000346303,
+          0.11426790000405163,
+          0.09133110000402667,
+          0.09083860000828281
+        ],
+        "fps_values": [
+          6882.556783309936,
+          6614.506349563935,
+          5259.569835261611,
+          6580.45287939708,
+          6616.13014671296
+        ],
+        "median_seconds": 0.09086090000346303,
+        "median_fps": 6614.506349563935,
+        "min_fps": 5259.569835261611,
+        "max_seconds": 0.11426790000405163,
+        "peak_rss_bytes_values": [
+          7577600,
+          7774208,
+          7565312,
+          7573504,
+          7479296
+        ],
+        "peak_rss_bytes": 7774208,
+        "peak_rss_mib": 7.4140625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          7.2265625,
+          7.4140625,
+          7.21484375,
+          7.22265625,
+          7.1328125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "21a6ea0aa66a6fc337862a164164f3f9fdd5270f1caca8a8f9cd972a376a6f62",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "in_to_tree",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\in_to_tree.h264",
+      "cover_sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "expected_packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\in_to_tree__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "7b1a5f70f57fc899e9b916bb9dc6165eb9fc3df4194802c148d2c7bbdb1f88f8",
+      "key_material": {
+        "master_key_hex": "141e3f088aa0d86f60a21d5626c3747c",
+        "epoch": 3399627036574594134,
+        "key_id": "a23d4dd0596617ee773833db08d44200"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.3300782000005711,
+        "fps": 1514.792555216112,
+        "peak_rss_bytes": 16171008,
+        "rss_samples": 59,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "flipped_sites": 45,
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+          "stego_bytes": 6555256
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.3088331999897491,
+        "fps": 1618.9969213691927,
+        "peak_rss_bytes": 14327808,
+        "rss_samples": 55,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.32360040000639856,
+          0.3560916999995243,
+          0.3802821999997832,
+          0.3523377999954391,
+          0.334842900003423
+        ],
+        "fps_values": [
+          1545.1155189861122,
+          1404.1326995284303,
+          1314.8130519921392,
+          1419.0927002622832,
+          1493.2375749788594
+        ],
+        "median_seconds": 0.3523377999954391,
+        "median_fps": 1419.0927002622832,
+        "min_fps": 1314.8130519921392,
+        "max_seconds": 0.3802821999997832,
+        "peak_rss_bytes_values": [
+          20942848,
+          16941056,
+          20942848,
+          20942848,
+          20938752
+        ],
+        "peak_rss_bytes": 20942848,
+        "peak_rss_mib": 19.97265625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          19.97265625,
+          16.15625,
+          19.97265625,
+          19.97265625,
+          19.96875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.361863700003596,
+          0.352463599992916,
+          0.3390375999879325,
+          0.30647759999556,
+          0.29936920000182
+        ],
+        "fps_values": [
+          1381.7357198166912,
+          1418.5862029725886,
+          1474.7626812418348,
+          1631.4406012290738,
+          1670.1784953059978
+        ],
+        "median_seconds": 0.3390375999879325,
+        "median_fps": 1474.7626812418348,
+        "min_fps": 1381.7357198166912,
+        "max_seconds": 0.361863700003596,
+        "peak_rss_bytes_values": [
+          14176256,
+          14327808,
+          14155776,
+          14307328,
+          14327808
+        ],
+        "peak_rss_bytes": 14327808,
+        "peak_rss_mib": 13.6640625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          13.51953125,
+          13.6640625,
+          13.5,
+          13.64453125,
+          13.6640625
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "7b1a5f70f57fc899e9b916bb9dc6165eb9fc3df4194802c148d2c7bbdb1f88f8",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "johnny",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\johnny.h264",
+      "cover_sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "expected_packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\johnny__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "c51a24ee5bdba90a5b7ddb36f77c849278f5d7a806cb3be9f24f7bb8eeb8a558",
+      "key_material": {
+        "master_key_hex": "6a0ef1d69f457eeb385ba5010666262c",
+        "epoch": 10537010270559094846,
+        "key_id": "f96d2844d24127ee37ed57750f1ad7b2"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.059104200001456775,
+        "fps": 10168.482104236024,
+        "peak_rss_bytes": 6033408,
+        "rss_samples": 10,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "flipped_sites": 58,
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+          "stego_bytes": 1000792
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.05607060001057107,
+        "fps": 10718.62972550129,
+        "peak_rss_bytes": 5799936,
+        "rss_samples": 9,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.06499539999640547,
+          0.06292159999429714,
+          0.05815450000227429,
+          0.060035500006051734,
+          0.06481640000129119
+        ],
+        "fps_values": [
+          9246.808236171144,
+          9551.568937447097,
+          10334.5398890283,
+          10010.743642335246,
+          9272.344653328906
+        ],
+        "median_seconds": 0.06292159999429714,
+        "median_fps": 9551.568937447097,
+        "min_fps": 9246.808236171144,
+        "max_seconds": 0.06499539999640547,
+        "peak_rss_bytes_values": [
+          7176192,
+          6193152,
+          6029312,
+          6033408,
+          7180288
+        ],
+        "peak_rss_bytes": 7180288,
+        "peak_rss_mib": 6.84765625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.84375,
+          5.90625,
+          5.75,
+          5.75390625,
+          6.84765625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.06471839999721851,
+          0.05761190000339411,
+          0.05929279999691062,
+          0.05871510000724811,
+          0.05347040000197012
+        ],
+        "fps_values": [
+          9286.38532512902,
+          10431.872581265208,
+          10136.137946450739,
+          10235.867773806214,
+          11239.863550260632
+        ],
+        "median_seconds": 0.05871510000724811,
+        "median_fps": 10235.867773806214,
+        "min_fps": 9286.38532512902,
+        "max_seconds": 0.06471839999721851,
+        "peak_rss_bytes_values": [
+          6053888,
+          5840896,
+          5799936,
+          6021120,
+          5799936
+        ],
+        "peak_rss_bytes": 6053888,
+        "peak_rss_mib": 5.7734375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.7734375,
+          5.5703125,
+          5.53125,
+          5.7421875,
+          5.53125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "c51a24ee5bdba90a5b7ddb36f77c849278f5d7a806cb3be9f24f7bb8eeb8a558",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "sintel",
+      "frames": 1253,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\sintel.h264",
+      "cover_sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "expected_packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\sintel__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "404cb42ca4a5e07bfc63bccc701bca26b7995406f0ac32d04d3065a0291db628",
+      "key_material": {
+        "master_key_hex": "c206d0ce83f2a755701b28e19a5b325e",
+        "epoch": 3283516942736562542,
+        "key_id": "9753eb941cd3e0a97bb15b25781f7e99"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.3651926000020467,
+        "fps": 3431.06623735798,
+        "peak_rss_bytes": 21807104,
+        "rss_samples": 65,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "flipped_sites": 52,
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+          "stego_bytes": 6578177
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.3820440999988932,
+        "fps": 3279.7260839877645,
+        "peak_rss_bytes": 21774336,
+        "rss_samples": 68,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.36423419999482576,
+          0.37175350000325125,
+          0.3793483000044944,
+          0.36162930000864435,
+          0.45867759999237023
+        ],
+        "fps_values": [
+          3440.0943129936722,
+          3370.512987743334,
+          3303.0331228192003,
+          3464.8741127172175,
+          2731.7662777097526
+        ],
+        "median_seconds": 0.37175350000325125,
+        "median_fps": 3370.512987743334,
+        "min_fps": 2731.7662777097526,
+        "max_seconds": 0.45867759999237023,
+        "peak_rss_bytes_values": [
+          23384064,
+          23384064,
+          23052288,
+          21807104,
+          23384064
+        ],
+        "peak_rss_bytes": 23384064,
+        "peak_rss_mib": 22.30078125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          22.30078125,
+          22.30078125,
+          21.984375,
+          20.796875,
+          22.30078125
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.5079035999951884,
+          0.4267705999955069,
+          0.4130855000112206,
+          0.3456748000025982,
+          0.3664264999970328
+        ],
+        "fps_values": [
+          2467.0035810178747,
+          2936.0035579142323,
+          3033.2703519391625,
+          3624.794170678864,
+          3419.5125079931345
+        ],
+        "median_seconds": 0.4130855000112206,
+        "median_fps": 3033.2703519391625,
+        "min_fps": 2467.0035810178747,
+        "max_seconds": 0.5079035999951884,
+        "peak_rss_bytes_values": [
+          21774336,
+          21950464,
+          21774336,
+          21774336,
+          21774336
+        ],
+        "peak_rss_bytes": 21950464,
+        "peak_rss_mib": 20.93359375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.765625,
+          20.93359375,
+          20.765625,
+          20.765625,
+          20.765625
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "404cb42ca4a5e07bfc63bccc701bca26b7995406f0ac32d04d3065a0291db628",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-consistency",
+      "clip": "vidyo1",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\vidyo1.h264",
+      "cover_sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "expected_packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-consistency\\stego\\vidyo1__p64-30b-local-consistency.h264",
+      "reference_stego_sha256": "5f454c44291d0a84605fb5ff9dd80f5e4b24638e734cfda62b4e237e25f3e8f9",
+      "key_material": {
+        "master_key_hex": "93db45e485e706675dad4d3201944a04",
+        "epoch": 13600943558536445795,
+        "key_id": "e8f37c6b676a0922563f433aac4266c4"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-consistency\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.12830770001164638,
+        "fps": 4684.052476550104,
+        "peak_rss_bytes": 6758400,
+        "rss_samples": 22,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "flipped_sites": 46,
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+          "stego_bytes": 1602693
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.11242250000941567,
+        "fps": 5345.904956300249,
+        "peak_rss_bytes": 6692864,
+        "rss_samples": 19,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.133077400008915,
+          0.13309649999428075,
+          0.13136969998595305,
+          0.13129220000701025,
+          0.1258741000056034
+        ],
+        "fps_values": [
+          4516.1687856821545,
+          4515.520693826099,
+          4574.875333233334,
+          4577.575819187355,
+          4774.612092346606
+        ],
+        "median_seconds": 0.13136969998595305,
+        "median_fps": 4574.875333233334,
+        "min_fps": 4515.520693826099,
+        "max_seconds": 0.13309649999428075,
+        "peak_rss_bytes_values": [
+          6754304,
+          6758400,
+          6840320,
+          8527872,
+          6762496
+        ],
+        "peak_rss_bytes": 8527872,
+        "peak_rss_mib": 8.1328125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.44140625,
+          6.4453125,
+          6.5234375,
+          8.1328125,
+          6.44921875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10311850000289269,
+          0.09818619998986833,
+          0.10309250000864267,
+          0.09786400001030415,
+          0.11558420000073966
+        ],
+        "fps_values": [
+          5828.246143835885,
+          6121.023117933235,
+          5829.716031230358,
+          6141.175508222844,
+          5199.672619580825
+        ],
+        "median_seconds": 0.10309250000864267,
+        "median_fps": 5829.716031230358,
+        "min_fps": 5199.672619580825,
+        "max_seconds": 0.11558420000073966,
+        "peak_rss_bytes_values": [
+          6692864,
+          6897664,
+          6692864,
+          6909952,
+          6729728
+        ],
+        "peak_rss_bytes": 6909952,
+        "peak_rss_mib": 6.58984375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.3828125,
+          6.578125,
+          6.3828125,
+          6.58984375,
+          6.41796875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "5f454c44291d0a84605fb5ff9dd80f5e4b24638e734cfda62b4e237e25f3e8f9",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "ducks",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\ducks.h264",
+      "cover_sha256": "bffdb8294edd7186e0b977e43952c28f8cd94c8d10577495029a8e9015cd8d3d",
+      "expected_packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\ducks__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "04e9f273823e9928234d92af9a31bb991068d0a1d59c06e75e4587e7e554aa7f",
+      "key_material": {
+        "master_key_hex": "f9538802a9acef29e2147ad4a149f7aa",
+        "epoch": 16094041115634027318,
+        "key_id": "f1533b1fb0ba782a6b0abea715548845"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 1.5128215000004275,
+        "fps": 330.50825890553426,
+        "peak_rss_bytes": 119451648,
+        "rss_samples": 274,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "flipped_sites": 39,
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a",
+          "stego_bytes": 22881649
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 1.2615906999999424,
+        "fps": 396.3250521742296,
+        "peak_rss_bytes": 94081024,
+        "rss_samples": 228,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1061823,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000ff2c4313a01239edb4c2bed838b538896b83bc301621470a"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          1.3094688999990467,
+          1.4293800000014016,
+          1.3116806000034558,
+          1.304764200001955,
+          1.2908021999901393
+        ],
+        "fps_values": [
+          381.8341924732722,
+          349.80201206083035,
+          381.19035990826023,
+          383.21100471583355,
+          387.35601783435106
+        ],
+        "median_seconds": 1.3094688999990467,
+        "median_fps": 381.8341924732722,
+        "min_fps": 349.80201206083035,
+        "max_seconds": 1.4293800000014016,
+        "peak_rss_bytes_values": [
+          119451648,
+          119451648,
+          119451648,
+          119447552,
+          119451648
+        ],
+        "peak_rss_bytes": 119451648,
+        "peak_rss_mib": 113.91796875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          113.91796875,
+          113.91796875,
+          113.91796875,
+          113.9140625,
+          113.91796875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          1.2596587000007275,
+          1.2368063000030816,
+          1.2559012999990955,
+          1.272660899994662,
+          1.261506399998325
+        ],
+        "fps_values": [
+          396.93291524101824,
+          404.26702224815176,
+          398.1204573961028,
+          392.8776314272696,
+          396.35153654445503
+        ],
+        "median_seconds": 1.2596587000007275,
+        "median_fps": 396.93291524101824,
+        "min_fps": 392.8776314272696,
+        "max_seconds": 1.272660899994662,
+        "peak_rss_bytes_values": [
+          94081024,
+          94081024,
+          94081024,
+          94236672,
+          94044160
+        ],
+        "peak_rss_bytes": 94236672,
+        "peak_rss_mib": 89.87109375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          89.72265625,
+          89.72265625,
+          89.72265625,
+          89.87109375,
+          89.6875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "04e9f273823e9928234d92af9a31bb991068d0a1d59c06e75e4587e7e554aa7f",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "fourpeople",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\fourpeople.h264",
+      "cover_sha256": "e3e7fb3a047a635e98e5229f4b7cf2999260ab53fa79932a519054540cfa60cf",
+      "expected_packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\fourpeople__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "9944ccacb0c7a831aa8380f9291c604c5356f53b1da5ce479e5ab03e788dad55",
+      "key_material": {
+        "master_key_hex": "c748809914d433e92b55c4f60d87a78e",
+        "epoch": 13978897824899748974,
+        "key_id": "8ed99256834d136c8d86afd5eed57682"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.10467369999969378,
+        "fps": 5741.652392164968,
+        "peak_rss_bytes": 7913472,
+        "rss_samples": 18,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "flipped_sites": 38,
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9",
+          "stego_bytes": 1631522
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.09409400000004098,
+        "fps": 6387.229791482329,
+        "peak_rss_bytes": 7544832,
+        "rss_samples": 16,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 15799,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000002de0c05230699dd92f4cd66357153c7a83cb543edce6bbb9"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10713950000354089,
+          0.11501909999060445,
+          0.10891059999994468,
+          0.109241900005145,
+          0.10947589999705087
+        ],
+        "fps_values": [
+          5609.509097766345,
+          5225.219116208472,
+          5518.2874761529665,
+          5501.5520598936355,
+          5489.792730785407
+        ],
+        "median_seconds": 0.109241900005145,
+        "median_fps": 5501.5520598936355,
+        "min_fps": 5225.219116208472,
+        "max_seconds": 0.11501909999060445,
+        "peak_rss_bytes_values": [
+          8077312,
+          7913472,
+          7913472,
+          9695232,
+          7913472
+        ],
+        "peak_rss_bytes": 9695232,
+        "peak_rss_mib": 9.24609375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          7.703125,
+          7.546875,
+          7.546875,
+          9.24609375,
+          7.546875
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.08680229999299627,
+          0.08581899999990128,
+          0.09070500000962056,
+          0.09141870000166818,
+          0.09218720000353642
+        ],
+        "fps_values": [
+          6923.779669991374,
+          7003.111199159759,
+          6625.875088873329,
+          6574.1473023466,
+          6519.343249138111
+        ],
+        "median_seconds": 0.09070500000962056,
+        "median_fps": 6625.875088873329,
+        "min_fps": 6519.343249138111,
+        "max_seconds": 0.09218720000353642,
+        "peak_rss_bytes_values": [
+          7684096,
+          7151616,
+          6938624,
+          7733248,
+          6983680
+        ],
+        "peak_rss_bytes": 7733248,
+        "peak_rss_mib": 7.375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          7.328125,
+          6.8203125,
+          6.6171875,
+          7.375,
+          6.66015625
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "9944ccacb0c7a831aa8380f9291c604c5356f53b1da5ce479e5ab03e788dad55",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "in_to_tree",
+      "frames": 500,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\in_to_tree.h264",
+      "cover_sha256": "628182c522bde104572c2b77cbaade5043aeae75f708f94c2c70b741a3c9f634",
+      "expected_packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\in_to_tree__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "0de8453a2de4322b0db4f96fc4b25b9b494f4a1f681722b137ad690c7265405b",
+      "key_material": {
+        "master_key_hex": "141e3f088aa0d86f60a21d5626c3747c",
+        "epoch": 3399627036574594134,
+        "key_id": "a23d4dd0596617ee773833db08d44200"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.320476900000358,
+        "fps": 1560.1748519142611,
+        "peak_rss_bytes": 21184512,
+        "rss_samples": 57,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "flipped_sites": 39,
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4",
+          "stego_bytes": 6555256
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.2981368000037037,
+        "fps": 1677.0824668198914,
+        "peak_rss_bytes": 14237696,
+        "rss_samples": 53,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 38260,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "1110000000005debd2de318de144a1e2069ec98512afa4a5c6ab33ac23e4"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.3255554000061238,
+          0.3392273000063142,
+          0.36868970000068657,
+          0.3564176999934716,
+          0.36656990001210943
+        ],
+        "fps_values": [
+          1535.8369112925013,
+          1473.9379760729555,
+          1356.1539690397342,
+          1402.848399529985,
+          1363.9963346239906
+        ],
+        "median_seconds": 0.3564176999934716,
+        "median_fps": 1402.848399529985,
+        "min_fps": 1356.1539690397342,
+        "max_seconds": 0.36868970000068657,
+        "peak_rss_bytes_values": [
+          21184512,
+          17969152,
+          20131840,
+          21180416,
+          21184512
+        ],
+        "peak_rss_bytes": 21184512,
+        "peak_rss_mib": 20.203125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          20.203125,
+          17.13671875,
+          19.19921875,
+          20.19921875,
+          20.203125
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.3389446999935899,
+          0.33772049999970477,
+          0.3346841000020504,
+          0.31777969999529887,
+          0.30616019999433775
+        ],
+        "fps_values": [
+          1475.1668930343385,
+          1480.5142121974743,
+          1493.9460822815809,
+          1573.4170559270992,
+          1633.131935533251
+        ],
+        "median_seconds": 0.3346841000020504,
+        "median_fps": 1493.9460822815809,
+        "min_fps": 1475.1668930343385,
+        "max_seconds": 0.3389446999935899,
+        "peak_rss_bytes_values": [
+          14127104,
+          14245888,
+          14237696,
+          14245888,
+          14245888
+        ],
+        "peak_rss_bytes": 14245888,
+        "peak_rss_mib": 13.5859375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          13.47265625,
+          13.5859375,
+          13.578125,
+          13.5859375,
+          13.5859375
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "0de8453a2de4322b0db4f96fc4b25b9b494f4a1f681722b137ad690c7265405b",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "johnny",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\johnny.h264",
+      "cover_sha256": "b560db5c232056e179cb6d20fb8215f01a745c019e90387ceabd7c8eedc53927",
+      "expected_packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\johnny__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "5736a07e0ea8de146a8454732ae69641f06245b7cf2ef911adb86951d9c4cbfe",
+      "key_material": {
+        "master_key_hex": "6a0ef1d69f457eeb385ba5010666262c",
+        "epoch": 10537010270559094846,
+        "key_id": "f96d2844d24127ee37ed57750f1ad7b2"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.06358180000097491,
+        "fps": 9452.390463792859,
+        "peak_rss_bytes": 6070272,
+        "rss_samples": 12,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "flipped_sites": 47,
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01",
+          "stego_bytes": 1000792
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.0609861999982968,
+        "fps": 9854.688437987357,
+        "peak_rss_bytes": 5799936,
+        "rss_samples": 10,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 1165,
+          "sites_per_block": 58,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000cc54c38c1be1825e99338c7aa0fa5224027f605298ba0a01"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.06302320001123007,
+          0.0635317000123905,
+          0.06500829999276903,
+          0.06460769999830518,
+          0.06535729998722672
+        ],
+        "fps_values": [
+          9536.17080524169,
+          9459.844453757538,
+          9244.973335202585,
+          9302.296785302151,
+          9195.606307443208
+        ],
+        "median_seconds": 0.06460769999830518,
+        "median_fps": 9302.296785302151,
+        "min_fps": 9195.606307443208,
+        "max_seconds": 0.06535729998722672,
+        "peak_rss_bytes_values": [
+          6066176,
+          6070272,
+          7217152,
+          6070272,
+          7213056
+        ],
+        "peak_rss_bytes": 7217152,
+        "peak_rss_mib": 6.8828125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.78515625,
+          5.7890625,
+          6.8828125,
+          5.7890625,
+          6.87890625
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.05349890000070445,
+          0.05731880001258105,
+          0.052351799997268245,
+          0.05799640000623185,
+          0.0594344999990426
+        ],
+        "fps_values": [
+          11233.875836551522,
+          10485.216017573379,
+          11480.025520256431,
+          10362.712167227985,
+          10111.97200295588
+        ],
+        "median_seconds": 0.05731880001258105,
+        "median_fps": 10485.216017573379,
+        "min_fps": 10111.97200295588,
+        "max_seconds": 0.0594344999990426,
+        "peak_rss_bytes_values": [
+          5799936,
+          5799936,
+          5799936,
+          6107136,
+          5799936
+        ],
+        "peak_rss_bytes": 6107136,
+        "peak_rss_mib": 5.82421875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          5.53125,
+          5.53125,
+          5.53125,
+          5.82421875,
+          5.53125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "5736a07e0ea8de146a8454732ae69641f06245b7cf2ef911adb86951d9c4cbfe",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "sintel",
+      "frames": 1253,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\sintel.h264",
+      "cover_sha256": "64bc5c8c0df87587e87ece1f547d65be61123d00d86cd68afce7570912febe36",
+      "expected_packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\sintel__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "b9052692d59816645cc61fbe86cc0f6075a0d62e4b0d303da7068118d8937f87",
+      "key_material": {
+        "master_key_hex": "c206d0ce83f2a755701b28e19a5b325e",
+        "epoch": 3283516942736562542,
+        "key_id": "9753eb941cd3e0a97bb15b25781f7e99"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.3528839000064181,
+        "fps": 3550.7428929945822,
+        "peak_rss_bytes": 29655040,
+        "rss_samples": 63,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "flipped_sites": 39,
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010",
+          "stego_bytes": 6578177
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.32790609999210574,
+        "fps": 3821.215890860724,
+        "peak_rss_bytes": 22458368,
+        "rss_samples": 59,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 155706,
+          "sites_per_block": 256,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000decea6e7cbd4404c7c2411651116c9d49ef314d8b5054010"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.343306599999778,
+          0.35042479999538045,
+          0.34592500000144355,
+          0.3600919000018621,
+          0.34552619999158196
+        ],
+        "fps_values": [
+          3649.798751322609,
+          3575.6601702177413,
+          3622.172436206609,
+          3479.667273808493,
+          3626.3530812729305
+        ],
+        "median_seconds": 0.34592500000144355,
+        "median_fps": 3622.172436206609,
+        "min_fps": 3479.667273808493,
+        "max_seconds": 0.3600919000018621,
+        "peak_rss_bytes_values": [
+          22990848,
+          29655040,
+          22994944,
+          29618176,
+          25653248
+        ],
+        "peak_rss_bytes": 29655040,
+        "peak_rss_mib": 28.28125,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          21.92578125,
+          28.28125,
+          21.9296875,
+          28.24609375,
+          24.46484375
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.3150329999916721,
+          0.33914529999310616,
+          0.32361600000876933,
+          0.3215960000088671,
+          0.3251008999941405
+        ],
+        "fps_values": [
+          3977.361101957963,
+          3694.581643989965,
+          3871.872836837629,
+          3896.192738608229,
+          3854.1880383062107
+        ],
+        "median_seconds": 0.32361600000876933,
+        "median_fps": 3871.872836837629,
+        "min_fps": 3694.581643989965,
+        "max_seconds": 0.33914529999310616,
+        "peak_rss_bytes_values": [
+          22458368,
+          22458368,
+          22458368,
+          22458368,
+          22458368
+        ],
+        "peak_rss_bytes": 22458368,
+        "peak_rss_mib": 21.41796875,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          21.41796875,
+          21.41796875,
+          21.41796875,
+          21.41796875,
+          21.41796875
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "b9052692d59816645cc61fbe86cc0f6075a0d62e4b0d303da7068118d8937f87",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    },
+    {
+      "arm": "local-penalized-slice-stratified",
+      "clip": "vidyo1",
+      "frames": 601,
+      "cover": "outputs\\i2_broad_followup\\holdout\\streams\\vidyo1.h264",
+      "cover_sha256": "26f42504bb2079135d7941bbf6755dd4b40912b26e2b9530b63c1f468f38f32f",
+      "expected_packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+      "expected_plaintext_hex": "493220616461707469766520706b7421",
+      "reference_stego": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\stego\\vidyo1__p64-30b-local-penalized-slice-stratified.h264",
+      "reference_stego_sha256": "2f1db8914c975ec25c854170a2039cb8b254086cd41f2658a6944aaa2d17a389",
+      "key_material": {
+        "master_key_hex": "93db45e485e706675dad4d3201944a04",
+        "epoch": 13600943558536445795,
+        "key_id": "e8f37c6b676a0922563f433aac4266c4"
+      },
+      "key_evidence": "outputs\\i2_broad_followup\\conditions\\local-penalized-slice-stratified\\evidence\\embedding_evidence.json",
+      "sender_warmup": {
+        "seconds": 0.10495269999955781,
+        "fps": 5726.3891257922105,
+        "peak_rss_bytes": 6967296,
+        "rss_samples": 18,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "flipped_sites": 40,
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d",
+          "stego_bytes": 1602693
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "receiver_warmup": {
+        "seconds": 0.08748479999485426,
+        "fps": 6869.7648052616005,
+        "peak_rss_bytes": 6692864,
+        "rss_samples": 15,
+        "exit_code": 0,
+        "stdout_summary": {
+          "ok": true,
+          "eligible_sites": 5061,
+          "sites_per_block": 253,
+          "plaintext_hex": "493220616461707469766520706b7421",
+          "packet_hex": "111000000000b1153122a9e4705aa50fdf6f078834fbdc2a46660a483c7d"
+        },
+        "stderr": "",
+        "ok": true
+      },
+      "sender": {
+        "rounds": 5,
+        "seconds_values": [
+          0.10220870000193827,
+          0.09760649999952875,
+          0.10827130000689067,
+          0.10360459999355953,
+          0.102915600000415
+        ],
+        "fps_values": [
+          5880.125664337798,
+          6157.376814073875,
+          5550.870821369567,
+          5800.9007325674775,
+          5839.736638542422
+        ],
+        "median_seconds": 0.102915600000415,
+        "median_fps": 5839.736638542422,
+        "min_fps": 5550.870821369567,
+        "max_seconds": 0.10827130000689067,
+        "peak_rss_bytes_values": [
+          8765440,
+          6967296,
+          6967296,
+          6967296,
+          6967296
+        ],
+        "peak_rss_bytes": 8765440,
+        "peak_rss_mib": 8.359375,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          8.359375,
+          6.64453125,
+          6.64453125,
+          6.64453125,
+          6.64453125
+        ]
+      },
+      "receiver": {
+        "rounds": 5,
+        "seconds_values": [
+          0.08641940000234172,
+          0.08073880001029465,
+          0.0913933999981964,
+          0.08133489999454468,
+          0.08553339999343734
+        ],
+        "fps_values": [
+          6954.45698516438,
+          7443.756904033366,
+          6575.967192509092,
+          7389.20192980271,
+          7026.494913637392
+        ],
+        "median_seconds": 0.08553339999343734,
+        "median_fps": 7026.494913637392,
+        "min_fps": 6575.967192509092,
+        "max_seconds": 0.0913933999981964,
+        "peak_rss_bytes_values": [
+          6963200,
+          6692864,
+          6963200,
+          6692864,
+          6692864
+        ],
+        "peak_rss_bytes": 6963200,
+        "peak_rss_mib": 6.640625,
+        "target_fps": 30.0,
+        "target_fps_pass": true,
+        "max_rss_mib": 256.0,
+        "target_rss_pass": true,
+        "all_rounds_ok": true,
+        "pass": true,
+        "peak_rss_mib_values": [
+          6.640625,
+          6.3828125,
+          6.640625,
+          6.3828125,
+          6.3828125
+        ]
+      },
+      "replay_probe": {
+        "exit_code": 3,
+        "summary": {
+          "ok": false,
+          "error": "Replay"
+        },
+        "stderr": "vp_native: recover failed: Replay",
+        "rejected": true
+      },
+      "sender_sha256": "2f1db8914c975ec25c854170a2039cb8b254086cd41f2658a6944aaa2d17a389",
+      "sender_parity_with_python_reference": true,
+      "file_byte_length_unchanged": true,
+      "receiver_plaintext_file_matches": true,
+      "g4_pass": true
+    }
+  ],
+  "summary": {
+    "clip_arm_pairs": 24,
+    "directions": 48,
+    "measurements": 240,
+    "all_clip_arm_pairs_pass": true,
+    "throughput_pass": true,
+    "memory_pass": true,
+    "worst_sender_median_fps": 338.83701783564067,
+    "worst_receiver_median_fps": 350.15378754459806,
+    "max_peak_rss_mib": 113.91796875,
+    "parity_pairs": 24,
+    "unchanged_length_pairs": 24,
+    "replay_rejected_pairs": 24,
+    "g4_pass": true,
+    "by_arm": {
+      "local-penalized": {
+        "clips": 6,
+        "sender_min_median_fps": 342.37837658551416,
+        "receiver_min_median_fps": 355.35572245030056,
+        "max_peak_rss_mib": 85.7421875,
+        "parity_pairs": 6,
+        "throughput_pass": true,
+        "g4_pass": true
+      },
+      "uniform-control": {
+        "clips": 6,
+        "sender_min_median_fps": 344.94727101677796,
+        "receiver_min_median_fps": 350.15378754459806,
+        "max_peak_rss_mib": 85.7421875,
+        "parity_pairs": 6,
+        "throughput_pass": true,
+        "g4_pass": true
+      },
+      "local-consistency": {
+        "clips": 6,
+        "sender_min_median_fps": 338.83701783564067,
+        "receiver_min_median_fps": 354.4343458195949,
+        "max_peak_rss_mib": 85.73046875,
+        "parity_pairs": 6,
+        "throughput_pass": true,
+        "g4_pass": true
+      },
+      "local-penalized-slice-stratified": {
+        "clips": 6,
+        "sender_min_median_fps": 381.8341924732722,
+        "receiver_min_median_fps": 396.93291524101824,
+        "max_peak_rss_mib": 113.91796875,
+        "parity_pairs": 6,
+        "throughput_pass": true,
+        "g4_pass": true
+      }
+    }
+  }
+}

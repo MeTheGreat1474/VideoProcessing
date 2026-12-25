@@ -18,9 +18,11 @@ pub const MIN_SITES_PER_BLOCK: usize = 12;
 pub const ROW_BITS: usize = 12;
 
 pub const SITE_ORDER_LABEL = "SCSS-264/I2-adaptive/v1/site-order";
+pub const SLICE_ORDER_LABEL = "SCSS-264/I2-slice-stratified/v1/order";
 pub const PARITY_DOMAIN = "SCSS-264/I2-adaptive/v1/block-parity";
 
 pub const CostMode = enum { local, uniform, penalized };
+pub const SelectorMode = enum { global, slice_stratified };
 
 pub const DecideError = error{
     InsufficientSites,
@@ -47,16 +49,25 @@ pub fn signOf(stream: []const u8, site: cavlc.Site) u8 {
 /// Rank candidate indices by HMAC-SHA-256(key, label || interval || index)
 /// lexicographically, breaking ties by index, then take the first
 /// `block_count * sites_per_block`.
+///
+/// `slice_stratified` mirrors the Python follow-up ablation: HMAC-ordered
+/// slices receive balanced one-seat rounds (a full slice drops out and its
+/// unused seat goes to the next slice), then each slice ranks its own
+/// candidates by the same candidate HMAC. Returned indices are grouped by
+/// ascending slice index. The default `global` path is unchanged.
 pub fn selectCandidates(
     allocator: std.mem.Allocator,
     scheduling_key: *const [16]u8,
     interval_index: u32,
-    eligible_count: usize,
+    sites: []const cavlc.Site,
+    selector_mode: SelectorMode,
     block_count: usize,
     sites_per_block: usize,
     out: []u32,
 ) !void {
+    const eligible_count = sites.len;
     std.debug.assert(out.len == block_count * sites_per_block);
+    if (out.len > eligible_count) return error.InsufficientSites;
     const Rank = struct {
         digest: [32]u8,
         index: u32,
@@ -73,16 +84,113 @@ pub fn selectCandidates(
         ranks[i].index = @intCast(i);
     }
 
-    const lessThan = struct {
+    const rankLessThan = struct {
         fn lt(_: void, a: Rank, b: Rank) bool {
             const order = std.mem.order(u8, &a.digest, &b.digest);
             if (order != .eq) return order == .lt;
             return a.index < b.index;
         }
     }.lt;
-    std.mem.sort(Rank, ranks, {}, lessThan);
+    if (selector_mode == .global) {
+        std.mem.sort(Rank, ranks, {}, rankLessThan);
+        for (0..out.len) |k| out[k] = ranks[k].index;
+        return;
+    }
 
-    for (0..out.len) |k| out[k] = ranks[k].index;
+    const SliceGroup = struct {
+        slice_index: u32,
+        start: usize,
+        len: usize,
+    };
+    const SliceRank = struct {
+        digest: [32]u8,
+        slice_index: u32,
+        group_index: usize,
+    };
+    const rankByIndex = struct {
+        fn l(ctx: []const Rank, a: u32, b: u32) bool {
+            return rankLessThan({}, ctx[a], ctx[b]);
+        }
+    }.l;
+    const bySlice = struct {
+        fn l(ctx: []const cavlc.Site, a: u32, b: u32) bool {
+            const sa = ctx[a].slice_index;
+            const sb = ctx[b].slice_index;
+            if (sa != sb) return sa < sb;
+            return a < b;
+        }
+    }.l;
+
+    const by_slice = try allocator.alloc(u32, eligible_count);
+    defer allocator.free(by_slice);
+    for (by_slice, 0..) |*entry, i| entry.* = @intCast(i);
+    std.mem.sort(u32, by_slice, sites, bySlice);
+
+    const groups = try allocator.alloc(SliceGroup, eligible_count);
+    defer allocator.free(groups);
+    var group_count: usize = 0;
+    var pos: usize = 0;
+    while (pos < eligible_count) {
+        const slice_index = sites[by_slice[pos]].slice_index;
+        var end = pos + 1;
+        while (end < eligible_count and sites[by_slice[end]].slice_index == slice_index) : (end += 1) {}
+        groups[group_count] = .{ .slice_index = slice_index, .start = pos, .len = end - pos };
+        group_count += 1;
+        pos = end;
+    }
+    std.debug.assert(group_count > 0);
+
+    const slice_order = try allocator.alloc(SliceRank, group_count);
+    defer allocator.free(slice_order);
+    for (0..group_count) |g| {
+        var slice_be: [4]u8 = undefined;
+        std.mem.writeInt(u32, &slice_be, groups[g].slice_index, .big);
+        var digest: [32]u8 = undefined;
+        crypto.hmacParts(&digest, scheduling_key, &.{ SLICE_ORDER_LABEL, &interval_be, &slice_be });
+        slice_order[g] = .{
+            .digest = digest,
+            .slice_index = groups[g].slice_index,
+            .group_index = g,
+        };
+    }
+    const sliceRankLessThan = struct {
+        fn lt(_: void, a: SliceRank, b: SliceRank) bool {
+            const order = std.mem.order(u8, &a.digest, &b.digest);
+            if (order != .eq) return order == .lt;
+            return a.slice_index < b.slice_index;
+        }
+    }.lt;
+    std.mem.sort(SliceRank, slice_order, {}, sliceRankLessThan);
+
+    const quotas = try allocator.alloc(usize, group_count);
+    defer allocator.free(quotas);
+    @memset(quotas, 0);
+    var remaining = out.len;
+    while (remaining > 0) {
+        var allocated_this_round: usize = 0;
+        for (slice_order) |entry| {
+            if (remaining == 0) break;
+            const group = groups[entry.group_index];
+            if (quotas[entry.group_index] < group.len) {
+                quotas[entry.group_index] += 1;
+                remaining -= 1;
+                allocated_this_round += 1;
+            }
+        }
+        if (allocated_this_round == 0) return error.InsufficientSites;
+    }
+
+    var offset: usize = 0;
+    for (0..group_count) |g| {
+        const group = groups[g];
+        const ranked_group = by_slice[group.start .. group.start + group.len];
+        std.mem.sort(u32, ranked_group, ranks, rankByIndex);
+        for (ranked_group[0..quotas[g]]) |candidate_index| {
+            out[offset] = candidate_index;
+            offset += 1;
+        }
+    }
+    std.debug.assert(offset == out.len);
 }
 
 /// Parity columns of block `block_index`: column j<12 is the unit vector
@@ -255,6 +363,7 @@ pub fn planEmbedding(
     packet: []const u8,
     scheduling_key: *const [16]u8,
     cost_mode: CostMode,
+    selector_mode: SelectorMode,
     interval_index: u32,
 ) !EmbedPlan {
     if (packet.len != PACKET_BYTES) return error.InvalidPayload;
@@ -271,7 +380,7 @@ pub fn planEmbedding(
 
     plan.selected = try allocator.alloc(u32, BLOCK_COUNT * nb);
     errdefer allocator.free(plan.selected);
-    try selectCandidates(allocator, scheduling_key, interval_index, eligible_count, BLOCK_COUNT, nb, plan.selected);
+    try selectCandidates(allocator, scheduling_key, interval_index, sites, selector_mode, BLOCK_COUNT, nb, plan.selected);
 
     const signs = try allocator.alloc(u8, eligible_count);
     defer allocator.free(signs);
@@ -335,6 +444,7 @@ pub fn recoverSyndromes(
     parser: *const cavlc.Parser,
     stream: []const u8,
     scheduling_key: *const [16]u8,
+    selector_mode: SelectorMode,
     interval_index: u32,
     out_syndromes: *[BLOCK_COUNT]u16,
 ) !struct { nb: usize, eligible_count: usize } {
@@ -343,7 +453,7 @@ pub fn recoverSyndromes(
     const nb = try sitesPerBlock(eligible_count);
     const selected = try allocator.alloc(u32, BLOCK_COUNT * nb);
     defer allocator.free(selected);
-    try selectCandidates(allocator, scheduling_key, interval_index, eligible_count, BLOCK_COUNT, nb, selected);
+    try selectCandidates(allocator, scheduling_key, interval_index, sites, selector_mode, BLOCK_COUNT, nb, selected);
     const columns_buf = try allocator.alloc(u16, nb);
     defer allocator.free(columns_buf);
     for (0..BLOCK_COUNT) |b| {
